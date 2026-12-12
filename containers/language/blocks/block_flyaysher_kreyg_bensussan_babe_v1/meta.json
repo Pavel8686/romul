@@ -1,0 +1,13 @@
+{
+  "id": "block_flyaysher_kreyg_bensussan_babe_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Flyaysher_Kreyg_Bensussan_Babett_-_Strategicheskiy_i_konkurentny_analiz_Metody_i_sredstva_konkurentnogo_analiza_v_biznese",
+  "source": "Flyaysher_Kreyg_Bensussan_Babett_-_Strategicheskiy_i_konkurentny_analiz_Metody_i_sredstva_konkurentnogo_analiza_v_biznese.pdf",
+  "topic": "finance",
+  "chunks": 1812,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_ar_2005_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-20",
+  "version": "v1.1",
+  "description": "Знания из источника: ar_2005",
+  "source": "ar_2005.pdf",
+  "topic": "finance",
+  "chunks": 897,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_frank_j_fabozzi_the_handbook_o_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Frank_J_Fabozzi_The_handbook_of_fixed_income_securities",
+  "source": "Frank_J_Fabozzi_The_handbook_of_fixed_income_securities.pdf",
+  "topic": "finance",
+  "chunks": 6576,
+  "importance": 0.7,
+  "links": []
+}

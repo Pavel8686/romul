@@ -1,0 +1,13 @@
+{
+  "id": "block_наборов_в_б_и_др_внешняя_торго_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Наборов В.Б. и др. Внешняя торговля США",
+  "source": "Наборов В.Б. и др. Внешняя торговля США.pdf",
+  "topic": "finance",
+  "chunks": 1080,
+  "importance": 0.7,
+  "links": []
+}

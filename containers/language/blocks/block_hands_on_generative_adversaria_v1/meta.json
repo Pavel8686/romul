@@ -1,0 +1,13 @@
+{
+  "id": "block_hands_on_generative_adversaria_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Hands-On Generative Adversarial Networks with PyTorch 1_x _ -- John Hany, Greg Walters -- Packt Publishing, Birmingham, 2019 -- Packt Publishing, -- isbn13 9781789530513 -- d067ea35d2dc707b9ca07e9975bfcf8f -- Anna’",
+  "source": "Hands-On Generative Adversarial Networks with PyTorch 1_x _ -- John Hany, Greg Walters -- Packt Publishing, Birmingham, 2019 -- Packt Publishing, -- isbn13 9781789530513 -- d067ea35d2dc707b9ca07e9975bfcf8f -- Anna’.pdf",
+  "topic": "coding",
+  "chunks": 672,
+  "importance": 0.7,
+  "links": []
+}

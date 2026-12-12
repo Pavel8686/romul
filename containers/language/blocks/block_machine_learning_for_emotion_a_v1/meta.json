@@ -1,0 +1,13 @@
+{
+  "id": "block_machine_learning_for_emotion_a_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Machine Learning for Emotion Analysis in Python _ Build -- Ahmad Tariq,  Allan Ramsay, -- 1, 2023 -- Packt Publishing Limited -- isbn13 9781803240688 -- e414248a29a702a42ca9e0b3e2edbc32 -- Anna’s Archive",
+  "source": "Machine Learning for Emotion Analysis in Python _ Build -- Ahmad Tariq,  Allan Ramsay, -- 1, 2023 -- Packt Publishing Limited -- isbn13 9781803240688 -- e414248a29a702a42ca9e0b3e2edbc32 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 916,
+  "importance": 0.7,
+  "links": []
+}

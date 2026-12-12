@@ -1,0 +1,13 @@
+{
+  "id": "block_makroyekonomika_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-20",
+  "version": "v1.1",
+  "description": "Знания из источника: Makroyekonomika",
+  "source": "Makroyekonomika.pdf",
+  "topic": "science",
+  "chunks": 1807,
+  "importance": 0.7,
+  "links": []
+}

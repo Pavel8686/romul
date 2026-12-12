@@ -1,0 +1,6 @@
+{
+  "links": [
+    {"source": "block_code_fixer_v1", "target": "block_debugger_v1", "type": "excitatory", "weight": 0.95, "last_used": "2026-10-20", "reason": "использует отладчик"},
+    {"source": "block_code_fixer_v1", "target": "block_vector_store_v1", "type": "excitatory", "weight": 0.9, "last_used": "2026-10-20", "reason": "сохраняет исправления"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_natural_language_processing_mi_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Natural Language Processing mit Transformers -- Lewis Tunstall_ Leandro von Werra_ Thomas Wolf -- O'Reilly Media, Sebastopol, CA, 2023 -- O'Reilly -- isbn13 9781098103248 -- 395be080797cf155cca03e53ba3848bd -- Anna",
+  "source": "Natural Language Processing mit Transformers -- Lewis Tunstall_ Leandro von Werra_ Thomas Wolf -- O'Reilly Media, Sebastopol, CA, 2023 -- O'Reilly -- isbn13 9781098103248 -- 395be080797cf155cca03e53ba3848bd -- Anna.pdf",
+  "topic": "coding",
+  "chunks": 1283,
+  "importance": 0.7,
+  "links": []
+}

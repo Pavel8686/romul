@@ -1,0 +1,13 @@
+{
+  "id": "block_monopolistic_capital_sweden_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: monopolistic_capital_sweden",
+  "source": "monopolistic_capital_sweden.pdf",
+  "topic": "finance",
+  "chunks": 315,
+  "importance": 0.7,
+  "links": []
+}

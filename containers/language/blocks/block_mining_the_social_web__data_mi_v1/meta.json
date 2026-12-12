@@ -1,0 +1,13 @@
+{
+  "id": "block_mining_the_social_web__data_mi_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Mining the Social Web_ Data Mining Facebook, Twitter, -- Russell, Matthew A_, Klassen, Mikhail -- 3rd edition, Erscheinungsort nicht ermittelbar, 2019 -- isbn13 9781491973509 -- d1a74c6167e1ae37085ce0aabd71939f -- ",
+  "source": "Mining the Social Web_ Data Mining Facebook, Twitter, -- Russell, Matthew A_, Klassen, Mikhail -- 3rd edition, Erscheinungsort nicht ermittelbar, 2019 -- isbn13 9781491973509 -- d1a74c6167e1ae37085ce0aabd71939f -- .pdf",
+  "topic": "coding",
+  "chunks": 1924,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,6 @@
+{
+  "links": [
+    {"source": "block_real_macro_data_v1", "target": "block_macro_model_v1", "type": "excitatory", "weight": 0.95, "last_used": "2026-10-19", "reason": "источник данных для VAR"},
+    {"source": "block_real_macro_data_v1", "target": "block_market_data_v1", "type": "excitatory", "weight": 0.85, "last_used": "2026-10-19", "reason": "дополняет рыночные данные"}
+  ]
+}

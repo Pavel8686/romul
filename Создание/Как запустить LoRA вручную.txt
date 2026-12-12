@@ -1,0 +1,9 @@
+3. Как запустить LoRA вручную (сейчас)
+/adapters train coding — принудительно LoRA (rugpt3small, CPU, ~200 сек):
+
+powershell
+python scripts\chat.py
+text
+/adapters train coding
+/adapters train finance
+/quit

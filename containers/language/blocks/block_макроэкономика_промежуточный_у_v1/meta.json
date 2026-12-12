@@ -1,0 +1,13 @@
+{
+  "id": "block_макроэкономика_промежуточный_у_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Макроэкономика - промежуточный уровень -- Дементьев А_В_, Фридман А_А_ -- 2003 -- a612cbcdd7ef5d8653dcea1f5ed9200d -- Anna’s Archive",
+  "source": "Макроэкономика - промежуточный уровень -- Дементьев А_В_, Фридман А_А_ -- 2003 -- a612cbcdd7ef5d8653dcea1f5ed9200d -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 59,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_приключение_в_стиле_python_от__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Приключение в стиле Python_От основ Python к работающему -- Анни П_ -- 2024 -- Manning Publications Co_ LLC; Manning -- isbn13 9781633438897 -- 151d4a82366d5869fc773af809a61f93 -- Anna’s Archive",
+  "source": "Приключение в стиле Python_От основ Python к работающему -- Анни П_ -- 2024 -- Manning Publications Co_ LLC; Manning -- isbn13 9781633438897 -- 151d4a82366d5869fc773af809a61f93 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 530,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_vvedenie_v_sistem_teoriyu_kapi_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: vvedenie_v_sistem_teoriyu_kapitala",
+  "source": "vvedenie_v_sistem_teoriyu_kapitala.pdf",
+  "topic": "finance",
+  "chunks": 373,
+  "importance": 0.7,
+  "links": []
+}

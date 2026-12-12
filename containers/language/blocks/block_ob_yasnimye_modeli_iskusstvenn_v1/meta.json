@@ -1,0 +1,13 @@
+{
+  "id": "block_ob_yasnimye_modeli_iskusstvenn_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-20",
+  "version": "v1.1",
+  "description": "Знания из источника: ob-yasnimye-modeli-iskusstvennogo-intellekta-na-python-model-iskusstvennogo-intellekta-ob-yasneniya-s-ispol-zovaniem-bibliotek-rasshireniy-i-freymvorkov-na-osnove-yazyka-python",
+  "source": "ob-yasnimye-modeli-iskusstvennogo-intellekta-na-python-model-iskusstvennogo-intellekta-ob-yasneniya-s-ispol-zovaniem-bibliotek-rasshireniy-i-freymvorkov-na-osnove-yazyka-python.pdf",
+  "topic": "coding",
+  "chunks": 708,
+  "importance": 0.7,
+  "links": []
+}

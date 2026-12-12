@@ -1,0 +1,13 @@
+{
+  "id": "block_metodologiya_ekonomi_nauki_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: metodologiya_ekonomi_nauki",
+  "source": "metodologiya_ekonomi_nauki.pdf",
+  "topic": "finance",
+  "chunks": 1244,
+  "importance": 0.7,
+  "links": []
+}

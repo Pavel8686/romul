@@ -1,0 +1,13 @@
+{
+  "id": "block_mir_ekonom_i_mezdunar_ekon_otn_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: mir_ekonom_i_mezdunar_ekon_otn_2",
+  "source": "mir_ekonom_i_mezdunar_ekon_otn_2.pdf",
+  "topic": "finance",
+  "chunks": 2395,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_rol_mirovykh_deneg_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: rol_mirovykh_deneg",
+  "source": "rol_mirovykh_deneg.pdf",
+  "topic": "finance",
+  "chunks": 369,
+  "importance": 0.7,
+  "links": []
+}

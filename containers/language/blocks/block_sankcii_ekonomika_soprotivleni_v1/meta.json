@@ -1,0 +1,13 @@
+{
+  "id": "block_sankcii_ekonomika_soprotivleni_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: sankcii_ekonomika_soprotivleniya",
+  "source": "sankcii_ekonomika_soprotivleniya.pdf",
+  "topic": "finance",
+  "chunks": 858,
+  "importance": 0.7,
+  "links": []
+}

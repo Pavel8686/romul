@@ -1,0 +1,13 @@
+{
+  "id": "block_ai_and_machine_learning_for_co_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: AI and machine learning for coders _ a programmer's guide to -- Laurence Moroney; Andrew Ng; O'Reilly Media -- 1st edition, Sebastopol, California, -- isbn13 9781492078166 -- 62918086a7691706ce673ad7db94fd8f -- Ann",
+  "source": "AI and machine learning for coders _ a programmer's guide to -- Laurence Moroney; Andrew Ng; O'Reilly Media -- 1st edition, Sebastopol, California, -- isbn13 9781492078166 -- 62918086a7691706ce673ad7db94fd8f -- Ann.pdf",
+  "topic": "coding",
+  "chunks": 863,
+  "importance": 0.7,
+  "links": []
+}

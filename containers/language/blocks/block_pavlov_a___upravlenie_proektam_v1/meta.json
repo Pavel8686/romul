@@ -1,0 +1,13 @@
+{
+  "id": "block_pavlov_a___upravlenie_proektam_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Pavlov_A_-_Upravlenie_proektami_na_osnove_standarta_PMI_PMBOK_Izlozhenie_metodologii_i_opyt_primenenia_-_2021",
+  "source": "Pavlov_A_-_Upravlenie_proektami_na_osnove_standarta_PMI_PMBOK_Izlozhenie_metodologii_i_opyt_primenenia_-_2021.pdf",
+  "topic": "finance",
+  "chunks": 591,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_gosregul_ekonomiki_morozova_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: gosregul_ekonomiki_morozova",
+  "source": "gosregul_ekonomiki_morozova.pdf",
+  "topic": "finance",
+  "chunks": 790,
+  "importance": 0.7,
+  "links": []
+}

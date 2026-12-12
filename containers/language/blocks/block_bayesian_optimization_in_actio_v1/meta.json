@@ -1,0 +1,13 @@
+{
+  "id": "block_bayesian_optimization_in_actio_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Bayesian Optimization in Action -- Quan Nguyen -- 1, 2023 -- Manning Publications Co_ LLC -- isbn13 9781633439078 -- 9ad1893fbe216fef490a55cadf08fe5c -- Anna’s Archive",
+  "source": "Bayesian Optimization in Action -- Quan Nguyen -- 1, 2023 -- Manning Publications Co_ LLC -- isbn13 9781633439078 -- 9ad1893fbe216fef490a55cadf08fe5c -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1168,
+  "importance": 0.7,
+  "links": []
+}

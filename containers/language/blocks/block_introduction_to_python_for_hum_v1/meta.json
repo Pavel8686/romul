@@ -1,0 +1,13 @@
+{
+  "id": "block_introduction_to_python_for_hum_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Introduction to Python for Humanists -- William J_ B_ Mattingly -- Chapman & Hall_CRC the Python series, First edition, Boca -- CRC Press_Chapman & -- isbn13 9781000884531 -- 6ea59a53a1ca28f63ae24f3db6b96273 -- Ann",
+  "source": "Introduction to Python for Humanists -- William J_ B_ Mattingly -- Chapman & Hall_CRC the Python series, First edition, Boca -- CRC Press_Chapman & -- isbn13 9781000884531 -- 6ea59a53a1ca28f63ae24f3db6b96273 -- Ann.pdf",
+  "topic": "coding",
+  "chunks": 1001,
+  "importance": 0.7,
+  "links": []
+}

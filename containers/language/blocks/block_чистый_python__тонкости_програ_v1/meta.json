@@ -1,0 +1,13 @@
+{
+  "id": "block_чистый_python__тонкости_програ_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Чистый Python_ Тонкости программирования для профи -- Ден Бейдер -- Библиотека программиста, 2024 -- Питер -- isbn13 9781775093305 -- 6394f81fafd354c277e6b29436a1f1df -- Anna’s Archive",
+  "source": "Чистый Python_ Тонкости программирования для профи -- Ден Бейдер -- Библиотека программиста, 2024 -- Питер -- isbn13 9781775093305 -- 6394f81fafd354c277e6b29436a1f1df -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 622,
+  "importance": 0.7,
+  "links": []
+}

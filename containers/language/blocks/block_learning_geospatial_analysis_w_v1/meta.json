@@ -1,0 +1,13 @@
+{
+  "id": "block_learning_geospatial_analysis_w_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Learning Geospatial Analysis with Python - Fourth Edition_ -- Joel Lawhead -- 4th ed_, PS, 2023 -- Packt Publishing Limited -- isbn13 9781837636853 -- 6e7c2e65b23b921613fa1c41e8659e3c -- Anna’s Archive",
+  "source": "Learning Geospatial Analysis with Python - Fourth Edition_ -- Joel Lawhead -- 4th ed_, PS, 2023 -- Packt Publishing Limited -- isbn13 9781837636853 -- 6e7c2e65b23b921613fa1c41e8659e3c -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 941,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_tetlok_f_gardner_d_dumai_medle_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: tetlok_f_gardner_d_dumai_medlenno_predskazyvai_tochno_iskuss",
+  "source": "tetlok_f_gardner_d_dumai_medlenno_predskazyvai_tochno_iskuss.pdf",
+  "topic": "finance",
+  "chunks": 854,
+  "importance": 0.7,
+  "links": []
+}

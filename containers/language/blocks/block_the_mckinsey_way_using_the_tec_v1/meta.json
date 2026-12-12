@@ -1,0 +1,13 @@
+{
+  "id": "block_the_mckinsey_way_using_the_tec_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: The_McKinsey_Way_Using_the_Techniques_of_the_Wo",
+  "source": "The_McKinsey_Way_Using_the_Techniques_of_the_Wo.pdf",
+  "topic": "finance",
+  "chunks": 354,
+  "importance": 0.7,
+  "links": []
+}

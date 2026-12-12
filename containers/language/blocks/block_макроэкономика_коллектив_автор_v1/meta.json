@@ -1,0 +1,13 @@
+{
+  "id": "block_макроэкономика_коллектив_автор_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Макроэкономика -- Коллектив авторов -- 0 -- Сибирский федеральный университет -- fef6a34fa54fcc571cd2d80e45bd4e4f -- Anna’s Archive",
+  "source": "Макроэкономика -- Коллектив авторов -- 0 -- Сибирский федеральный университет -- fef6a34fa54fcc571cd2d80e45bd4e4f -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 340,
+  "importance": 0.7,
+  "links": []
+}

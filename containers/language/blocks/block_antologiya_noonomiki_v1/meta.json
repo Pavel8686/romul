@@ -1,0 +1,13 @@
+{
+  "id": "block_antologiya_noonomiki_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: antologiya_noonomiki",
+  "source": "antologiya_noonomiki.pdf",
+  "topic": "finance",
+  "chunks": 879,
+  "importance": 0.7,
+  "links": []
+}

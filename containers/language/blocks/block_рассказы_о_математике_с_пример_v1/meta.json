@@ -1,0 +1,13 @@
+{
+  "id": "block_рассказы_о_математике_с_пример_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Рассказы о математике с примерами на языках Python и С -- Елисеев Д -- 2017 -- 9bcd7427ced5f0beff2819d1be01f13e -- Anna’s Archive",
+  "source": "Рассказы о математике с примерами на языках Python и С -- Елисеев Д -- 2017 -- 9bcd7427ced5f0beff2819d1be01f13e -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 118,
+  "importance": 0.7,
+  "links": []
+}

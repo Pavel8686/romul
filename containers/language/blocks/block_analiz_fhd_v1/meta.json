@@ -1,0 +1,13 @@
+{
+  "id": "block_analiz_fhd_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: analiz_fhd",
+  "source": "analiz_fhd.pdf",
+  "topic": "finance",
+  "chunks": 804,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,20 @@
+{
+  "links": [
+    {
+      "source": "block_rag_v1",
+      "target": "block_vector_store_v1",
+      "type": "excitatory",
+      "weight": 0.95,
+      "last_used": "2026-10-17",
+      "reason": "ищет релевантные chunks"
+    },
+    {
+      "source": "block_rag_v1",
+      "target": "block_embedder_v1",
+      "type": "excitatory",
+      "weight": 0.85,
+      "last_used": "2026-10-17",
+      "reason": "использует embedder для поиска"
+    }
+  ]
+}

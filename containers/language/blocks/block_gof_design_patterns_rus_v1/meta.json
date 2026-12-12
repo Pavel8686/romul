@@ -1,0 +1,13 @@
+{
+  "id": "block_gof_design_patterns_rus_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: GOF_Design_Patterns(rus)",
+  "source": "GOF_Design_Patterns(rus).pdf",
+  "topic": "coding",
+  "chunks": 979,
+  "importance": 0.7,
+  "links": []
+}

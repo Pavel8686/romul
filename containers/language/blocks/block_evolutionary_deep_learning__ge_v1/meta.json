@@ -1,0 +1,13 @@
+{
+  "id": "block_evolutionary_deep_learning__ge_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Evolutionary Deep Learning_ Genetic algorithms and neural -- Micheal Lanham -- 1, 2023 -- Manning Publications _ Simon and Schuster -- isbn13 9781617299520 -- 7fe57c5dd7b6952e0eceeabd41979ae5 -- Anna’s Archive",
+  "source": "Evolutionary Deep Learning_ Genetic algorithms and neural -- Micheal Lanham -- 1, 2023 -- Manning Publications _ Simon and Schuster -- isbn13 9781617299520 -- 7fe57c5dd7b6952e0eceeabd41979ae5 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 979,
+  "importance": 0.7,
+  "links": []
+}

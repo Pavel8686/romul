@@ -1,0 +1,13 @@
+{
+  "id": "block_fel15e234_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: fel15E234",
+  "source": "fel15E234.pdf",
+  "topic": "finance",
+  "chunks": 261,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,12 @@
+{
+  "links": [
+    {
+      "source": "block_task_generator_v1",
+      "target": "block_self_learning_v1",
+      "type": "excitatory",
+      "weight": 0.95,
+      "last_used": "2026-10-19",
+      "reason": "источник задач для обучения"
+    }
+  ]
+}

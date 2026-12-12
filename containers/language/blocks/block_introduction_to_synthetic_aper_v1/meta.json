@@ -1,0 +1,13 @@
+{
+  "id": "block_introduction_to_synthetic_aper_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Introduction to Synthetic Aperture Radar Using Python and -- Andy Harrison -- Norwood, MA, 2022 -- Artech House Publishers -- isbn13 9781630818647 -- ad822120c315490f1865a633ce02b6d3 -- Anna’s Archive",
+  "source": "Introduction to Synthetic Aperture Radar Using Python and -- Andy Harrison -- Norwood, MA, 2022 -- Artech House Publishers -- isbn13 9781630818647 -- ad822120c315490f1865a633ce02b6d3 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 632,
+  "importance": 0.7,
+  "links": []
+}

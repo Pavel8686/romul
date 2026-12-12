@@ -1,0 +1,13 @@
+{
+  "id": "block_карьеры_по_добыче_алмазов_в_ро_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Карьеры по добыче алмазов в России из космоса",
+  "source": "Карьеры по добыче алмазов в России из космоса.pdf",
+  "topic": "finance",
+  "chunks": 3,
+  "importance": 0.7,
+  "links": []
+}

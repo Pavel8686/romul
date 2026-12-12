@@ -1,0 +1,13 @@
+{
+  "id": "block_learn_amazon_sagemaker___a_gui_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Learn Amazon SageMaker _ A Guide to Building, Training, and -- Julien Simon, Francesco Pochetti -- 1st edition, Erscheinungsort nicht ermittelbar, -- isbn13 9781800203594 -- 9723f895d614b6f3465ca91b8ae856d5 -- Anna",
+  "source": "Learn Amazon SageMaker _ A Guide to Building, Training, and -- Julien Simon, Francesco Pochetti -- 1st edition, Erscheinungsort nicht ermittelbar, -- isbn13 9781800203594 -- 9723f895d614b6f3465ca91b8ae856d5 -- Anna.pdf",
+  "topic": "coding",
+  "chunks": 944,
+  "importance": 0.7,
+  "links": []
+}

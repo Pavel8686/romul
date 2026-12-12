@@ -1,0 +1,15 @@
+{
+  "id": "block_link_v1",
+  "type": "core_block",
+  "container": "core",
+  "created": "2026-10-15",
+  "version": "v0.11",
+  "description": "Синапс Romul: связь между блоками. Усиление, затухание, сериализация.",
+  "source": "scripts/link.py",
+  "artifacts": [],
+  "api": ["strengthen", "decay", "is_weak", "age_days", "to_dict", "from_dict"],
+  "importance": 0.9,
+  "links": [
+    {"to": "block_links_manager_v1", "reason": "управляется менеджером"}
+  ]
+}

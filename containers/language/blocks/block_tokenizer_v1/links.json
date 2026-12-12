@@ -1,0 +1,12 @@
+{
+  "links": [
+    {
+      "source": "block_tokenizer_v1",
+      "target": "block_data_loader_v1",
+      "type": "excitatory",
+      "weight": 0.5,
+      "last_used": "2026-10-15",
+      "reason": "работает с data/corpus/corpus_v1.txt"
+    }
+  ]
+}

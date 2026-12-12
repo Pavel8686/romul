@@ -1,0 +1,13 @@
+{
+  "id": "block_bug_bounty_автоматизация_с_пом_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Bug Bounty автоматизация с помощью Python_ Секреты охоты за -- Syed Abuthahir -- United States_, 2020 -- Independantly Published -- isbn13 9798676655990 -- 23b3133d13052490c0432abae5bef093 -- Anna’s Archive",
+  "source": "Bug Bounty автоматизация с помощью Python_ Секреты охоты за -- Syed Abuthahir -- United States_, 2020 -- Independantly Published -- isbn13 9798676655990 -- 23b3133d13052490c0432abae5bef093 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 75,
+  "importance": 0.7,
+  "links": []
+}

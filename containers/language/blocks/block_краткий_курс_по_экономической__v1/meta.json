@@ -1,0 +1,13 @@
+{
+  "id": "block_краткий_курс_по_экономической__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Краткий курс по экономической теории для иностранных -- МАМИ -- 0 -- 3250ace67d14d8788d5f5043fa83167e -- Anna’s Archive",
+  "source": "Краткий курс по экономической теории для иностранных -- МАМИ -- 0 -- 3250ace67d14d8788d5f5043fa83167e -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 141,
+  "importance": 0.7,
+  "links": []
+}

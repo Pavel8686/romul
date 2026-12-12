@@ -1,0 +1,13 @@
+{
+  "id": "block_sotsializm_ekonomicheskiy_rasc_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: sotsializm_ekonomicheskiy_raschet",
+  "source": "sotsializm_ekonomicheskiy_raschet.pdf",
+  "topic": "finance",
+  "chunks": 1592,
+  "importance": 0.7,
+  "links": []
+}

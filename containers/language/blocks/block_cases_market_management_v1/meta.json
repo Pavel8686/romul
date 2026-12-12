@@ -1,0 +1,13 @@
+{
+  "id": "block_cases_market_management_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: cases_market_management",
+  "source": "cases_market_management.pdf",
+  "topic": "finance",
+  "chunks": 219,
+  "importance": 0.7,
+  "links": []
+}

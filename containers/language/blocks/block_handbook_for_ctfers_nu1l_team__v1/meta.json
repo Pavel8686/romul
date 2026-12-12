@@ -1,0 +1,13 @@
+{
+  "id": "block_handbook_for_ctfers_nu1l_team__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Handbook for CTFers -- Nu1L Team -- 1st ed_ 2022, Singapore, 2022 -- Springer Nature Singapore _ Imprint_ Springer -- isbn13 9789811903359 -- dce4c0016a80787727ebcdab463588a1 -- Anna’s Archive",
+  "source": "Handbook for CTFers -- Nu1L Team -- 1st ed_ 2022, Singapore, 2022 -- Springer Nature Singapore _ Imprint_ Springer -- isbn13 9789811903359 -- dce4c0016a80787727ebcdab463588a1 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1655,
+  "importance": 0.7,
+  "links": []
+}

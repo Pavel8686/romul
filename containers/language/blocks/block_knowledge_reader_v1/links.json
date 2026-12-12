@@ -1,0 +1,20 @@
+{
+  "links": [
+    {
+      "source": "block_knowledge_reader_v1",
+      "target": "block_vector_store_v1",
+      "type": "excitatory",
+      "weight": 0.95,
+      "last_used": "2026-10-17",
+      "reason": "загружает chunks в векторное хранилище"
+    },
+    {
+      "source": "block_knowledge_reader_v1",
+      "target": "block_memory_v1",
+      "type": "excitatory",
+      "weight": 0.7,
+      "last_used": "2026-10-17",
+      "reason": "создаёт knowledge_blocks для каждого источника"
+    }
+  ]
+}

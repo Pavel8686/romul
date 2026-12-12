@@ -1,0 +1,13 @@
+{
+  "id": "block_novyj_vzglyad_na_bogatstvo_nar_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: novyj_vzglyad_na_bogatstvo_narodov",
+  "source": "novyj_vzglyad_na_bogatstvo_narodov.pdf",
+  "topic": "finance",
+  "chunks": 656,
+  "importance": 0.7,
+  "links": []
+}

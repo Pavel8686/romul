@@ -1,0 +1,36 @@
+{
+  "links": [
+    {
+      "source": "block_financial_advisor_v1",
+      "target": "block_market_data_v1",
+      "type": "excitatory",
+      "weight": 0.95,
+      "last_used": "2026-10-18",
+      "reason": "использует котировки"
+    },
+    {
+      "source": "block_financial_advisor_v1",
+      "target": "block_technical_analysis_v1",
+      "type": "excitatory",
+      "weight": 0.95,
+      "last_used": "2026-10-18",
+      "reason": "использует индикаторы"
+    },
+    {
+      "source": "block_financial_advisor_v1",
+      "target": "block_news_analysis_v1",
+      "type": "excitatory",
+      "weight": 0.85,
+      "last_used": "2026-10-18",
+      "reason": "использует новости"
+    },
+    {
+      "source": "block_financial_advisor_v1",
+      "target": "block_forecast_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-18",
+      "reason": "использует прогноз"
+    }
+  ]
+}

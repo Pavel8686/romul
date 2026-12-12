@@ -1,0 +1,13 @@
+{
+  "id": "block_python__подробный_справочник_б_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python_ Подробный справочник -- Бизли, Дэвид -- High tech, 4-е изд_, Санкт-Петербург, Москва, Russia, 2010 -- Символ-Плюс -- isbn13 9780672329784 -- 8d4f8b5106d432273ad370076f16a77d -- Anna’s Archive",
+  "source": "Python_ Подробный справочник -- Бизли, Дэвид -- High tech, 4-е изд_, Санкт-Петербург, Москва, Russia, 2010 -- Символ-Плюс -- isbn13 9780672329784 -- 8d4f8b5106d432273ad370076f16a77d -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 2747,
+  "importance": 0.7,
+  "links": []
+}

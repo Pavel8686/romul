@@ -1,0 +1,279 @@
+📋 Полный промт для нового чата Romul v4.7 → v5.0
+Скопируй всё ниже в новый чат. Это — полный контекст (что сделано, что сломано, что дальше). В конце — список книг (которые ты уже сохранил + что добавить).
+
+markdown
+# Промт для нового чата: Romul v4.7 → v5.0
+
+Скопируй всё, что ниже, в новый чат. Это даст полный контекст: что такое Romul, что сделано, что сломано, что делать дальше.
+
+---
+
+## КТО ТАКОЙ ROMUL
+
+Romul — модульный эволюционирующий ИИ на Python, вдохновлённый мозгом. Строится с v0.0 (эмбрион) до v4.7 (coding-ассистент). Цель — создать локального ассистента, который:
+- отвечает по знаниям (RAG по **113 142 chunks** из **94 книг**);
+- маршрутизирует запросы (finance/coding/general);
+- считает макроэкономику (VAR на statsmodels);
+- даёт финансовые советы (rule-based + DQN);
+- **генерирует Python-код** (CodeGenerator, 28 шаблонов + Qwen2.5-7B);
+- **тестирует код** (TestGenerator, 15 шаблонов + pytest 9.1.1);
+- **оценивает код** (CodeReviewer, 0–100);
+- **учится сам** (SelfLearningLoop, `/learn start easy 5`);
+- **работает на CPU** (34.1 GB RAM, 16 логических ядер, без GPU).
+
+**Архитектура:** Ядро (Core) → 12 контейнеров → 65 блоков → 131 связь. Версия в `core/identity.json` = **3.32** (функционально — **4.7**). Регрессия: `python tests/regression_v3.28.py` → **36/36 PASSED**.
+
+---
+
+## ЧТО СДЕЛАНО (v3.32 → v4.7) — 13 блоков
+
+### V3.32 — «RL-помощник» (2026-10-25) ✅
+- TradingEnv (gymnasium, 3 действия), DQNAgent, FinancialAdvisorRL.
+- `/advise`, `/rl train|backtest|status`.
+
+### V4.0.2-lite — «Saiga-7B на CPU» (2026-10-25) ✅
+- Saiga-7B Q4_K_M (4.37 GB), `/generate-instruct`, `/ask --llm`.
+- 8.5 tok/s, 54.4 сек `/ask --llm`.
+
+### V3.33 — «Честный RL на 841 дне» (2026-10-25) ✅
+- prices: 257 → 841 дней (MOEX).
+- DQN: +4.97% vs B&H −13.00%, `honest`.
+
+### V3.33.2 — «RL на полных данных (1235 дней)» (2026-10-26) ✅
+- ЦБ (398 записей) + MOEX (841) = **1235** дней.
+- DQN: +0.82% vs B&H −0.90%, `honest`.
+
+### V3.33.3 — «Стабильность: 2 бага из журнала + 3 новых» (2026-10-26) ✅
+- `UnknownMemory.archive_old()` — ищет в `level_1..4` (было в корне).
+- `InboxWatcher.scan()` — `state.append` только при `result`, `_save_state` после каждого.
+- `_process_file` — traceback в `except`.
+
+### V4.0.3 — «Qwen2.5-7B вместо Saiga» (2026-10-26) ✅
+- Qwen2.5-7B-Instruct Q4_K_M (4.68 GB, bartowski).
+- 8.2 tok/s, `/ask --llm` **29.8 сек** (Saiga — 54.4, **1.8×** быстрее).
+- Без галлюцинаций (Saiga — «ноль-аритмегия»).
+
+### V4.1 — «Coding: Router + CodeGenerator» (2026-10-26) ✅
+- Router: `CODING_KEYWORDS` +30 терминов, **9/9** coding.
+- CodeGenerator: +6 шаблонов (`binary_search`, `is_palindrome`, `bubble_sort`, `Stack`, `memoize`, `inorder`), `"класс"` → `"мой класс"`, **9/9** правильных.
+
+### V4.2 — «CodeGenerator: Qwen fallback + stop-tokens + dedup» (2026-10-26) ✅
+- `_generate_llm` — Qwen (вместо rugpt3small).
+- `/code <задача>` в чате.
+- stop-tokens + post-processing (1 вариант).
+- `_find_template` — exact + длинные.
+- `import` + `def/class`, dedup.
+
+### V4.2.1 — «/code --test: sandbox» (2026-10-26) ✅
+- `sandbox.py` — subprocess + timeout + SAFE_BUILTINS (re, csv, math, json, datetime, typing).
+- `/code --test` — sandbox.
+
+### V4.2.2 — «/help: /code [--test]» (2026-10-26) ✅
+- `/help` — `/code [--test]`.
+
+### V4.3 — «RAG-книги: алгоритмы, паттерны, best practices» (2026-10-26) ✅
+- **9 книг**: Grokking (380), CLRS (3570), Goodrich (2250), Dasgupta (880), Effective Python (1058), Clean Code (1199), GoF (978), McConnell (913), Warren (1365).
+- `knowledge_coding`: 30 668 → **43 261** (+41%).
+- `_KNOWN_TERMS` +20 русских (`одиночка`, `singleton`, `стек`, `stack`).
+- `QUERY_SYNONYMS` +17.
+- `min_chunks=2`, `distance<0.5`.
+- `_expand_query` — история только для <3 слов.
+- `category_details` — batch 500.
+
+### V4.4 — «TestGenerator: pytest для кода» (2026-10-26) ✅
+- `test_generator.py`: 12 шаблонов + Qwen fallback.
+- `/code --test` — pytest (9.1.1).
+- `(?P<fn>...)` — захват имени.
+
+### V4.5 — «CodeReviewer: оценка кода 0–100» (2026-10-26) ✅
+- `code_reviewer.py`: 6 проверок (ast, длина, аргументы, сложность, строки, docstrings, print).
+- `/code --review`.
+- `while args[0] in ("--test", "--review")` — 2 флага в любом порядке.
+
+### V4.6 — «TestGenerator: +3 шаблона, pytest tail» (2026-10-26) ✅
+- +3 шаблона (`merge_sort`, `Queue`, `memo_fib`) → 15.
+- `[pytest tail]` при FAIL (30 строк).
+
+### V4.7 — «/learn: Qwen + прогресс» (2026-10-26) ✅
+- `use_llm=True` в `_one_iteration` (Qwen).
+- `_is_learnable` — `trials=3` (было 10).
+- `too easy` → `knowledge_added++`.
+
+---
+
+## ТЕКУЩЕЕ СОСТОЯНИЕ
+Chunks: 113 142
+
+Книг: 94 (85 + 9 новых)
+
+coding: 43 279 (9 книг: CLRS, Goodrich, ...)
+
+finance: 69 855
+
+Контейнеров: 12 | Блоков: 65 | Связей: 131
+
+Qwen2.5-7B-Instruct Q4_K_M (4.68 GB, 8.2 tok/s)
+
+Saiga-7B Q4_K_M (4.37 GB, бэкап)
+
+CodeGenerator: 28 шаблонов + Qwen fallback
+
+TestGenerator: 15 шаблонов + Qwen fallback
+
+CodeReviewer: 6 проверок
+
+pytest 9.1.1
+
+Регрессия: 36/36
+
+/learn: 100% (5/5)
+
+text
+
+---
+
+## ЧТО СЛОМАНО / НЕ РАБОТАЕТ
+
+### 1. LoRA **устарела** (не критично)
+- `finance`: 67 427 → 69 855 (**+2428**, Sullivan/Sheffrin OCR);
+- `coding`: 26 966 → 43 279 (**+16313**, 9 книг);
+- `/adapters check --dry-run` → 🔄 переобучить.
+- **Решение:** отложить до GPU (CPU — часы). RAG уже содержит книги.
+
+### 2. `/graph neighbors` — слишком много (100+ соседей)
+- Мусор (`'C)ll\'IMЫ'`, `'NIЛрд'`) — артефакты OCR.
+- **Фикс:** `--limit 20` (5 мин).
+
+### 3. `/temporal compare` = `timeline`
+- Не сравнивает эпохи (только статистика).
+- **Фикс:** 2 даты (30 мин).
+
+### 4. `/learn stop` — слиплось при Enter ×10
+- Не баг, пользователь виноват.
+
+### 5. `Promoted: 0` в консолидации
+- Записи не набрали importance > 0.5 (свежие) — OK.
+
+### 6. `Retrospection: 0 из 1`
+- 1 unknown не разрешён — OK.
+
+---
+
+## ЧТО ДЕЛАТЬ ДАЛЬШЕ (v4.8 → v5.0)
+
+### Приоритет 1: LoRA на GPU (v4.8)
+- Дождаться GPU (RTX 3060 12 GB / 4060 Ti 16 GB);
+- `/adapters train finance` (минуты);
+- `/adapters train coding` (минуты);
+- Сравнить `/code` с LoRA vs без.
+
+### Приоритет 2: Книги для coding (v4.9)
+- **5 легальных** бесплатных (Python for Everybody, Think Python, Problem Solving with Algorithms, Architecture Patterns, A Byte of Python);
+- `_ocr_ingest.py` → `knowledge_coding` +5000–10000 chunks.
+
+### Приоритет 3: E5-эмбеддер (v4.10)
+- `intfloat/multilingual-e5-base` (вместо paraphrase-multilingual-MiniLM);
+- Лучше русский RAG (dist 0.4 → 0.3);
+- Переэмбеддинг 113 142 chunks (2–4 ч CPU).
+
+### Приоритет 4: `/graph neighbors --limit 20` (5 мин)
+### Приоритет 5: `/temporal compare` (30 мин)
+### Приоритет 6: `/learn` + TestGenerator + CodeReviewer (v4.11, 1 ч)
+- `_one_iteration` + pytest + review.
+
+### Приоритет 7: `/improve` — Self-Improvement Loop (V3.8)
+- `health_score` 75.8 → 80+.
+
+---
+
+## КНИГИ: что **уже** сохранено (9) + что **добавить**
+
+### **Сохранено** в `D:\Romul\data\inbox\books\coding\` (9):
+1. **Grokking Algorithms** (Bhhargava) — 380 chunks;
+2. **CLRS** (Introduction to Algorithms, EN) — 3570 chunks;
+3. **Goodrich** (Data Structures and Algorithms in Python) — 2250 chunks;
+4. **Dasgupta** (Алгоритмы, рус.) — 880 chunks;
+5. **Effective Python** (Slatkin, 2nd ed.) — 1058 chunks;
+6. **Clean Code** (Martin, рус.) — 1199 chunks;
+7. **GoF** (Design Patterns, рус.) — 978 chunks;
+8. **McConnell** (Анализ алгоритмов, рус.) — 913 chunks;
+9. **Warren** (Алгоритмические трюки, рус.) — 1365 chunks.
+
+### **Скачать** (легально, бесплатно) — **5**:
+1. **Python for Everybody** (Severance) — py4e.com (CC BY);
+2. **Think Python 3rd** (Downey) — greenteapress.com (free);
+3. **Problem Solving with Algorithms and Data Structures Using Python** (Miller, Ranum) — runestone.academy (free);
+4. **Architecture Patterns with Python** (Percival, Gregory) — cosmicpython.com (free);
+5. **A Byte of Python** (Swaroop) — CC BY-SA (free).
+
+### **Купить** (опционально) — **5**:
+1. **Python Crash Course** (Matthes, 3rd ed.);
+2. **Python Testing with pytest** (Okken, 2nd ed.);
+3. **Fluent Python** (Ramalho, 2nd ed.) — **уже есть** в `knowledge_coding` (2905), но **3rd ed.** лучше;
+4. **Effective Python** (Slatkin, 3rd ed.) — **уже есть** 2nd;
+5. **CPython Internals** (Shaw) — **для** **глубины**.
+
+### **Не** **рекомендую**: Anna's Archive, libgen — **пиратство**, **риск**.
+
+---
+
+## СТРУКТУРА ФАЙЛОВ (ключевые)
+D:\Romul
+├── scripts
+│ ├── chat.py # CLI (/ask, /code, /learn, /improve, /advise, /macro, /discover, /graph, /temporal, /reflect, /events, /knowledge, /adapters)
+│ ├── router.py # finance/coding/general
+│ ├── rag.py # BM25+cosine, QUERY_SYNONYMS, _expand_query, min_chunks=2, distance<0.5
+│ ├── vector_store.py # ChromaDB, batch ≤ 5000
+│ ├── macro_var.py # statsmodels VAR
+│ ├── self_learning.py # /learn (Qwen + trials=3 + knowledge_added++)
+│ ├── code_generator.py # 28 шаблонов + Qwen fallback
+│ ├── test_generator.py # 15 шаблонов + Qwen fallback + (?P<fn>)
+│ ├── code_reviewer.py # 6 проверок, 0–100
+│ ├── sandbox.py # subprocess + timeout + SAFE_BUILTINS
+│ ├── trading_env.py # gymnasium.Env
+│ ├── rl_agent.py # DQNAgent
+│ ├── financial_advisor_rl.py
+│ └── _ocr_ingest.py # Tesseract + Poppler
+├── models
+│ ├── v4.0
+│ │ ├── Qwen2.5-7B-Instruct-Q4_K_M.gguf (4.68 GB) ← рабочий
+│ │ └── saiga-7b.Q4_K_M.gguf (4.37 GB) ← бэкап
+│ └── v3.32\ (18 файлов)
+├── data
+│ ├── finance.db # prices (1272 дня), events, news, macro
+│ ├── vector_db\ # ChromaDB (113 142 chunks)
+│ └── inbox\books\coding\ # 9 книг (processed) + 5 новых (если скачал)
+└── tests
+└── regression_v3.28.py # 36/36
+
+text
+
+---
+
+## ПРОВЕРКИ ДЛЯ НОВОГО ЧАТА
+
+1. `python scripts\chat.py` → `/version` (3.32).
+2. `python tests\regression_v3.28.py` → 36/36.
+3. `python -c "import llama_cpp; print(llama_cpp.__version__)"` → 0.3.36.
+4. `Get-Item .\models\v4.0\*.gguf` → Qwen + Saiga.
+5. `/knowledge stats` → 94 книги, 113 142 chunks.
+
+---
+
+## ОДНОЙ СТРОКОЙ
+
+Romul v4.7: 113 142 chunks, 94 книги, 12/65/131, Qwen2.5-7B (8.2 tok/s), CodeGenerator (28 шаблонов + Qwen), TestGenerator (15 + pytest 9.1.1), CodeReviewer (6 проверок), `/learn` 100%, 36/36 регрессия. LoRA устарела (`finance +2428`, `coding +16313`), отложена до GPU. Дальше: **5 книг** (Python for Everybody, Think Python, Problem Solving, Architecture Patterns, A Byte of Python) → `_ocr_ingest.py` → **LoRA на GPU** → **E5-эмбеддер**. Скачать: `download_legal_books.py`.
+
+---
+
+## ЧТО ПРИСЛАТЬ В НОВЫЙ ЧАТ
+
+1. `/version` (3.32) + `/knowledge stats` (94 книги, 113 142 chunks).
+2. `python tests\regression_v3.28.py` → 36/36.
+3. `Get-Item .\models\v4.0\*.gguf` (Qwen + Saiga).
+4. `Get-ChildItem .\data\inbox\books\coding\` (9 + 5 новых?).
+5. `/adapters check --dry-run` (LoRA устарела?).
+
+С этого начнём. Если книги скачал — `_ocr_ingest.py` → `knowledge_coding`. Если нет — `download_legal_books.py`.
+
+Этот ответ сгенерирован AI, только для справки.

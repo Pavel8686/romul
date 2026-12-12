@@ -1,0 +1,17 @@
+{
+  "id": "block_scientific_discovery_v1",
+  "type": "skill_block",
+  "container": "meta",
+  "created": "2026-10-19",
+  "version": "v3.5",
+  "description": "Научные открытия: противоречия, пробелы, гипотезы",
+  "source": "scripts/scientific_discovery.py",
+  "api": ["find_contradictions", "find_gaps", "generate_hypotheses", "discover", "stats"],
+  "features": ["contradiction_detection", "gap_analysis", "hypothesis_generation"],
+  "importance": 1.0,
+  "links": [
+    {"to": "block_vector_store_v1", "reason": "ищет знания"},
+    {"to": "block_temporal_knowledge_v1", "reason": "использует временную ось"},
+    {"to": "block_llm_v1", "reason": "генерирует гипотезы"}
+  ]
+}

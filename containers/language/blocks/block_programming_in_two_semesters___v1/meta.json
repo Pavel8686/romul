@@ -1,0 +1,13 @@
+{
+  "id": "block_programming_in_two_semesters___v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Programming in Two Semesters_ Using Python and Java (Texts -- Quentin Charatan, Aaron Kans -- Texts in Computer Science, Texts in Computer Science, -- isbn13 9783031013256 -- 55a915836849b6b5fefab68ca5af4429 -- Ann",
+  "source": "Programming in Two Semesters_ Using Python and Java (Texts -- Quentin Charatan, Aaron Kans -- Texts in Computer Science, Texts in Computer Science, -- isbn13 9783031013256 -- 55a915836849b6b5fefab68ca5af4429 -- Ann.pdf",
+  "topic": "coding",
+  "chunks": 1593,
+  "importance": 0.7,
+  "links": []
+}

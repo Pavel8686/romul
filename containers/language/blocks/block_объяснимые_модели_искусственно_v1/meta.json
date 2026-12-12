@@ -1,0 +1,13 @@
+{
+  "id": "block_объяснимые_модели_искусственно_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Объяснимые модели искусственного интеллекта на Python_ -- Прадипта Мишра -- Springer Nature, [Place of publication not identified], 2022 -- ДМК Пресс -- isbn13 9781484271575 -- d014ce4378d6eccbd4b5dc56d6f13b49 -- A",
+  "source": "Объяснимые модели искусственного интеллекта на Python_ -- Прадипта Мишра -- Springer Nature, [Place of publication not identified], 2022 -- ДМК Пресс -- isbn13 9781484271575 -- d014ce4378d6eccbd4b5dc56d6f13b49 -- A.pdf",
+  "topic": "coding",
+  "chunks": 708,
+  "importance": 0.7,
+  "links": []
+}

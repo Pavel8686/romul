@@ -1,0 +1,13 @@
+{
+  "id": "block_introduction_to_computer_scien_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Introduction to computer science using Python _ a -- Charles Dierbach -- 1, 2012-11-30 -- John Wiley & Sons, Incorporated -- isbn13 9780470555156 -- 2c0804af92a7fe10cda7b8cf5d2e7c41 -- Anna’s Archive",
+  "source": "Introduction to computer science using Python _ a -- Charles Dierbach -- 1, 2012-11-30 -- John Wiley & Sons, Incorporated -- isbn13 9780470555156 -- 2c0804af92a7fe10cda7b8cf5d2e7c41 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1525,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_валдайцев_с_в_оценка_бизнеса_2_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Валдайцев С.В. - Оценка бизнеса - 2004",
+  "source": "Валдайцев С.В. - Оценка бизнеса - 2004.pdf",
+  "topic": "finance",
+  "chunks": 1019,
+  "importance": 0.7,
+  "links": []
+}

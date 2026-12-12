@@ -1,0 +1,13 @@
+{
+  "id": "block_liquidity_management__a_fundin_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Liquidity_Management-_A_Funding_Risk_Handbook",
+  "source": "Liquidity_Management-_A_Funding_Risk_Handbook.pdf",
+  "topic": "finance",
+  "chunks": 506,
+  "importance": 0.7,
+  "links": []
+}

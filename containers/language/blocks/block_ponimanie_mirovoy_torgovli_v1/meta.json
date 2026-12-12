@@ -1,0 +1,13 @@
+{
+  "id": "block_ponimanie_mirovoy_torgovli_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ponimanie_mirovoy_torgovli",
+  "source": "ponimanie_mirovoy_torgovli.pdf",
+  "topic": "finance",
+  "chunks": 714,
+  "importance": 0.7,
+  "links": []
+}

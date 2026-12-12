@@ -1,0 +1,13 @@
+{
+  "id": "block_let_s_talk_python_meap_v06_pav_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Let's Talk Python (MEAP V06) -- Pavel Anni -- 2023 -- Manning Publications -- 211f93ce0dc3523e69834d2ba5865561 -- Anna’s Archive",
+  "source": "Let's Talk Python (MEAP V06) -- Pavel Anni -- 2023 -- Manning Publications -- 211f93ce0dc3523e69834d2ba5865561 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 457,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_kolavt_veo_econom_t62_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: kolavt_veo_econom_t62",
+  "source": "kolavt_veo_econom_t62.pdf",
+  "topic": "finance",
+  "chunks": 531,
+  "importance": 0.7,
+  "links": []
+}

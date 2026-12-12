@@ -1,0 +1,12 @@
+{
+  "links": [
+    {
+      "source": "block_bpe_tokenizer_v1",
+      "target": "block_tokenizer_v1",
+      "type": "excitatory",
+      "weight": 0.85,
+      "last_used": "2026-10-17",
+      "reason": "замена посимвольного на subword-токенизацию"
+    }
+  ]
+}

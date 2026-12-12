@@ -1,0 +1,13 @@
+{
+  "id": "block_biomechatronics_marko_b__popov_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Biomechatronics -- Marko B_ Popovic -- 1, 2019-04-22 -- Elsevier Science & Technology Books -- isbn13 9780070350489 -- 337d98221c8d028161086c5280691c80 -- Anna’s Archive",
+  "source": "Biomechatronics -- Marko B_ Popovic -- 1, 2019-04-22 -- Elsevier Science & Technology Books -- isbn13 9780070350489 -- 337d98221c8d028161086c5280691c80 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 2252,
+  "importance": 0.7,
+  "links": []
+}

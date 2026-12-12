@@ -1,0 +1,13 @@
+{
+  "id": "block_formirovanie_rynka_lizingovyh__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: formirovanie_rynka_lizingovyh_uslug",
+  "source": "formirovanie_rynka_lizingovyh_uslug.pdf",
+  "topic": "finance",
+  "chunks": 731,
+  "importance": 0.7,
+  "links": []
+}

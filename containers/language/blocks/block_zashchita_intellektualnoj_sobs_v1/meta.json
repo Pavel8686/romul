@@ -1,0 +1,13 @@
+{
+  "id": "block_zashchita_intellektualnoj_sobs_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: zashchita_intellektualnoj_sobstvennosti",
+  "source": "zashchita_intellektualnoj_sobstvennosti.pdf",
+  "topic": "finance",
+  "chunks": 270,
+  "importance": 0.7,
+  "links": []
+}

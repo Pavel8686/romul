@@ -1,0 +1,13 @@
+{
+  "id": "block_makroehkonomika_vechkanov_g_s__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: makroehkonomika_vechkanov_g.s-vechkanova_g.r_uch-p",
+  "source": "makroehkonomika_vechkanov_g.s-vechkanova_g.r_uch-p.pdf",
+  "topic": "finance",
+  "chunks": 637,
+  "importance": 0.7,
+  "links": []
+}

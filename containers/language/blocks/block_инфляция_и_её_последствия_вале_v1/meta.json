@@ -1,0 +1,13 @@
+{
+  "id": "block_инфляция_и_её_последствия_вале_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Инфляция и её последствия -- Валерий Кизилов, Григорий Сапов -- Moskva, Russia, 2006 -- РОО «Центр «Панорама» -- isbn13 9785944200259 -- 9f96418d5e897423c779e13e3eddd47a -- Anna’s Archive",
+  "source": "Инфляция и её последствия -- Валерий Кизилов, Григорий Сапов -- Moskva, Russia, 2006 -- РОО «Центр «Панорама» -- isbn13 9785944200259 -- 9f96418d5e897423c779e13e3eddd47a -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 326,
+  "importance": 0.7,
+  "links": []
+}

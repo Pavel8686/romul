@@ -1,0 +1,13 @@
+{
+  "id": "block_programming_machine_learning___v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Programming Machine Learning _ From Coding to Deep Learning -- Paolo Perrotta -- 1, 2020 -- Pragmatic Programmers, LLC, The; Pragmatic Bookshelf -- isbn13 9781680506600 -- 29e500f4bac90392628fcdd713dd1a65 -- Anna’s",
+  "source": "Programming Machine Learning _ From Coding to Deep Learning -- Paolo Perrotta -- 1, 2020 -- Pragmatic Programmers, LLC, The; Pragmatic Bookshelf -- isbn13 9781680506600 -- 29e500f4bac90392628fcdd713dd1a65 -- Anna’s.pdf",
+  "topic": "coding",
+  "chunks": 836,
+  "importance": 0.7,
+  "links": []
+}

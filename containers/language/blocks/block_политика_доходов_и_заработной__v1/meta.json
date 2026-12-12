@@ -1,0 +1,13 @@
+{
+  "id": "block_политика_доходов_и_заработной__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-31",
+  "version": "v1.1",
+  "description": "Знания из источника: Политика доходов и заработной платы -- Савченко П_В_, Кокина Ю_П_, -- 785e30604409ea53c7a7d21f4cc862d0 -- Anna’s Archive",
+  "source": "Политика доходов и заработной платы -- Савченко П_В_, Кокина Ю_П_, -- 785e30604409ea53c7a7d21f4cc862d0 -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 1367,
+  "importance": 0.7,
+  "links": []
+}

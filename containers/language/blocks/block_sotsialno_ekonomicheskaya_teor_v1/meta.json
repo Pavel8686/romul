@@ -1,0 +1,13 @@
+{
+  "id": "block_sotsialno_ekonomicheskaya_teor_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: sotsialno_ekonomicheskaya_teoriya",
+  "source": "sotsialno_ekonomicheskaya_teoriya.pdf",
+  "topic": "finance",
+  "chunks": 1778,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_макроэкономика_i_курганский_с__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Макроэкономика - I -- Курганский С_А_ -- 2003 -- 895cb2cd66655074de4d525681dddf2d -- Anna’s Archive",
+  "source": "Макроэкономика - I -- Курганский С_А_ -- 2003 -- 895cb2cd66655074de4d525681dddf2d -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 28,
+  "importance": 0.7,
+  "links": []
+}

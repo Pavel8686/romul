@@ -1,0 +1,28 @@
+{
+  "id": "block_chat_integration_v1",
+  "type": "skill_block",
+  "container": "interface",
+  "created": "2026-10-19",
+  "version": "v3.9",
+  "description": "Chat Integration: управление всеми механизмами через чат",
+  "source": "scripts/chat.py",
+  "commands": [
+    "/improve start|stop",
+    "/learn start|stop",
+    "/discover <тема>",
+    "/graph [path|neighbors]",
+    "/reflect <вопрос>",
+    "/reflection stats",
+    "/temporal timeline|compare"
+  ],
+  "importance": 1.0,
+  "links": [
+    {"to": "block_cli_v1", "reason": "расширение CLI"},
+    {"to": "block_self_improvement_loop_v1", "reason": "управление циклом"},
+    {"to": "block_self_learning_v1", "reason": "управление обучением"},
+    {"to": "block_scientific_discovery_v1", "reason": "управление открытиями"},
+    {"to": "block_knowledge_graph_v1", "reason": "управление графом"},
+    {"to": "block_self_reflection_v1", "reason": "управление рефлексией"},
+    {"to": "block_temporal_knowledge_v1", "reason": "управление временем"}
+  ]
+}

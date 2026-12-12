@@ -1,0 +1,13 @@
+{
+  "id": "block_finanaliz_bank_tarskina_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: finanaliz_bank_tarskina",
+  "source": "finanaliz_bank_tarskina.pdf",
+  "topic": "finance",
+  "chunks": 1053,
+  "importance": 0.7,
+  "links": []
+}

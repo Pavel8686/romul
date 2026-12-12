@@ -1,0 +1,13 @@
+{
+  "id": "block_evropejskij_soyuz_dlya_regiono_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: evropejskij_soyuz_dlya_regionov",
+  "source": "evropejskij_soyuz_dlya_regionov.pdf",
+  "topic": "finance",
+  "chunks": 1171,
+  "importance": 0.7,
+  "links": []
+}

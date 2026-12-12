@@ -1,0 +1,20 @@
+{
+  "links": [
+    {
+      "source": "block_cnn_v1",
+      "target": "block_training_v1",
+      "type": "excitatory",
+      "weight": 0.85,
+      "last_used": "2026-10-15",
+      "reason": "использует train loop с валидацией и чекпоинтами"
+    },
+    {
+      "source": "block_cnn_v1",
+      "target": "block_data_loader_v1",
+      "type": "excitatory",
+      "weight": 0.6,
+      "last_used": "2026-10-15",
+      "reason": "использует MNIST из data/mnist"
+    }
+  ]
+}

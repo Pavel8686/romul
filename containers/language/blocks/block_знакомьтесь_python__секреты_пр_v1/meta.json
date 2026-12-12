@@ -1,0 +1,13 @@
+{
+  "id": "block_знакомьтесь_python__секреты_пр_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Знакомьтесь, Python_ секреты профессии -- Евгений Павлов -- Программирование для всех, 2023 -- АСТ -- isbn13 9785171569990 -- d934af5b0a6350572d230ac0ce4ad644 -- Anna’s Archive",
+  "source": "Знакомьтесь, Python_ секреты профессии -- Евгений Павлов -- Программирование для всех, 2023 -- АСТ -- isbn13 9785171569990 -- d934af5b0a6350572d230ac0ce4ad644 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 329,
+  "importance": 0.7,
+  "links": []
+}

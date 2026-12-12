@@ -1,0 +1,13 @@
+{
+  "id": "block_lektsii_po_ekonomicheskomu_ros_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: lektsii_po_ekonomicheskomu_rostu",
+  "source": "lektsii_po_ekonomicheskomu_rostu.pdf",
+  "topic": "finance",
+  "chunks": 620,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_esse_ob_investitsiakh_korporat_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Esse_ob_investitsiakh_korporativnykh_finansakh_i_upravlenii_kompaniami_Uorren_Baffett_Avt",
+  "source": "Esse_ob_investitsiakh_korporativnykh_finansakh_i_upravlenii_kompaniami_Uorren_Baffett_Avt.pdf",
+  "topic": "finance",
+  "chunks": 929,
+  "importance": 0.7,
+  "links": []
+}

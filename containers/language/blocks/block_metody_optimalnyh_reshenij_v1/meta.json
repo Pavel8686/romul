@@ -1,0 +1,13 @@
+{
+  "id": "block_metody_optimalnyh_reshenij_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: metody_optimalnyh_reshenij",
+  "source": "metody_optimalnyh_reshenij.pdf",
+  "topic": "finance",
+  "chunks": 798,
+  "importance": 0.7,
+  "links": []
+}

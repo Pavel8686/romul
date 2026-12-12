@@ -1,0 +1,13 @@
+{
+  "id": "block_machine_learning__a_probabilis_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Machine Learning_ A Probabilistic Perspective (Adaptive -- Kevin P_ Murphy, Kevin P_ Murphy -- Adaptive Computation and Machine Learning series, 1, -- isbn13 9780262018029 -- f6e91b3c1e125fd702c29a569b917718 -- Ann",
+  "source": "Machine Learning_ A Probabilistic Perspective (Adaptive -- Kevin P_ Murphy, Kevin P_ Murphy -- Adaptive Computation and Machine Learning series, 1, -- isbn13 9780262018029 -- f6e91b3c1e125fd702c29a569b917718 -- Ann.pdf",
+  "topic": "coding",
+  "chunks": 3377,
+  "importance": 0.7,
+  "links": []
+}

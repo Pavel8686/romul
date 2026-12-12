@@ -1,0 +1,13 @@
+{
+  "id": "block_vvedeniye_v_regressionnyy_anal_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: vvedeniye_v_regressionnyy_analiz",
+  "source": "vvedeniye_v_regressionnyy_analiz.pdf",
+  "topic": "finance",
+  "chunks": 746,
+  "importance": 0.7,
+  "links": []
+}

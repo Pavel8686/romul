@@ -1,0 +1,13 @@
+{
+  "id": "block_institutsionalnaya_ekonomika_m_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: institutsionalnaya_ekonomika_makarovoy",
+  "source": "institutsionalnaya_ekonomika_makarovoy.pdf",
+  "topic": "finance",
+  "chunks": 1214,
+  "importance": 0.7,
+  "links": []
+}

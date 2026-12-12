@@ -1,0 +1,13 @@
+{
+  "id": "block_python_scripts_for_abaqus__lea_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python Scripts for ABAQUS_ Learn by Example -- Puri G_M_ -- ae001ddc6064864239cb3ed17910d78a -- Anna’s Archive",
+  "source": "Python Scripts for ABAQUS_ Learn by Example -- Puri G_M_ -- ae001ddc6064864239cb3ed17910d78a -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1571,
+  "importance": 0.7,
+  "links": []
+}

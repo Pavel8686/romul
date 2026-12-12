@@ -1,0 +1,13 @@
+{
+  "id": "block_python_challenges_100_proven_p_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: Python-Challenges-100-Proven-Programming-Tasks-Designed-to-Prepare-You-for-Anything-by-Michael-Inden_bibis.ir",
+  "source": "Python-Challenges-100-Proven-Programming-Tasks-Designed-to-Prepare-You-for-Anything-by-Michael-Inden_bibis.ir.pdf",
+  "topic": "coding",
+  "chunks": 1250,
+  "importance": 0.7,
+  "links": []
+}

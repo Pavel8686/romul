@@ -1,0 +1,13 @@
+{
+  "id": "block_economic_history_ussr_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: economic_history_ussr",
+  "source": "economic_history_ussr.pdf",
+  "topic": "finance",
+  "chunks": 962,
+  "importance": 0.7,
+  "links": []
+}

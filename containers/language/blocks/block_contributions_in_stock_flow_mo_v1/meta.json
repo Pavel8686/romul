@@ -1,0 +1,13 @@
+{
+  "id": "block_contributions_in_stock_flow_mo_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Contributions in stock-flow modeling _ essays in honour of -- Wynne Godley; Dimitri B Papadimitriou; Gennaro Zezza -- Springer Nature, Houndmills, -- isbn13 9780230294455 -- 334196be72a0f41524762fc83a56fe1a -- Anna",
+  "source": "Contributions in stock-flow modeling _ essays in honour of -- Wynne Godley; Dimitri B Papadimitriou; Gennaro Zezza -- Springer Nature, Houndmills, -- isbn13 9780230294455 -- 334196be72a0f41524762fc83a56fe1a -- Anna.pdf",
+  "topic": "finance",
+  "chunks": 1248,
+  "importance": 0.7,
+  "links": []
+}

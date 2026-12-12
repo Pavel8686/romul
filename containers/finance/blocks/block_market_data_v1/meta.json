@@ -1,0 +1,17 @@
+{
+  "id": "block_market_data_v1",
+  "type": "skill_block",
+  "container": "finance",
+  "created": "2026-10-18",
+  "version": "v2.0",
+  "description": "Загрузка котировок USD/RUB, EUR/RUB с MOEX и ЦБ РФ",
+  "source": "scripts/market_data.py",
+  "api": ["load_moex", "load_cbr", "update_all", "get_latest", "get_history", "stats"],
+  "sources": ["moex_iss", "cbr"],
+  "tickers": ["USD/RUB", "EUR/RUB"],
+  "db": "data/finance/finance.db",
+  "importance": 0.95,
+  "links": [
+    {"to": "block_core_v1", "reason": "часть финансового контейнера"}
+  ]
+}

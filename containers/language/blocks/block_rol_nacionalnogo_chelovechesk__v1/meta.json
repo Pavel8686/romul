@@ -1,0 +1,13 @@
+{
+  "id": "block_rol_nacionalnogo_chelovechesk__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: rol_nacionalnogo_chelovechesk_kapitala",
+  "source": "rol_nacionalnogo_chelovechesk_kapitala.pdf",
+  "topic": "finance",
+  "chunks": 999,
+  "importance": 0.7,
+  "links": []
+}

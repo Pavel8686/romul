@@ -1,0 +1,13 @@
+{
+  "id": "block_risk_management_at_the_top_a_g_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Risk_Management_at_the_Top_A_Guide",
+  "source": "Risk_Management_at_the_Top_A_Guide.pdf",
+  "topic": "finance",
+  "chunks": 901,
+  "importance": 0.7,
+  "links": []
+}

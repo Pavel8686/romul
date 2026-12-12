@@ -1,0 +1,13 @@
+{
+  "id": "block_в_а_абчук_курс_предприниматель_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: В. А. Абчук - Курс предпринимательства - 2001",
+  "source": "В. А. Абчук - Курс предпринимательства - 2001.pdf",
+  "topic": "finance",
+  "chunks": 1456,
+  "importance": 0.7,
+  "links": []
+}

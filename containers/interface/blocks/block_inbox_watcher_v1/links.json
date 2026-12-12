@@ -1,0 +1,7 @@
+{
+  "links": [
+    {"source": "block_inbox_watcher_v1", "target": "block_knowledge_reader_v1", "type": "excitatory", "weight": 0.95, "last_used": "2026-10-19", "reason": "читает файлы"},
+    {"source": "block_inbox_watcher_v1", "target": "block_auto_sorter_v1", "type": "excitatory", "weight": 0.9, "last_used": "2026-10-19", "reason": "классифицирует"},
+    {"source": "block_inbox_watcher_v1", "target": "block_auto_learning_v1", "type": "excitatory", "weight": 0.9, "last_used": "2026-10-19", "reason": "запускает обучение"}
+  ]
+}

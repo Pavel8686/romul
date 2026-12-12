@@ -1,0 +1,12 @@
+{
+  "links": [
+    {
+      "source": "block_classic_ml_v1",
+      "target": "block_data_loader_v1",
+      "type": "excitatory",
+      "weight": 0.7,
+      "last_used": "2026-10-14",
+      "reason": "берёт данные из data/iris_v1.npz"
+    }
+  ]
+}

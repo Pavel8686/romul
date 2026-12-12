@@ -1,0 +1,13 @@
+{
+  "id": "block_razdatok_institucionalnaya_teo_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: razdatok_institucionalnaya_teoriya",
+  "source": "razdatok_institucionalnaya_teoriya.pdf",
+  "topic": "finance",
+  "chunks": 376,
+  "importance": 0.7,
+  "links": []
+}

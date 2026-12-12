@@ -1,0 +1,13 @@
+{
+  "id": "block_power_property_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: power_property",
+  "source": "power_property.pdf",
+  "topic": "finance",
+  "chunks": 933,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_riski_v_ekonomike_tepman_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: riski_v_ekonomike_tepman",
+  "source": "riski_v_ekonomike_tepman.pdf",
+  "topic": "finance",
+  "chunks": 1043,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_nacionaln_chelovech_kapital_na_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: nacionaln_chelovech_kapital_na_perepute",
+  "source": "nacionaln_chelovech_kapital_na_perepute.pdf",
+  "topic": "finance",
+  "chunks": 996,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,20 @@
+{
+  "links": [
+    {
+      "source": "block_self_improve_v1",
+      "target": "block_memory_v1",
+      "type": "excitatory",
+      "weight": 0.85,
+      "last_used": "2026-10-15",
+      "reason": "читает память для self-consistency"
+    },
+    {
+      "source": "block_self_improve_v1",
+      "target": "block_core_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-15",
+      "reason": "часть метапознания Romul"
+    }
+  ]
+}

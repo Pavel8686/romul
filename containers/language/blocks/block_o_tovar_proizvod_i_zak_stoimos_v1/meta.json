@@ -1,0 +1,13 @@
+{
+  "id": "block_o_tovar_proizvod_i_zak_stoimos_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: o_tovar_proizvod_i_zak_stoimost_pri_sots",
+  "source": "o_tovar_proizvod_i_zak_stoimost_pri_sots.pdf",
+  "topic": "finance",
+  "chunks": 109,
+  "importance": 0.7,
+  "links": []
+}

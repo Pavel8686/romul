@@ -1,0 +1,13 @@
+{
+  "id": "block_nauchnoe_programmirovanie_na_p_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-20",
+  "version": "v1.1",
+  "description": "Знания из источника: nauchnoe-programmirovanie-na-python",
+  "source": "nauchnoe-programmirovanie-na-python.pdf",
+  "topic": "coding",
+  "chunks": 1724,
+  "importance": 0.7,
+  "links": []
+}

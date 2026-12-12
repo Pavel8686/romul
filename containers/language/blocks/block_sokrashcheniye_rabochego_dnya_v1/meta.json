@@ -1,0 +1,13 @@
+{
+  "id": "block_sokrashcheniye_rabochego_dnya_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: sokrashcheniye_rabochego_dnya",
+  "source": "sokrashcheniye_rabochego_dnya.pdf",
+  "topic": "finance",
+  "chunks": 411,
+  "importance": 0.7,
+  "links": []
+}

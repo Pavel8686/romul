@@ -1,0 +1,13 @@
+{
+  "id": "block_matematika_dlya_ekonomistov_v__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Matematika_dlya_ekonomistov_v_primerakh_i_zadachakh_Ch_I_Khusnutdinov",
+  "source": "Matematika_dlya_ekonomistov_v_primerakh_i_zadachakh_Ch_I_Khusnutdinov.pdf",
+  "topic": "finance",
+  "chunks": 503,
+  "importance": 0.7,
+  "links": []
+}

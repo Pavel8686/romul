@@ -1,0 +1,13 @@
+{
+  "id": "block_strategic_priorities_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: strategic_priorities",
+  "source": "strategic_priorities.pdf",
+  "topic": "finance",
+  "chunks": 1060,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "block_lm_v1",
+  "type": "skill_block",
+  "container": "language",
+  "created": "2026-10-15",
+  "version": "v0.7",
+  "description": "Language modeling с контекстом (окно 8 символов). LSTM предсказывает следующий символ.",
+  "source": "scripts/romul_v0_7_lm.py",
+  "artifacts": [
+    "models/v0.7/lm_best.pt",
+    "logs/day/romul_v0_7_lm_curves.png",
+    "logs/day/romul_v0_7_lm_report.json"
+  ],
+  "architecture": "Embedding(26, 32) -> LSTM(32, 64) -> Linear(64, 26)",
+  "task": "next_char_prediction_with_context",
+  "metrics": {
+    "context": 8,
+    "best_val_loss": 3.1291,
+    "final_train_loss": 0.0093,
+    "final_val_loss": 5.2130,
+    "epochs": 300,
+    "training_time_sec": 4.8,
+    "total_params": 27610
+  },
+  "quality_check": {
+    "predictions_correct": "4 из 5",
+    "examples": [
+      "'привет м' -> 'и' ✓",
+      "'мир прив' -> 'о' ✗ (ожидалось 'е')",
+      "' я ромул' -> '\\n' ✓",
+      "'нейросет' -> 'ь' ✓",
+      "' учусь я' -> '\\n' ✓"
+    ]
+  },
+  "notes": "ПЕРВОЕ ПЕРЕОБУЧЕНИЕ ROMUL. train_loss упал до 0.009, val_loss вырос до 5.21. Причина: корпус мал (359 символов), модель большая (27,610 параметров). Спас чекпоинт: lm_best.pt сохранён на эпохе с лучшим val_loss=3.13. Урок на будущее: early stopping + dropout + weight_decay обязательны для маленьких данных.",
+  "importance": 0.85,
+  "links": [
+    {"to": "block_tokenizer_v1", "reason": "использует словарь от tokenizer"},
+    {"to": "block_lstm_v1", "reason": "использует LSTM-архитектуру"}
+  ]
+}

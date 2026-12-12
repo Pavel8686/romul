@@ -1,0 +1,13 @@
+{
+  "id": "block_стандартная_библиотека_python__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Стандартная библиотека Python 3_ справочник с примерами -- Даг Хеллман -- 2-е издание, 2019 -- 366b7ba8b5ba30aeb8dd5af7f185cbda -- Anna’s Archive",
+  "source": "Стандартная библиотека Python 3_ справочник с примерами -- Даг Хеллман -- 2-е издание, 2019 -- 366b7ba8b5ba30aeb8dd5af7f185cbda -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 3375,
+  "importance": 0.7,
+  "links": []
+}

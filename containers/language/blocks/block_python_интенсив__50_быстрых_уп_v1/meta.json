@@ -1,0 +1,13 @@
+{
+  "id": "block_python_интенсив__50_быстрых_уп_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python-интенсив_ 50 быстрых упражнений -- Реувен Лернер -- Программирование для всех, 2024 -- Издательство АСТ -- isbn13 9785171557218 -- cc6752cf9d021266b961cfaa84f5e854 -- Anna’s Archive",
+  "source": "Python-интенсив_ 50 быстрых упражнений -- Реувен Лернер -- Программирование для всех, 2024 -- Издательство АСТ -- isbn13 9785171557218 -- cc6752cf9d021266b961cfaa84f5e854 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 730,
+  "importance": 0.7,
+  "links": []
+}

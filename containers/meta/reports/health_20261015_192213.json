@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-10-15T19:22:13.919754",
+  "version": "1.0",
+  "containers": 8,
+  "blocks": 20,
+  "links": 28,
+  "capabilities": 57,
+  "avg_block_importance": 0.855,
+  "avg_memory_importance": 0.404,
+  "weak_links": 0,
+  "weak_ratio": 0.0,
+  "health_score": 76.3
+}

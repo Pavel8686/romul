@@ -1,0 +1,13 @@
+{
+  "id": "block_socekonom_stat_salin_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: socekonom_stat_salin",
+  "source": "socekonom_stat_salin.pdf",
+  "topic": "finance",
+  "chunks": 393,
+  "importance": 0.7,
+  "links": []
+}

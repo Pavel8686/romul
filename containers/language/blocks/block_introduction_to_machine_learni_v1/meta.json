@@ -1,0 +1,13 @@
+{
+  "id": "block_introduction_to_machine_learni_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Introduction to Machine Learning with Python _ A Guide for -- Andreas C_ Müller, Sarah Guido -- 1, FR, 2016 -- O'Reilly Media; O'Reilly Media, Inc_ -- isbn13 9781449369415 -- 3692c8b9288c21d0247aaad0ca217ded -- Ann",
+  "source": "Introduction to Machine Learning with Python _ A Guide for -- Andreas C_ Müller, Sarah Guido -- 1, FR, 2016 -- O'Reilly Media; O'Reilly Media, Inc_ -- isbn13 9781449369415 -- 3692c8b9288c21d0247aaad0ca217ded -- Ann.pdf",
+  "topic": "coding",
+  "chunks": 958,
+  "importance": 0.7,
+  "links": []
+}

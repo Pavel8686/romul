@@ -1,0 +1,29 @@
+{
+  "id": "block_pytorch_v1",
+  "type": "skill_block",
+  "container": "reasoning",
+  "created": "2026-10-14",
+  "version": "v0.4",
+  "description": "PyTorch: nn.Module, autograd, оптимизатор. XOR за 0.85 сек.",
+  "source": "scripts/romul_v0_4_torch.py",
+  "artifacts": [
+    "logs/day/romul_v0_4_xor_torch.png",
+    "logs/day/romul_v0_4_report.json",
+    "models/v0.4/romul_xor.pt",
+    "scripts/load_romul_xor.py"
+  ],
+  "architecture": "2 -> 4 (sigmoid) -> 1 (sigmoid)",
+  "task": "XOR",
+  "metrics": {
+    "final_loss": 0.000561,
+    "accuracy": 1.0,
+    "epochs": 5000,
+    "training_time_sec": 0.853,
+    "total_params": 17
+  },
+  "notes": "Autograd заменяет ручной backprop из v0.3. Модель сохраняется в state_dict (17 тензоров).",
+  "importance": 0.85,
+  "links": [
+    {"to": "block_numpy_nn_v1", "reason": "PyTorch автоматизирует ручной backprop"}
+  ]
+}

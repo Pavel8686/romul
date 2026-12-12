@@ -1,0 +1,15 @@
+{
+  "id": "block_salience_v1",
+  "type": "core_block",
+  "container": "core",
+  "created": "2026-10-15",
+  "version": "v0.11",
+  "description": "Временная заметность блока. Затухает экспоненциально.",
+  "source": "scripts/salience.py",
+  "artifacts": [],
+  "api": ["boost", "get", "top", "reset"],
+  "importance": 0.85,
+  "links": [
+    {"to": "block_core_v1", "reason": "часть ядра"}
+  ]
+}

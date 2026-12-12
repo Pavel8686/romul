@@ -1,0 +1,13 @@
+{
+  "id": "block_put_rossii_i_novyj_kurs_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: put_rossii_i_novyj_kurs",
+  "source": "put_rossii_i_novyj_kurs.pdf",
+  "topic": "finance",
+  "chunks": 316,
+  "importance": 0.7,
+  "links": []
+}

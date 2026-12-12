@@ -1,0 +1,13 @@
+{
+  "id": "block_31702914b1bff12ce78d4029fdfd0c_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-24",
+  "version": "v1.1",
+  "description": "Знания из источника: 31702914b1bff12ce78d4029fdfd0cf7",
+  "source": "31702914b1bff12ce78d4029fdfd0cf7.pdf",
+  "topic": "coding",
+  "chunks": 1109,
+  "importance": 0.7,
+  "links": []
+}

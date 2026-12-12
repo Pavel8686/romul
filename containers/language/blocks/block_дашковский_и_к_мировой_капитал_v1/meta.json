@@ -1,0 +1,13 @@
+{
+  "id": "block_дашковский_и_к_мировой_капитал_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Дашковский И.К. Мировой капитализм и план Дауэса",
+  "source": "Дашковский И.К. Мировой капитализм и план Дауэса.pdf",
+  "topic": "finance",
+  "chunks": 349,
+  "importance": 0.7,
+  "links": []
+}

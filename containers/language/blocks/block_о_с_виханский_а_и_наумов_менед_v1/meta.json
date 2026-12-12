@@ -1,0 +1,13 @@
+{
+  "id": "block_о_с_виханский_а_и_наумов_менед_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: О. С. Виханский, А. И. Наумов - Менеджмент - 2003",
+  "source": "О. С. Виханский, А. И. Наумов - Менеджмент - 2003.pdf",
+  "topic": "finance",
+  "chunks": 1498,
+  "importance": 0.7,
+  "links": []
+}

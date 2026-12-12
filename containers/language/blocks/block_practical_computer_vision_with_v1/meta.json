@@ -1,0 +1,13 @@
+{
+  "id": "block_practical_computer_vision_with_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Practical Computer Vision with SimpleCV _ The Simple Way to -- Kurt Demaagd, Anthony Oliver, Nathan Oostendorp, and -- 1st edition, Beijing, 2012 -- isbn13 9781306811002 -- e947a3e41f20726dbf3ab42781a439b5 -- Anna’",
+  "source": "Practical Computer Vision with SimpleCV _ The Simple Way to -- Kurt Demaagd, Anthony Oliver, Nathan Oostendorp, and -- 1st edition, Beijing, 2012 -- isbn13 9781306811002 -- e947a3e41f20726dbf3ab42781a439b5 -- Anna’.pdf",
+  "topic": "coding",
+  "chunks": 529,
+  "importance": 0.7,
+  "links": []
+}

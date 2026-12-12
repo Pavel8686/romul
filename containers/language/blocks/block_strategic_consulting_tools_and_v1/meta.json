@@ -1,0 +1,13 @@
+{
+  "id": "block_strategic_consulting_tools_and_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Strategic_Consulting_Tools_and_methods_for_successful_strategy_missions_Philippe_Chereau_Pierre-Xavier_Meschi",
+  "source": "Strategic_Consulting_Tools_and_methods_for_successful_strategy_missions_Philippe_Chereau_Pierre-Xavier_Meschi.pdf",
+  "topic": "finance",
+  "chunks": 810,
+  "importance": 0.7,
+  "links": []
+}

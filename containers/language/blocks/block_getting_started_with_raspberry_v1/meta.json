@@ -1,0 +1,13 @@
+{
+  "id": "block_getting_started_with_raspberry_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Getting Started With Raspberry Pi _ An Introduction to the -- Shawn Wallace; Matt Richardson -- 3, 2016 -- Maker Media, Incorported -- isbn13 9781680452440 -- 6af526550722b9415ce7175990694481 -- Anna’s Archive",
+  "source": "Getting Started With Raspberry Pi _ An Introduction to the -- Shawn Wallace; Matt Richardson -- 3, 2016 -- Maker Media, Incorported -- isbn13 9781680452440 -- 6af526550722b9415ce7175990694481 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 375,
+  "importance": 0.7,
+  "links": []
+}

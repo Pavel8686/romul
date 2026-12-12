@@ -1,0 +1,13 @@
+{
+  "id": "block_razumnaya_promyshlennaya_polit_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: razumnaya_promyshlennaya_politika",
+  "source": "razumnaya_promyshlennaya_politika.pdf",
+  "topic": "finance",
+  "chunks": 211,
+  "importance": 0.7,
+  "links": []
+}

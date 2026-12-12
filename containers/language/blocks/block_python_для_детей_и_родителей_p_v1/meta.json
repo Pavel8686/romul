@@ -1,0 +1,13 @@
+{
+  "id": "block_python_для_детей_и_родителей_p_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-24",
+  "version": "v1.1",
+  "description": "Знания из источника: Python для детей и родителей ( PDFDrive )",
+  "source": "Python для детей и родителей ( PDFDrive ).pdf",
+  "topic": "coding",
+  "chunks": 1013,
+  "importance": 0.7,
+  "links": []
+}

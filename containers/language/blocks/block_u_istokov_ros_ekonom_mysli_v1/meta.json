@@ -1,0 +1,13 @@
+{
+  "id": "block_u_istokov_ros_ekonom_mysli_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: u_istokov_ros_ekonom_mysli",
+  "source": "u_istokov_ros_ekonom_mysli.pdf",
+  "topic": "finance",
+  "chunks": 716,
+  "importance": 0.7,
+  "links": []
+}

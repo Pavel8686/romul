@@ -1,0 +1,13 @@
+{
+  "id": "block_grokking_algorithms_rus_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: Grokking Algorithms_rus",
+  "source": "Grokking Algorithms_rus.pdf",
+  "topic": "coding",
+  "chunks": 470,
+  "importance": 0.7,
+  "links": []
+}

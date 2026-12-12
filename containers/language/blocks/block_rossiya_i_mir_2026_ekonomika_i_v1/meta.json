@@ -1,0 +1,13 @@
+{
+  "id": "block_rossiya_i_mir_2026_ekonomika_i_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: rossiya_i_mir_2026_ekonomika_i_vn_polit",
+  "source": "rossiya_i_mir_2026_ekonomika_i_vn_polit.pdf",
+  "topic": "finance",
+  "chunks": 770,
+  "importance": 0.7,
+  "links": []
+}

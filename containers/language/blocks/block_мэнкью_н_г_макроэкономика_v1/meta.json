@@ -1,0 +1,13 @@
+{
+  "id": "block_мэнкью_н_г_макроэкономика_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-31",
+  "version": "v1.1",
+  "description": "Знания из источника: Мэнкью Н.Г. - Макроэкономика",
+  "source": "Мэнкью Н.Г. - Макроэкономика.pdf",
+  "topic": "finance",
+  "chunks": 1807,
+  "importance": 0.7,
+  "links": []
+}

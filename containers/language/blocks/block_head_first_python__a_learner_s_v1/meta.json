@@ -1,0 +1,13 @@
+{
+  "id": "block_head_first_python__a_learner_s_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Head First Python_ A Learner's Guide to the Fundamentals of -- Paul Barry, Paul Barry -- 3, PT, 2023 -- O'Reilly Media, Incorporated -- isbn13 9781492051299 -- 1a85a06658a6e506e3cc18ede8b625cc -- Anna’s Archive",
+  "source": "Head First Python_ A Learner's Guide to the Fundamentals of -- Paul Barry, Paul Barry -- 3, PT, 2023 -- O'Reilly Media, Incorporated -- isbn13 9781492051299 -- 1a85a06658a6e506e3cc18ede8b625cc -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 890,
+  "importance": 0.7,
+  "links": []
+}

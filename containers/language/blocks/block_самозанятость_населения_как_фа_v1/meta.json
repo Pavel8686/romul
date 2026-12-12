@@ -1,0 +1,13 @@
+{
+  "id": "block_самозанятость_населения_как_фа_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-31",
+  "version": "v1.1",
+  "description": "Знания из источника: Самозанятость населения как фактор снижения уровня -- Королева Е_В_ -- 32d17577eb20aa171a9889b9b2ff2c52 -- Anna’s Archive",
+  "source": "Самозанятость населения как фактор снижения уровня -- Королева Е_В_ -- 32d17577eb20aa171a9889b9b2ff2c52 -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 28,
+  "importance": 0.7,
+  "links": []
+}

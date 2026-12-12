@@ -1,0 +1,20 @@
+{
+  "links": [
+    {
+      "source": "block_generator_v1",
+      "target": "block_lm_v1",
+      "type": "excitatory",
+      "weight": 0.95,
+      "last_used": "2026-10-15",
+      "reason": "использует lm_best.pt для генерации"
+    },
+    {
+      "source": "block_generator_v1",
+      "target": "block_tokenizer_v1",
+      "type": "excitatory",
+      "weight": 0.85,
+      "last_used": "2026-10-15",
+      "reason": "использует encode/decode и vocab"
+    }
+  ]
+}

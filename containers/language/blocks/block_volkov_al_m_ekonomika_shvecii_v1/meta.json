@@ -1,0 +1,13 @@
+{
+  "id": "block_volkov_al_m_ekonomika_shvecii_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: volkov_al_m_ekonomika_shvecii",
+  "source": "volkov_al_m_ekonomika_shvecii.pdf",
+  "topic": "finance",
+  "chunks": 755,
+  "importance": 0.7,
+  "links": []
+}

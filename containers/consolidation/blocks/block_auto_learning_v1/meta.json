@@ -1,0 +1,19 @@
+{
+  "id": "block_auto_learning_v1",
+  "type": "skill_block",
+  "container": "consolidation",
+  "created": "2026-10-18",
+  "version": "v3.0",
+  "description": "Авто-обучение: триггеры, каскад LoRA, эскалация unknown",
+  "source": "scripts/auto_learning.py",
+  "api": ["run_cycle", "ConsolidationTrigger", "UnknownEscalator"],
+  "triggers": ["new_knowledge", "unknown_growth", "feedback_accumulated", "time_elapsed"],
+  "levels": ["level_1", "level_2", "level_3", "level_4", "archive"],
+  "max_lora_iterations": 3,
+  "importance": 1.0,
+  "links": [
+    {"to": "block_consolidator_v1", "reason": "запускает консолидацию"},
+    {"to": "block_retrospection_v1", "reason": "запускает переосмысление"},
+    {"to": "block_unknown_memory_v1", "reason": "управляет unknown"}
+  ]
+}

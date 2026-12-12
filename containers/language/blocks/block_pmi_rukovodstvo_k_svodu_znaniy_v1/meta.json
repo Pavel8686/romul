@@ -1,0 +1,13 @@
+{
+  "id": "block_pmi_rukovodstvo_k_svodu_znaniy_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: PMI_Rukovodstvo_k_Svodu_znaniy_po_upravleniyu_proektami_Rukovodstvo_PMBOK_6_watermark",
+  "source": "PMI_Rukovodstvo_k_Svodu_znaniy_po_upravleniyu_proektami_Rukovodstvo_PMBOK_6_watermark.pdf",
+  "topic": "finance",
+  "chunks": 2341,
+  "importance": 0.7,
+  "links": []
+}

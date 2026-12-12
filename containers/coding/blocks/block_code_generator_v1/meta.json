@@ -1,0 +1,18 @@
+{
+  "id": "block_code_generator_v1",
+  "type": "skill_block",
+  "container": "coding",
+  "created": "2026-10-18",
+  "version": "v2.6",
+  "description": "Генерация Python-кода по описанию: шаблоны + LLM",
+  "source": "scripts/code_generator.py",
+  "api": ["generate", "_find_template", "_generate_llm", "_validate"],
+  "methods": ["template", "llm", "search"],
+  "templates_count": 10,
+  "validation": "ast.parse",
+  "importance": 0.95,
+  "links": [
+    {"to": "block_code_reader_v1", "reason": "дополняет чтение кода"},
+    {"to": "block_llm_v1", "reason": "использует LLM для сложных задач"}
+  ]
+}

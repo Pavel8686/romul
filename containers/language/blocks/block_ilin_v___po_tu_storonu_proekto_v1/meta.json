@@ -1,0 +1,13 @@
+{
+  "id": "block_ilin_v___po_tu_storonu_proekto_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Ilin_V_-_Po_tu_storonu_proektov_Zapiski_konsultanta_Proekty_programmy_portfeli_-_2021",
+  "source": "Ilin_V_-_Po_tu_storonu_proektov_Zapiski_konsultanta_Proekty_programmy_portfeli_-_2021.pdf",
+  "topic": "finance",
+  "chunks": 857,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_python_polnoe_rukovodstvo_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-24",
+  "version": "v1.1",
+  "description": "Знания из источника: Python_Polnoe_rukovodstvo",
+  "source": "Python_Polnoe_rukovodstvo.pdf",
+  "topic": "coding",
+  "chunks": 924,
+  "importance": 0.7,
+  "links": []
+}

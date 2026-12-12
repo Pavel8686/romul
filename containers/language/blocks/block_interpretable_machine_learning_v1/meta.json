@@ -1,0 +1,13 @@
+{
+  "id": "block_interpretable_machine_learning_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Interpretable Machine Learning with Python_ Build -- Serg Masis -- Expert Insight, 2nd, 2023 -- Packt Publishing, Limited -- isbn13 9781803235424 -- c46e7ecbbb471172d2a5942b6feaae95 -- Anna’s Archive",
+  "source": "Interpretable Machine Learning with Python_ Build -- Serg Masis -- Expert Insight, 2nd, 2023 -- Packt Publishing, Limited -- isbn13 9781803235424 -- c46e7ecbbb471172d2a5942b6feaae95 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1567,
+  "importance": 0.7,
+  "links": []
+}

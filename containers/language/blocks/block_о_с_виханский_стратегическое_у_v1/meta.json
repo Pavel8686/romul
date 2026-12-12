@@ -1,0 +1,13 @@
+{
+  "id": "block_о_с_виханский_стратегическое_у_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: О. С. Виханский - Стратегическое управление - 1999",
+  "source": "О. С. Виханский - Стратегическое управление - 1999.pdf",
+  "topic": "finance",
+  "chunks": 854,
+  "importance": 0.7,
+  "links": []
+}

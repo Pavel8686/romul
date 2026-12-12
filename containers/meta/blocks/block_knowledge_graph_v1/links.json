@@ -1,0 +1,20 @@
+{
+  "links": [
+    {
+      "source": "block_knowledge_graph_v1",
+      "target": "block_vector_store_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-19",
+      "reason": "источник знаний"
+    },
+    {
+      "source": "block_knowledge_graph_v1",
+      "target": "block_scientific_discovery_v1",
+      "type": "excitatory",
+      "weight": 0.85,
+      "last_used": "2026-10-19",
+      "reason": "использует граф для гипотез"
+    }
+  ]
+}

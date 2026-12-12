@@ -1,0 +1,13 @@
+{
+  "id": "block_principles_of_corporate_financ_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Principles_of_corporate_finance_breyli_mayers",
+  "source": "Principles_of_corporate_finance_breyli_mayers.pdf",
+  "topic": "finance",
+  "chunks": 4777,
+  "importance": 0.7,
+  "links": []
+}

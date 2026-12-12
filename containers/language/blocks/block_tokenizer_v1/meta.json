@@ -1,0 +1,29 @@
+{
+  "id": "block_tokenizer_v1",
+  "type": "skill_block",
+  "container": "language",
+  "created": "2026-10-15",
+  "version": "v0.7",
+  "description": "Токенизация по символам + эмбеддинги. Encode/decode текста.",
+  "source": "scripts/romul_v0_7_tokenizer.py",
+  "artifacts": [
+    "models/v0.7/vocab.json",
+    "models/v0.7/embed_best.pt",
+    "logs/day/romul_v0_7_embeddings.png",
+    "logs/day/romul_v0_7_tokenizer_report.json"
+  ],
+  "architecture": "Embedding(26, 16) -> Linear(16, 26)",
+  "task": "next_char_prediction (без контекста)",
+  "metrics": {
+    "vocab_size": 26,
+    "embed_dim": 16,
+    "final_loss": 1.8023,
+    "epochs": 500,
+    "total_params": 858
+  },
+  "notes": "Плато loss=1.8 — ограничение архитектуры (нет контекста). В части 7.2 добавим контекст. Эмбеддинги частично осмысленны (гласные ближе друг к другу).",
+  "importance": 0.75,
+  "links": [
+    {"to": "block_data_loader_v1", "reason": "использует data/corpus/"}
+  ]
+}

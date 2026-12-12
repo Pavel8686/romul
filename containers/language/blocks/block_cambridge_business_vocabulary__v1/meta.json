@@ -1,0 +1,13 @@
+{
+  "id": "block_cambridge_business_vocabulary__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-11-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Cambridge_Business_Vocabulary__304_n_Use_Advanced_3rd_Bill_Mascull",
+  "source": "Cambridge_Business_Vocabulary__304_n_Use_Advanced_3rd_Bill_Mascull.pdf",
+  "topic": "finance",
+  "chunks": 676,
+  "importance": 0.7,
+  "links": []
+}

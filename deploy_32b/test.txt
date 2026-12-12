@@ -1,0 +1,18 @@
+cd /root
+unzip deploy_32b.zip -d deploy_32b
+cd deploy_32b
+
+python verify_env.py
+pip install -r requirements.txt
+
+huggingface-cli download Qwen/Qwen2.5-Coder-32B-Instruct \
+  --local-dir models/Qwen2.5-Coder-32B-Instruct \
+  --exclude "*.gguf" "*.bin"
+
+python eval_student.py --selftest --runner local
+
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+export COMMON="--root . --data train_v6.jsonl --eval_data eval_v6_clean.jsonl --model models/Qwen2.5-Coder-32B-Instruct --qlora --batch_size 1 --grad_accum 4 --max_len 384"
+
+python sft_train_v3.py $COMMON --rank 2 --epochs 1 --limit_train 24 --limit_eval 12 --out adapters/smoke32
+cat adapters/smoke32/train_report.json | grep sup_tokens_per_sec

@@ -1,0 +1,13 @@
+{
+  "id": "block_the_economic_indicator_handboo_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: The_Economic_Indicator_Handbook_How_to_Evaluate_Economic_Trends_to_Maximize_Profits_and_Minimize_Losses_Richard_Yamarone__Z",
+  "source": "The_Economic_Indicator_Handbook_How_to_Evaluate_Economic_Trends_to_Maximize_Profits_and_Minimize_Losses_Richard_Yamarone__Z.pdf",
+  "topic": "finance",
+  "chunks": 723,
+  "importance": 0.7,
+  "links": []
+}

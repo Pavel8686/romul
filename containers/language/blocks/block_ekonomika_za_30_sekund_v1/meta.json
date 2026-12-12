@@ -1,0 +1,13 @@
+{
+  "id": "block_ekonomika_za_30_sekund_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ekonomika_za_30_sekund",
+  "source": "ekonomika_za_30_sekund.pdf",
+  "topic": "finance",
+  "chunks": 264,
+  "importance": 0.7,
+  "links": []
+}

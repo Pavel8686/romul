@@ -1,0 +1,13 @@
+{
+  "id": "block_матвеева_2части_сайт_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-31",
+  "version": "v1.1",
+  "description": "Знания из источника: Матвеева_2части_сайт",
+  "source": "Матвеева_2части_сайт.pdf",
+  "topic": "finance",
+  "chunks": 559,
+  "importance": 0.7,
+  "links": []
+}

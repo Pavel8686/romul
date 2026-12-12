@@ -1,0 +1,13 @@
+{
+  "id": "block_strategy_beyond_the_hockey_sti_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Strategy_beyond_the_hockey_stick",
+  "source": "Strategy_beyond_the_hockey_stick.pdf",
+  "topic": "finance",
+  "chunks": 541,
+  "importance": 0.7,
+  "links": []
+}

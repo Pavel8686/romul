@@ -1,0 +1,13 @@
+{
+  "id": "block_the_official_raspberry_pi_proj_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: The official Raspberry Pi projects book_ Volume 2 -- The Makers of the Magpi Magazine -- Volume 2, 2016 -- The MagPi -- isbn13 9780984782857 -- d8322379620245fcd21eccc3855b8c78 -- Anna’s Archive",
+  "source": "The official Raspberry Pi projects book_ Volume 2 -- The Makers of the Magpi Magazine -- Volume 2, 2016 -- The MagPi -- isbn13 9780984782857 -- d8322379620245fcd21eccc3855b8c78 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 734,
+  "importance": 0.7,
+  "links": []
+}

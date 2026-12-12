@@ -1,0 +1,13 @@
+{
+  "id": "block_methods_assessing_competitiven_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: methods_assessing_competitivenes",
+  "source": "methods_assessing_competitivenes.pdf",
+  "topic": "finance",
+  "chunks": 236,
+  "importance": 0.7,
+  "links": []
+}

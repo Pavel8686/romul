@@ -1,0 +1,13 @@
+{
+  "id": "block_military_economy_american_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: military_economy_american",
+  "source": "military_economy_american.pdf",
+  "topic": "finance",
+  "chunks": 749,
+  "importance": 0.7,
+  "links": []
+}

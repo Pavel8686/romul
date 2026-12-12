@@ -1,0 +1,13 @@
+{
+  "id": "block_issledovanie_operatsiy_v_ekono_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: issledovanie_operatsiy_v_ekonomike",
+  "source": "issledovanie_operatsiy_v_ekonomike.pdf",
+  "topic": "finance",
+  "chunks": 652,
+  "importance": 0.7,
+  "links": []
+}

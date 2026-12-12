@@ -1,0 +1,13 @@
+{
+  "id": "block_биоинформатика_с_python__книга_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Биоинформатика с Python_ книга рецептов_ Современные -- Тиаго Антао -- 3, 2023 -- ДМК Пресс -- isbn13 9781803236421 -- b112de002c5f08889b9ecedf96d9ed38 -- Anna’s Archive",
+  "source": "Биоинформатика с Python_ книга рецептов_ Современные -- Тиаго Антао -- 3, 2023 -- ДМК Пресс -- isbn13 9781803236421 -- b112de002c5f08889b9ecedf96d9ed38 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 841,
+  "importance": 0.7,
+  "links": []
+}

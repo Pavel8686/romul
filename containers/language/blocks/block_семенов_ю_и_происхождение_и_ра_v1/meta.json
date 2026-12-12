@@ -1,0 +1,13 @@
+{
+  "id": "block_семенов_ю_и_происхождение_и_ра_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Семенов Ю.И. Происхождение и развитие экономики",
+  "source": "Семенов Ю.И. Происхождение и развитие экономики.pdf",
+  "topic": "finance",
+  "chunks": 2787,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_беседы_об_экономике_том_i_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Беседы об экономике_том I",
+  "source": "Беседы об экономике_том I.pdf",
+  "topic": "finance",
+  "chunks": 1200,
+  "importance": 0.7,
+  "links": []
+}

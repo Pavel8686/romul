@@ -1,0 +1,13 @@
+{
+  "id": "block_the_official_raspberry_pi_begi_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: The Official Raspberry Pi Beginner's Guide (The Official -- Gareth Halfacree -- 1, 2020 -- Raspberry Pi Trading Ltd -- isbn13 9781912047734 -- 0aff4cdab15427839fb48fd7c6f677d3 -- Anna’s Archive",
+  "source": "The Official Raspberry Pi Beginner's Guide (The Official -- Gareth Halfacree -- 1, 2020 -- Raspberry Pi Trading Ltd -- isbn13 9781912047734 -- 0aff4cdab15427839fb48fd7c6f677d3 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 446,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_finmodelirovanie_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Finmodelirovanie",
+  "source": "Finmodelirovanie.pdf",
+  "topic": "finance",
+  "chunks": 407,
+  "importance": 0.7,
+  "links": []
+}

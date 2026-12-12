@@ -1,0 +1,13 @@
+{
+  "id": "block_n_d_kondratev_krizisy_i_progno_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: n_d_kondratev_krizisy_i_prognozy",
+  "source": "n_d_kondratev_krizisy_i_prognozy.pdf",
+  "topic": "finance",
+  "chunks": 1606,
+  "importance": 0.7,
+  "links": []
+}

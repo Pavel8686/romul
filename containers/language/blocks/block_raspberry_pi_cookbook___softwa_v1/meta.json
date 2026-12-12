@@ -1,0 +1,13 @@
+{
+  "id": "block_raspberry_pi_cookbook___softwa_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Raspberry Pi Cookbook _ Software and Hardware Problems and -- Monk, Simon -- 2nd ed, 2016 -- O'Reilly Media, Incorporated -- isbn13 9781491939079 -- c09665ce62cdc7513c1f4f657778616d -- Anna’s Archive",
+  "source": "Raspberry Pi Cookbook _ Software and Hardware Problems and -- Monk, Simon -- 2nd ed, 2016 -- O'Reilly Media, Incorporated -- isbn13 9781491939079 -- c09665ce62cdc7513c1f4f657778616d -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 856,
+  "importance": 0.7,
+  "links": []
+}

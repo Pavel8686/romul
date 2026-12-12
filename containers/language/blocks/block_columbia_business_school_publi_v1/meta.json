@@ -1,0 +1,13 @@
+{
+  "id": "block_columbia_business_school_publi_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-11-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Columbia_Business_School_Publishing_Aswath_Damodaran",
+  "source": "Columbia_Business_School_Publishing_Aswath_Damodaran.pdf",
+  "topic": "finance",
+  "chunks": 867,
+  "importance": 0.7,
+  "links": []
+}

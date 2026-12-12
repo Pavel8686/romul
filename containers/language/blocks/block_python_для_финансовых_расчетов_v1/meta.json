@@ -1,0 +1,13 @@
+{
+  "id": "block_python_для_финансовых_расчетов_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python для финансовых расчетов -- Ив Хилпиш -- 2, 2021 -- Диалектика; Диалектика -- isbn13 9781789955750 -- ba56b7f6f86e3b19bd6919a186eaee33 -- Anna’s Archive",
+  "source": "Python для финансовых расчетов -- Ив Хилпиш -- 2, 2021 -- Диалектика; Диалектика -- isbn13 9781789955750 -- ba56b7f6f86e3b19bd6919a186eaee33 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1602,
+  "importance": 0.7,
+  "links": []
+}

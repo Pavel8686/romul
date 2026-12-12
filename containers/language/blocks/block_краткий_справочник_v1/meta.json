@@ -1,0 +1,13 @@
+{
+  "id": "block_краткий_справочник_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-24",
+  "version": "v1.1",
+  "description": "Знания из источника: Краткий справочник",
+  "source": "Краткий справочник.pdf",
+  "topic": "coding",
+  "chunks": 410,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,20 @@
+{
+  "links": [
+    {
+      "source": "block_lstm_v1",
+      "target": "block_cnn_v1",
+      "type": "excitatory",
+      "weight": 0.5,
+      "last_used": "2026-10-15",
+      "reason": "параллельная специализация: CNN для картинок, LSTM для последовательностей"
+    },
+    {
+      "source": "block_lstm_v1",
+      "target": "block_training_v1",
+      "type": "excitatory",
+      "weight": 0.7,
+      "last_used": "2026-10-15",
+      "reason": "использует общий train loop с валидацией"
+    }
+  ]
+}

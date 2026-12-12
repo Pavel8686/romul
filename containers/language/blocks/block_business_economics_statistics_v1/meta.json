@@ -1,0 +1,13 @@
+{
+  "id": "block_business_economics_statistics_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: business_economics_statistics",
+  "source": "business_economics_statistics.pdf",
+  "topic": "finance",
+  "chunks": 193,
+  "importance": 0.7,
+  "links": []
+}

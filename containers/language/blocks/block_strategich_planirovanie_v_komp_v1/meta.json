@@ -1,0 +1,13 @@
+{
+  "id": "block_strategich_planirovanie_v_komp_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: strategich_planirovanie_v_kompaniyah",
+  "source": "strategich_planirovanie_v_kompaniyah.pdf",
+  "topic": "finance",
+  "chunks": 294,
+  "importance": 0.7,
+  "links": []
+}

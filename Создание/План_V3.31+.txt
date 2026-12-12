@@ -1,0 +1,247 @@
+План Romul: v3.30 (закрыт) → v3.31 → v3.32 → v4.0
+✅ V3.30 — ЗАКРЫТ (2026-10-24)
+Шаг	Что	Результат
+A	/unknown discard + retry_unknown без Task:	pending 0, resolved 18, discard 18
+B	Лемматизация BM25 (pymorphy3)	ставка=ставки=ставку → ar_2011
+Router	Keyword по корню (порог 0.5)	8/8 (ставк* → finance, python → coding)
+C	MACD из книги ТА (1476 чанков)	MACD → dist=0.0, conf=0.739
+C2c-fix4	Hybrid: BM25 whitelist	регрессия 36/36, xyz123 → _no_answer
+D	5 PDF → finance/coding (+4064 чанка)	forex 658, psihologiya 385, 117639 1574, 31702914 1109, 5c7f 338
+Sutton & Barto	RL-книга	+2259 чанков в knowledge_finance
+Регрессия	tests/regression_v3.28.py	36/36 PASSED
+Чекпоинт	models/v3.30/	20 файлов
+Данные	knowledge_finance 46 591, knowledge_coding 23 764	✅
+Проблемы (в v3.31): unknown: 350 (почистить), форекс → general (Router), Edges: 22 (консолидация), _diag_coding count (кэш ChromaDB).
+
+🔜 V3.31 — СЛЕДУЮЩАЯ ИТЕРАЦИЯ (приоритеты)
+V3.31.1 — Router фикс (15 мин) — ПЕРВЫЙ ШАГ
+Проблема: форекс → general, Bollinger → coding, ATR → general.
+
+Что делать:
+
+scripts/router.py — FINANCE_KEYWORDS добавить: форекс, forex, bollinger, atr, ema, sma, adx, cci, obv, трейдинг, дивиденд, волатильн.
+
+Проверка: /route-test форекс, /route-test bollinger, /route-test atr → все finance/keyword.
+
+Регрессия — 36/36.
+
+Файлы: router.py (патч apply_v3.31_router.py).
+
+V3.31.2 — Unknown почистить (5 мин)
+Проблема: 350 pending (мусор > /..., \quit, или Task: с ошибками).
+
+Что делать:
+
+/unknown discard --dry-run — посмотреть кандидатов.
+
+/unknown discard → y → 350 → 0 (или ~10 реальных).
+
+Если 350 — Task: → /learn retry-unknown (CodeGenerator попробует решить).
+
+Если не решатся → /unknown discard --all.
+
+Файлы: unknown_memory.py (не меняется, только данные).
+
+V3.31.3 — Macro-команды (3 ч)
+Цель: /macro forecast, /macro var, /macro scenario, /macro status — прямой расчёт VAR.
+
+Архитектура:
+
+scripts/macro_model.py — MacroModel (VAR на statsmodels, поля: rate, inflation, gdp, usd_rub, лаги 4).
+
+scripts/macro_forecast.py — MacroForecaster (обёртка: forecast_report, var_report, scenario_report, status_report).
+
+scripts/prices_loader.py — MOEX API (3–5 лет) → prices (1500–2500 записей).
+
+scripts/chat.py — /macro команды.
+
+Команды:
+
+text
+/macro forecast rate [horizon]     — прогноз ставки (VAR)
+/macro var rate inflation gdp      — VAR-модель (R², AIC, Granger)
+/macro scenario rate +2            — сценарий (шок ставки +2%)
+/macro status                      — состояние модели
+Данные:
+
+prices: 514 (1 год) → 1500–2500 (3–5 лет, MOEX API).
+
+EventsDB: 4 события.
+
+Ограничения: 1 год — мало для VAR (нужно 3–5 лет).
+
+Файлы: 3 новых + chat.py (патч).
+
+V3.31.4 — OCR для скана Автоматизация (1–2 ч, опционально)
+Проблема: Автоматизация...pdf — 573 стр, 0 чанков (скан).
+
+Что делать:
+
+Проверить pytesseract, pdf2image, tesseract.
+
+Если есть — _ocr_ingest.py (573 стр → ~1000 чанков).
+
+Если нет — pip install pytesseract pdf2image + tesseract (внешний).
+
+/inbox scan → knowledge_coding +1000.
+
+Файлы: _ocr_ingest.py (создать).
+
+V3.31.5 — Books P0 finance (5–10 ч, опционально)
+Что нужно: Bodie «Инвестиции», Mishkin «Финансовые рынки» — скачать (вручную, браузер).
+
+Ссылки (рабочие):
+
+Мэнкью: http://math.isu.ru/ru/chairs/me/files/books/mankiw.pdf
+
+Мишкин: http://ijevanlib.ysu.am/wp-content/uploads/2018/03/mishkin.pdf
+
+Что делать:
+
+Скачать вручную → data/inbox/books/finance/.
+
+/inbox scan → +3000–5000 чанков.
+
+/adapters train finance (LoRA, 30+ мин CPU).
+
+Файлы: данные + LoRA.
+
+V3.31.6 — Мелкие баги (1 ч)
+Баг	Фикс
+> /ask не распознаётся	.lstrip("> ") в handle_command
+_process_file пишет в processed до ingest	Транзакционность
+bm25_only whitelist расширить	bollinger, atr, stochastic — проверить
+_diag_coding count	ChromaDB кэш (не критично)
+Edges: 22 (было 131)	Консолидация (не критично)
+Файлы: chat.py, inbox_watcher.py, rag.py.
+
+V3.31.7 — Регрессия + чекпоинт (10 мин)
+Что делать:
+
+python tests\regression_v3.28.py — 36/36.
+
+Чекпоинт models/v3.31/ — все изменённые файлы.
+
+Журнал — дописать v3.31.
+
+🔮 V3.32 — RL-ПОМОЩНИК (1–2 дня)
+V3.32.1 — TradingEnv (gym-like, 4–6 ч)
+Что: среда для RL-агента.
+
+Файл: scripts/trading_env.py.
+
+python
+class TradingEnv(gym.Env):
+    def reset(self): ...      # начальное состояние
+    def step(action): ...     # (state, reward, done)
+    # action: 0=BUY, 1=SELL, 2=HOLD
+    # state: prices + indicators (RSI, MACD) + events
+    # reward: Sharpe ratio / max drawdown
+Данные: prices (514 → 1500–2500 после V3.31.3), EventsDB (4).
+
+Индикаторы: RSI, MACD, ATR, Bollinger (из knowledge_finance).
+
+V3.32.2 — RL-агент DQN/PPO (6–8 ч)
+Что: DQN или PPO на PyTorch.
+
+Файл: scripts/rl_agent.py.
+
+python
+class DQNAgent:
+    def __init__(self, state_size, action_size): ...
+    def act(self, state): ...      # epsilon-greedy
+    def train(self, batch): ...    # replay buffer
+    def save/load(self, path): ...
+
+class PPOAgent: ...
+Обучение: 1000+ эпизодов. CPU — медленно (часы), GPU — быстро (минуты).
+
+V3.32.3 — Интеграция в FinancialAdvisor (2–3 ч)
+Что: /advise <вопрос> → RL-агент вместо правил.
+
+Файл: scripts/financial_advisor.py (создать или расширить).
+
+python
+class FinancialAdvisor:
+    def advise(self, query):
+        # RL-агент: BUY/SELL/HOLD
+        # + объяснение (из knowledge_finance: MACD, RSI)
+        ...
+Команда: /advise купить ли акции? → RL: HOLD (conf=0.72), причина: MACD ниже сигнальной.
+
+V3.32.4 — Обучение + тест (4–8 ч)
+Что делать:
+
+/adapters train finance (LoRA — опционально).
+
+/rl train (1000 эпизодов, CPU — часы).
+
+/rl backtest — проверка на исторических данных.
+
+Регрессия — 36/36.
+
+Файлы: rl_agent.py, trading_env.py, chat.py (команды /rl).
+
+🚀 V4.0 — GPU (после v3.32)
+V4.0.1 — GPU-инфраструктура
+Что	Зачем
+AMP (Automatic Mixed Precision)	LoRA ×2–3 быстрее
+Gradient checkpointing	Больше batch на GPU
+Distributed (DP/DDP)	Масштаб
+V4.0.2 — Instruct-LLM
+Что	Зачем
+Saiga / Mistral-7B	Лучше генерация (вместо rugpt3small)
+LoRA на 1000+ текстах	loss < 1.0
+int8/ONNX/TensorRT	Быстрее inference
+V4.0.3 — Multi-modal
+Что	Зачем
+Whisper	Голос → текст
+CLIP	Картинки → текст
+TTS	Текст → голос
+📋 ИТОГОВЫЙ ПЛАН (по шагам)
+V3.30 — ✅ ЗАКРЫТ (2026-10-24)
+V3.31 — СЛЕДУЮЩАЯ (приоритеты):
+V3.31.1 — Router фикс (15 мин) — ПЕРВЫЙ.
+
+V3.31.2 — Unknown почистить (5 мин).
+
+V3.31.3 — Macro-команды (3 ч) — ГЛАВНОЕ.
+
+V3.31.4 — OCR для скана (1–2 ч, опционально).
+
+V3.31.5 — Books P0 finance (5–10 ч, опционально).
+
+V3.31.6 — Мелкие баги (1 ч).
+
+V3.31.7 — Регрессия + чекпоинт (10 мин).
+
+V3.32 — RL-помощник (1–2 дня):
+V3.32.1 — TradingEnv (4–6 ч).
+
+V3.32.2 — DQN/PPO (6–8 ч).
+
+V3.32.3 — Интеграция в FinancialAdvisor (2–3 ч).
+
+V3.32.4 — Обучение + тест (4–8 ч).
+
+V4.0 — GPU (после v3.32):
+V4.0.1 — GPU-инфраструктура.
+
+V4.0.2 — Instruct-LLM.
+
+V4.0.3 — Multi-modal.
+
+ЧТО ДЕЛАТЬ ПРЯМО СЕЙЧАС
+Начнём с V3.31.1 (Router фикс) — 15 мин.
+
+Пришли:
+
+Select-String scripts\router.py -Pattern "FINANCE_KEYWORDS" -Context 0,10 — текущий список.
+
+Select-String scripts\router.py -Pattern "def _classify_keywords" -Context 0,25 — текущая логика.
+
+По ним — точный apply_v3.31_router.py (добавить форекс, forex, bollinger, atr, ema, sma, adx, cci, obv, трейдинг, дивиденд, волатильн).
+
+После Router — V3.31.2 (/unknown discard), V3.31.3 (Macro-команды — главное).
+
+Начинаем с Router? 🚀

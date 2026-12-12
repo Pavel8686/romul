@@ -1,0 +1,13 @@
+{
+  "id": "block_в_д_камаев_экономическая_теори_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: В.Д. Камаев - Экономическая теория - 2002",
+  "source": "В.Д. Камаев - Экономическая теория - 2002.pdf",
+  "topic": "finance",
+  "chunks": 1890,
+  "importance": 0.7,
+  "links": []
+}

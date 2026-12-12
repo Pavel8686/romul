@@ -1,0 +1,13 @@
+{
+  "id": "block_шкунденков_в_н_предложение_о_с_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Шкунденков В.Н. Предложение о создании CERN — JINR Research University",
+  "source": "Шкунденков В.Н. Предложение о создании CERN — JINR Research University.pdf",
+  "topic": "finance",
+  "chunks": 168,
+  "importance": 0.7,
+  "links": []
+}

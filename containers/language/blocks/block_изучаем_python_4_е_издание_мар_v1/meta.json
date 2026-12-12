@@ -1,0 +1,13 @@
+{
+  "id": "block_изучаем_python_4_е_издание_мар_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Изучаем Python, 4-е издание -- Марк Лутц; [пер_ с англ_ А_ Киселева] -- 4-е изд_, Санкт-Петербург, Москва, Russia, 2011 -- Символ-Плюс -- isbn13 9780596158064 -- a871d1dcdca8d88bdfd0c03f9a9cd3c7 -- Anna’s Archive",
+  "source": "Изучаем Python, 4-е издание -- Марк Лутц; [пер_ с англ_ А_ Киселева] -- 4-е изд_, Санкт-Петербург, Москва, Russia, 2011 -- Символ-Плюс -- isbn13 9780596158064 -- a871d1dcdca8d88bdfd0c03f9a9cd3c7 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 4421,
+  "importance": 0.7,
+  "links": []
+}

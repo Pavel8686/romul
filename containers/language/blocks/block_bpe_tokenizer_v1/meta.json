@@ -1,0 +1,17 @@
+{
+  "id": "block_bpe_tokenizer_v1",
+  "type": "skill_block",
+  "container": "language",
+  "created": "2026-10-17",
+  "version": "v1.8",
+  "description": "BPE-токенизатор: subword-разбиение русского текста",
+  "source": "scripts/train_bpe.py",
+  "artifacts": ["models/v1.8/bpe_tokenizer.json"],
+  "vocab_size": 500,
+  "corpus_size": 4565634,
+  "pre_tokenizer": "Whitespace",
+  "importance": 0.95,
+  "links": [
+    {"to": "block_tokenizer_v1", "reason": "замена посимвольного на BPE"}
+  ]
+}

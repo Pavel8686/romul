@@ -1,0 +1,13 @@
+{
+  "id": "block_python__большая_книга_примеров_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python_ большая книга примеров -- А_ Л_ Марченко_ -- 2023 -- МГУ -- isbn13 9785190118537 -- 7e3ad1d9399ea5002d504224e99a70fa -- Anna’s Archive",
+  "source": "Python_ большая книга примеров -- А_ Л_ Марченко_ -- 2023 -- МГУ -- isbn13 9785190118537 -- 7e3ad1d9399ea5002d504224e99a70fa -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 943,
+  "importance": 0.7,
+  "links": []
+}

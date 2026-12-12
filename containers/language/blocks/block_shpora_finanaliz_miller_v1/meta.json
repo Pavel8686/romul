@@ -1,0 +1,13 @@
+{
+  "id": "block_shpora_finanaliz_miller_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: shpora_finanaliz_miller",
+  "source": "shpora_finanaliz_miller.pdf",
+  "topic": "finance",
+  "chunks": 282,
+  "importance": 0.7,
+  "links": []
+}

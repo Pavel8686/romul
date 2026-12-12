@@ -1,0 +1,307 @@
+Анализ реализации Romul: журнал vs «Новое видение» vs фактическое состояние (v4.22.6)
+Часть 1. Что реализовано (по журналу + текущее состояние v4.22.6)
+1.1. Базовая архитектура (v0.0–v1.0)
+Компонент	Статус	Версия
+Ядро (Core) — статичное (identity, core_map, links)	✅	v0.8
+Контейнеры (8) + блоки (20) + связи (33)	✅	v0.9–v1.0
+Память: working / episodic / semantic / procedural	✅	v0.10
+Связи (Link, Hebbian, Salience, затухание)	✅	v0.11
+Консолидация (4 фазы: день/вечер/ночь/утро)	✅	v0.12
+CLI-чат (12 команд)	✅	v0.13
+Self-eval, HealthMonitor, AutoTuner	✅	v1.0
+1.2. Инфраструктура знаний (v1.1–v1.9, бонусы B1–B8)
+Компонент	Статус	Версия
+VectorStore (ChromaDB, cosine)	✅	v1.1
+KnowledgeReader (PDF/TXT, chunking)	✅	v1.2
+UnknownMemory + Retrospection + Feedback	✅	v1.3
+Embedder (кэш, батчи, small/medium/large)	✅	v1.4
+RAG (extract, confidence)	✅	v1.5
+Router (keyword + embedding)	✅	v1.6
+Gradio GUI	✅	v1.7
+BPE-токенизатор + RomulLM_BPE (587K)	✅	v1.8
+LLM rugpt3small (125M) + RAG (провал use_llm)	⚠️	v1.9
+1.3. Финансы (v2.0–v2.4)
+Компонент	Статус	Версия
+MarketData (MOEX, ЦБ РФ), SQLite	✅	v2.0
+TechnicalAnalysis (SMA, EMA, RSI, MACD, BB, ATR)	✅	v2.1
+NewsAnalysis (RSS, sentiment)	✅	v2.2
+Forecast (XGBoost, 3 класса)	✅	v2.3
+FinancialAdvisor (BUY/SELL/HOLD)	✅	v2.4
+1.4. Кодинг (v2.5–v2.9)
+Компонент	Статус	Версия
+CodeReader (AST)	✅	v2.5
+CodeGenerator (10 шаблонов)	✅	v2.6
+CodeDebugger + CodeRefactorer	✅	v2.7
+ProjectBuilder (4 шаблона)	✅	v2.8
+LoRA fine-tune (rugpt3small, rank 8)	✅	v2.9
+1.5. Обучение (v3.0–v3.32)
+Компонент	Статус	Версия
+AutoLearningPipeline (4 триггера, эскалация)	✅	v3.0
+TemporalKnowledge (published, superseded)	✅	v3.1
+AutoSorter (10 категорий)	✅	v3.2
+MacroModel (VAR, lag=3)	✅	v3.3
+TaskGenerator + SelfLearningLoop	✅	v3.4
+ScientificDiscovery (противоречия, пробелы, гипотезы)	✅	v3.5
+SelfReflection	✅	v3.6
+KnowledgeGraph (1141 узел, 14819 рёбер)	✅	v3.7
+Chat Integration (7 команд)	✅	v3.9
+InboxWatcher (авто-обучение)	✅	v3.10
+RealMacroLoader (ЦБ РФ, MOEX)	✅	v3.11
+KnowledgeMetrics	✅	v3.12
+AdapterTrainer (порог 100 chunks)	✅	v3.13
+Два LoRA (finance 6.95, python 7.18)	✅	v3.14
+Естественное общение (RAG free text)	✅	v3.15
+ConfidenceScale (1–10)	✅	v3.15
+CodeFixer + SyntaxFixer (4/4)	✅	v3.16
+TaskGeneratorV2 (8 уровней)	✅	v3.17
+QuantumGenerator (Qiskit, PennyLane)	✅	v3.18
+Quantum в SelfLearning	✅	v3.19
+История диалога в RAG	✅	v3.20
+EventsDB (хронология)	✅	v3.21
+Auto-retrain LoRA	✅	v3.22
+BM25 + лемматизация (pymorphy3)	✅	v3.30
+Router keywords (форум, capm, ...)	✅	v3.31
+OCR (Tesseract, pdf2image, Poppler)	✅	v3.31.4
+Books P0 finance (Bodie, Mishkin, Mankiw, McConnell)	✅	v3.31.5
+TradingEnv + DQNAgent + FinancialAdvisorRL	✅	v3.32
+1272 дня MOEX (5 лет)	✅	v3.32
+1235 дней (MOEX + CBR, 118 понедельников битые)	✅	v3.33.2
+UnknownMemory.archive_old фикс	✅	v3.33.3
+InboxWatcher транзакционность + traceback	✅	v3.33.3
+1.6. LLM (v4.0–v4.22)
+Компонент	Статус	Версия
+Saiga-7B GGUF (4.37 GB, 8.5 tok/s)	⚠️	v4.0.2
+/generate-instruct, /ask --llm (RAG + Saiga)	⚠️	v4.0.2
+Qwen2.5-7B GGUF (4.68 GB, без галлюцинаций)	✅	v4.0.3
+/generate-instruct (Qwen 8.1 сек)	✅	v4.0.3
+Router + CodeGenerator (14/14 coding)	✅	v4.1
+CodeGenerator: Qwen fallback + stop-tokens + dedup	✅	v4.2
+/code --test (sandbox)	✅	v4.2.1
+/help /code [--test]	✅	v4.2.2
+RAG-книги (CLRS, Fluent Python, Effective Python) +13 790 chunks	✅	v4.3
+TestGenerator (12 шаблонов pytest)	✅	v4.4
+CodeReviewer (0–100)	✅	v4.5
+TestGenerator (+3: merge_sort, Queue, memo_fib)	✅	v4.6
+Массовый ингест 148 книг (+67 982 chunks) + MD5	✅	v4.10
+Inbox-гигиена (read_books, scans, MAX_PATH)	✅	v4.13
+GeneratorVerifier (12/12 pytest)	✅	v4.17
+ReplayBuffer, Critic, WorldModel, TempAdapter, ConsolidatorV2, MetaCritic	✅	v4.18
+e5-base (768 dim), переиндексация 1.13M чанков	✅	v4.19
+evolution_engine.py (mutate/crossover/select/fitness)	✅	v4.20
+knowledge_tree.py (evolve/status/retry)	✅	v4.20
+_patch_search, _patch_evolve_dedup, _patch_select_pending, _patch_seed_prompt, _patch_threshold_finance	✅	v4.20
+48 шаблонов TestGenerator + 27 DESCRIPTION_SYNONYMS + fallback	✅	v4.20.4
+meta_critic на e5 (0.920/0.940, 9/10)	✅	v4.21.1
+EWC (forgetting 0.535 → 0.325)	✅	v4.21.2
+LoRA+EWC (train_lora_ewc.py, 200 текстов, loss 4.31)	✅	v4.21.2
+episodic_memory (49 событий)	✅	v4.21.3
+World Model ML (XGBoost, mae=0.0085)	✅	v4.21.4
+RequestQueue + Active Learning	✅	v4.21.5
+Core v2 (Qwen 32B + RAG + replay)	✅	v4.21.6
+core_finance (consolidated, 500 MB)	⚠️	v4.21.6
+core_finance_llama-bpe.gguf (141 MB)	✅	v4.22.1
+core_coding (500 MB)	⚠️	v4.22.2
+core_coding_llama-bpe.gguf (141 MB)	✅	v4.22.2
+Active Learning (RequestQueue → InboxWatcher → resolve, порог 0.85)	✅	v4.22.4
+core_finance → llama-cpp в think	✅	v4.22.5
+Регрессия v4 (20/20) + v3.28 (33/36)	✅	v4.22.6
+Romul v4.22 — полный (6/6)	✅	v4.22.6
+Часть 2. Что НЕ получилось реализовать
+2.1. Реальные проблемы (не обходные пути)
+Проблема	Причина	Обход в журнале	Что нужно
+Fine-tune Qwen 32B (v4.22.3)	llama-finetune несовместим с Qwen 2.5 (issue #18805, GGML_ASSERT), CPU — дни	Отложено до GPU	GPU 16+ GB VRAM или LLaMA-Factory + GPU
+Качество core_finance	rugpt3small (125M, 6 сэмплов, loss 4.30) → зацикливание	Fallback на Qwen 32B	Fine-tune Qwen 32B (GPU) или Qwen 7B (4.5 GB, 6–12 ч CPU)
+Качество core_coding	rugpt3small (125M, 46 сэмплов, loss 15.52) → мусор, Stack Overflow обрывки	Fallback на Qwen 32B	Fine-tune Qwen 32B (GPU)
+core_finance / core_coding в Ollama	Ollama не поддерживает gpt2 pre-tokenizer (unknown pre-tokenizer type: 'gpt2')	llama-cpp через llama-bpe	Ollama обновление или llama-cpp (работает)
+Catastrophic forgetting в core_finance	merge_and_unload → requires_grad=False	_patch_consolidate_min.py (разморозка)	EWC на Qwen 32B (GPU)
+2.2. Отложенные/незавершённые задачи из журнала
+Задача	Версия	Причина
+DJVU (6 книг)	v4.10	Нужен djvulibre + патч knowledge_reader.py
+Сканы PDF (5 книг)	v4.10	Нужен _ocr_ingest.py (есть, но не запущен)
+Чешская/китайская книги	v4.10	OCR (не сделано)
+meta_critic Уровень A (e5-префиксы)	v4.21	Отложено (сейчас similarity без passage:)
+retry_failed порог по категории	v4.20	retry_failed — f >= 0.5 (универсальный)
+UnknownMemory.archive_old	v3.33.3	✅ исправлено
+_process_file транзакционность	v3.31	✅ исправлено (v4.22.4)
+book_ta_v1 переиндексация	v3.30	Отложено
+_bm25_rebuild кэш	v3.30	Отложено
+2.3. Ошибки в v4.22.4 (исправлены, но поучительны)
+Баг	Причина	Фикс
+_check_requests резолвил все запросы	Сравнение с коллекцией, а не с файлом	_patch_inbox_requests_file.py
+result["text"] пуст	_process_file не возвращал text	_patch_inbox_result_text_v3.py
+path.read_text после shutil.move	Файл уже перемещён	_patch_inbox_read_before_move.py
+sim > 0.7 — ложные срабатывания	e5 сжимает cosine	_patch_inbox_threshold_085.py (0.85)
+_has_ollama_model — только Ollama	romul-finance удалён	_patch_has_ollama_model_v3.py (файл)
+2.4. Проблемы quality core_finance (не баг, а ограничение)
+core_finance (rugpt3small 125M, 6 сэмплов, loss 4.30):
+
+Зацикливание («RSI — это инструмент для доходности...» × 5+).
+
+Не про RSI, про инвестиции.
+
+repeat_penalty=1.5 — не помогает.
+
+coding — Qwen 32B (fallback, осмысленный).
+
+Вывод: core_finance архитектурно работает (GGUF + llama-bpe + llama-cpp), quality — провал (rugpt3small). Решение — fine-tune Qwen 32B (GPU) или Qwen 7B (6–12 ч CPU).
+
+Часть 3. Что нужно реализовать с другим оборудованием
+3.1. GPU (RTX 5060 Ti 16GB или аналог)
+Задача	Причина	Ожидаемый эффект
+Fine-tune Qwen 32B (LoRA rank 16, 200+ сэмплов)	CPU — дни/недели, GPU — часы	Реальное качество core_finance / core_coding
+EWC на Qwen 32B	Fisher information на 32B — CPU неподъёмно	Защита от забывания
+Переиндексация на BGE-M3	CPU — 54 часа (e5), GPU — 1–2 часа	Лучше русский RAG, шире novelty диапазон
+meta_critic + critic калибровка	e5-base шумит (0.92–0.94 для разных текстов)	BGE-M3 даёт шире диапазон
+LLaMA-Factory для Qwen 32B	CPU — неподъёмно	Instruct-модель для finance/coding
+Ollama romul-finance	gpt2 pre-tokenizer несовместим	После fine-tune Qwen 32B — llama-bpe
+Qwen 32B fine-tune 1000+ текстов	CPU — дни	Реальное качество (не зацикливание)
+3.2. Требования к оборудованию
+Компонент	Минимум	Рекомендуется
+GPU VRAM	16 GB (RTX 5060 Ti)	24 GB (RTX 4090 / 3090)
+RAM	32 GB (есть)	64 GB
+CPU	i5-14400 (есть)	i7/i9 12+ ядер
+SSD	2 TB NVMe (есть)	4 TB NVMe
+Ollama модели	Qwen 2.5 32B (19 GB)	Qwen 2.5 32B + Qwen 2.5 14B + deepseek-r1
+Почему 16 GB VRAM:
+
+Qwen 2.5 32B (Q4_K_M, 19 GB) — не влезает в 16 GB (нужно Q3_K_M или 14B).
+
+Fine-tune Qwen 32B QLoRA (4-bit) — ~18 GB (16 GB — впритык, 24 GB — комфортно).
+
+BGE-M3 (2 GB) — влезает.
+
+Реалистичный план: RTX 5060 Ti 16GB — fine-tune Qwen 2.5 14B (QLoRA, Q4) или Qwen 2.5 7B (полный LoRA), BGE-M3 переиндексация.
+
+Часть 4. Анализ «Нового видения» vs фактическое состояние
+4.1. Что из «Нового видения» реализовано
+Компонент «Нового видения»	Реализация в Romul	Статус
+Критик (Critic) — уверенность + новизна	critic.py (novelty, 0.6min+0.4avg)	✅
+Мета-когнитивный критик — перспективность	meta_critic.py (e5, 0.920/0.940)	✅
+World Model — «если X, то Y»	world_model.py (rule-based) + world_model_ml.py (XGBoost, mae=0.0085)	✅
+Генерация → верификация	generator_verifier.py (pytest для coding) + evolution_engine (pytest + WorldModel)	✅
+Адаптер (временный)	temp_adapter.py (few-shot + replay) + core_finance/core_coding (LoRA+EWC)	⚠️
+Консолидация (сон)	consolidator_v2.py (temp → replay → отчёт)	⚠️
+EWC (защита от забывания)	ewc.py + train_lora_ewc.py (forgetting 0.535 → 0.325)	✅
+Активное обучение — запрос на данные	request_queue.py + /request-data + InboxWatcher → resolve	✅
+Непрерывное обучение	evolve → replay → /sleep → consolidate	⚠️
+Личная история	episodic_memory.py (49 событий)	✅
+Целостная картина мира	knowledge_graph.py (1141 узел, 14819 рёбер) + ChromaDB (1.13M)	⚠️
+Модуль предиктивного мира	world_model_ml.py (XGBoost, mae=0.0085)	✅
+Симуляция	TradingEnv (gymnasium) + DQNAgent	⚠️
+4.2. Что из «Нового видения» НЕ реализовано
+Компонент	Причина	Что нужно
+Ядро (Core) как «рабочая память»	Core v2 — Qwen 32B + RAG + replay (есть), но core_finance/core_coding — rugpt3small (quality провал)	Fine-tune Qwen 32B (GPU)
+Ядро интегрирует новые паттерны в свои веса	consolidate → core_finance (rugpt3small, quality провал)	Fine-tune Qwen 32B (GPU)
+Адаптер → консолидация → ядро	consolidate работает (merge + EWC), но quality rugpt3small	Qwen 32B fine-tune (GPU)
+Ошибка предсказания — главный учитель	world_model_ml — magnitude (next_ret), accuracy 0.33 (direction)	Лучший World Model (RL, sim2real)
+Симуляция → верификация	TradingEnv + DQN — overfit (test 0.0%)	Больше данных (1000+ дней) + PPO/SAC
+LLM как ядро (instruct)	Qwen 32B — instruct, но fine-tune не сделан	Fine-tune Qwen 32B (GPU)
+Часть 5. Что нужно реализовать (без оборудования)
+5.1. v4.23 — CPU-версии (без GPU)
+Задача	Время	Эффект
+Fine-tune Qwen 1.5B (LoRA, 200 текстов, CPU)	1–2 ч	core_finance_v2 (лучше rugpt3small)
+Qwen 1.5B → GGUF (llama-bpe)	30 мин	core_finance_qwen.gguf (1.5B, ~1 GB)
+core_finance_qwen → llama-cpp	30 мин	/core think --cat finance → Qwen 1.5B
+/requests --export markdown (тест)	5 мин	Проверка экспорта
+/episodic --cat coding (тест)	5 мин	Проверка категорий
+regression_v3.28 фикс (3 падения RAG)	1 ч	36/36
+meta_critic Уровень A (e5-префиксы)	30 мин	Унификация
+retry_failed порог по категории	10 мин	0.7 coding / 0.5 finance
+DJVU (djvulibre + knowledge_reader)	2–3 ч	+6 книг
+Сканы PDF (_ocr_ingest.py — 5 книг)	2–3 ч	+5 книг
+Чешская/китайская книги (tesseract + chi_sim/ces)	1–2 ч	+2 книги
+5.2. v4.24 — качество без GPU
+Задача	Время	Эффект
+Qwen 1.5B fine-tune (coding + finance, 200+ сэмплов)	2–4 ч	core_coding_qwen, core_finance_qwen
+EWC на Qwen 1.5B (Fisher information)	2–3 ч	Защита от забывания
+World Model ML v2 (direction → magnitude, r2 > 0)	2–3 ч	mae < 0.01
+DQN на 1235 днях (train 70%, test 30%)	2–3 ч	honest test (не overfit)
+RL с 1000+ дней (CBR XML_daily)	1–2 ч	Больше данных
+Часть 6. Итог всех работ
+6.1. Что получилось (v0.0 → v4.22.6)
+Romul — полноценная самообучающаяся ИИ-система:
+
+Блок	Что	Метрики
+Ядро	Qwen 32B + RAG + replay + --cat	✅
+Адаптеры	LoRA+EWC (core_finance, core_coding, general, python)	⚠️ quality
+EWC	forgetting 0.535 → 0.325 (λ=5000)	✅
+World Model ML	XGBoost, mae=0.0085, rmse=0.0117	✅
+MetaCritic	e5, 0.920/0.940, 9/10	✅
+Critic	coding → answer (0.0), finance → 0.13/0.10	✅
+Episodic	49 событий (21 adapter, 16 think, 6 evolve)	✅
+RequestQueue	3 total, 2 resolved, 1 pending	✅
+Evolution	Knowledge Tree, 48 шаблонов, 27 синонимов	✅
+Replay	58 записей	✅
+ChromaDB	1 134 373 чанка (coding 654k, finance 475k)	✅
+Knowledge Graph	1141 узел, 14819 рёбер	✅
+/core	status, think, use, drop, consolidate	✅
+/episodic	base, --stats, --cat, --export, --clear	✅
+/requests	base, --stats, --resolve, --export, --cat	✅
+/tree	evolve, status, retry-failed	✅
+/sleep	консолидация (4 фазы)	✅
+Регрессия	v4 — 20/20, v3.28 — 33/36	✅
+6.2. Что не получилось
+Проблема	Причина	Решение
+Quality core_finance / core_coding	rugpt3small (125M, 6–46 сэмплов) → зацикливание	Qwen 32B fine-tune (GPU)
+Fine-tune Qwen 32B	llama-finetune несовместим (issue #18805), CPU — дни	GPU 16+ GB или LLaMA-Factory
+core_finance в Ollama	gpt2 pre-tokenizer несовместим	llama-cpp (llama-bpe) — работает
+World Model ML (direction)	accuracy 0.33 (random)	magnitude (mae=0.0085) — работает
+DQN honest test	overfit (0.0% на test)	1000+ дней + PPO/SAC
+DJVU (6 книг)	Нет djvulibre	djvulibre + патч
+Сканы PDF (5 книг)	_ocr_ingest.py не запущен	Запустить
+Чешская/китайская (2 книги)	Нет OCR языков	tesseract + chi_sim/ces
+6.3. Что нужно с другим оборудованием
+Задача	Оборудование	Время (GPU)
+Fine-tune Qwen 32B (LoRA rank 16, 200+ сэмплов)	RTX 5060 Ti 16GB (QLoRA Q4) или 24 GB	2–4 ч
+EWC на Qwen 32B	16 GB VRAM	1–2 ч
+Переиндексация на BGE-M3	16 GB VRAM	1–2 ч
+LLaMA-Factory Qwen 32B	16 GB VRAM	4–8 ч
+Qwen 32B fine-tune 1000+ текстов	24 GB VRAM	8–12 ч
+Ollama romul-finance (Qwen 32B)	16 GB VRAM (Q4) / 24 GB	—
+6.4. Реалистичный план с RTX 5060 Ti 16GB
+v4.23 — Qwen 2.5 14B QLoRA (Q4) — fine-tune finance + coding, 200+ сэмплов, EWC. 2–3 ч.
+
+v4.23.1 — Qwen 14B → GGUF (llama-bpe) → core_finance_qwen14b.gguf (~8 GB), core_coding_qwen14b.gguf. 1 ч.
+
+v4.23.2 — /core think --cat finance → Qwen 14B (quality лучше rugpt3small в 10×). 30 мин.
+
+v4.24 — BGE-M3 переиндексация (1–2 ч), meta_critic + critic калибровка (1 ч).
+
+v4.24.1 — Qwen 14B fine-tune 1000+ текстов (8–12 ч).
+
+v4.25 — Qwen 32B QLoRA (24 GB — нужно 24 GB VRAM, 16 GB — 14B).
+
+6.5. Финальный вывод
+Romul v4.22 — полноценная самообучающаяся ИИ-система:
+
+Ядро (Qwen 32B + RAG + replay + --cat).
+
+Адаптеры (LoRA+EWC: core_finance, core_coding, general, python).
+
+EWC (защита от забывания).
+
+World Model ML (XGBoost, mae=0.0085).
+
+MetaCritic (e5, 9/10).
+
+Episodic (49 событий).
+
+RequestQueue (3 total, 2 resolved, 1 pending).
+
+Evolution (Knowledge Tree, 48 шаблонов, 27 синонимов).
+
+Чат (/core, /episodic, /requests, /tree, /sleep, /ask, /code, ...).
+
+Ограничения:
+
+Quality core_finance / core_coding — rugpt3small (125M, 6–46 сэмплов) → зацикливание.
+
+Fine-tune Qwen 32B — llama-finetune несовместим, CPU — дни.
+
+Решение:
+
+GPU 16+ GB (RTX 5060 Ti) — Qwen 14B QLoRA, EWC, BGE-M3.
+
+GPU 24 GB — Qwen 32B QLoRA, 1000+ сэмплов.
+
+Romul — на пути к полноценному непрерывному обучению. Осталось — fine-tune Qwen на GPU (v4.23). 🚀

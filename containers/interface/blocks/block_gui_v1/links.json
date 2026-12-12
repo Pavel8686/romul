@@ -1,0 +1,28 @@
+{
+  "links": [
+    {
+      "source": "block_gui_v1",
+      "target": "block_cli_v1",
+      "type": "excitatory",
+      "weight": 0.8,
+      "last_used": "2026-10-17",
+      "reason": "расширение CLI до GUI"
+    },
+    {
+      "source": "block_gui_v1",
+      "target": "block_router_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-17",
+      "reason": "классификация запросов"
+    },
+    {
+      "source": "block_gui_v1",
+      "target": "block_rag_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-17",
+      "reason": "ответы с опорой на знания"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "links": [
+    {
+      "source": "block_training_v1",
+      "target": "block_pytorch_v1",
+      "type": "excitatory",
+      "weight": 0.8,
+      "last_used": "2026-10-15",
+      "reason": "развивает PyTorch: полноценный train loop"
+    }
+  ]
+}

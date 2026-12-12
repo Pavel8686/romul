@@ -1,0 +1,13 @@
+{
+  "id": "block_nauchnoe_nasledie_sajmona_kuzn_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: nauchnoe_nasledie_sajmona_kuzneca",
+  "source": "nauchnoe_nasledie_sajmona_kuzneca.pdf",
+  "topic": "finance",
+  "chunks": 160,
+  "importance": 0.7,
+  "links": []
+}

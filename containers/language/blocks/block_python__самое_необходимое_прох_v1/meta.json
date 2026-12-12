@@ -1,0 +1,13 @@
+{
+  "id": "block_python__самое_необходимое_прох_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python_ Самое необходимое -- Прохоренок, Николай Анатольевич -- Санкт-Петербург, Russia, 2011 -- БХВ-Петербург -- isbn13 9785977506144 -- f81365cfa3f3b1442da17714d9ba8035 -- Anna’s Archive",
+  "source": "Python_ Самое необходимое -- Прохоренок, Николай Анатольевич -- Санкт-Петербург, Russia, 2011 -- БХВ-Петербург -- isbn13 9785977506144 -- f81365cfa3f3b1442da17714d9ba8035 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1052,
+  "importance": 0.7,
+  "links": []
+}

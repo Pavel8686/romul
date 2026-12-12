@@ -1,0 +1,13 @@
+{
+  "id": "block_international_monopolies_socia_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: international_monopolies_social",
+  "source": "international_monopolies_social.pdf",
+  "topic": "finance",
+  "chunks": 460,
+  "importance": 0.7,
+  "links": []
+}

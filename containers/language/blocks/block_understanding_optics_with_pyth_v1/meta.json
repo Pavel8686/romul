@@ -1,0 +1,13 @@
+{
+  "id": "block_understanding_optics_with_pyth_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Understanding Optics with Python (Multidisciplinary and -- Vasudevan Lakshminarayanan, Hassen Ghalila, Ahmed Ammar, L_ -- CRC series on -- isbn13 9781138746718 -- c685d807aba6637087f977eb63626631 -- Anna’s Archive",
+  "source": "Understanding Optics with Python (Multidisciplinary and -- Vasudevan Lakshminarayanan, Hassen Ghalila, Ahmed Ammar, L_ -- CRC series on -- isbn13 9781138746718 -- c685d807aba6637087f977eb63626631 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 726,
+  "importance": 0.7,
+  "links": []
+}

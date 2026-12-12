@@ -1,0 +1,18 @@
+{
+  "id": "block_quantum_generator_v1",
+  "type": "skill_block",
+  "container": "coding",
+  "created": "2026-10-20",
+  "version": "v3.18",
+  "description": "Генерация квантовых схем (Qiskit, PennyLane)",
+  "source": "scripts/quantum_generator.py",
+  "api": ["generate", "test", "_test_qiskit", "_test_pennylane"],
+  "templates": ["bell_state", "vqc", "qcnn", "quantum_gate"],
+  "frameworks": ["qiskit", "pennylane"],
+  "success_rate": 1.0,
+  "importance": 0.95,
+  "links": [
+    {"to": "block_code_generator_v1", "reason": "расширение генератора"},
+    {"to": "block_task_generator_v2", "reason": "уровень 8 — quantum"}
+  ]
+}

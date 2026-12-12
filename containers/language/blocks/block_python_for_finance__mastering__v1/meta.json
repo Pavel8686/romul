@@ -1,0 +1,13 @@
+{
+  "id": "block_python_for_finance__mastering__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Python for Finance_ Mastering Data-Driven Finance Book -- Yves J_ Hilpisch -- 2, 2019-01-08 -- O'Reilly Media, Incorporated -- isbn13 9781492024293 -- 73c51b4cae43a421626aa460a288fbc9 -- Anna’s Archive",
+  "source": "Python for Finance_ Mastering Data-Driven Finance Book -- Yves J_ Hilpisch -- 2, 2019-01-08 -- O'Reilly Media, Incorporated -- isbn13 9781492024293 -- 73c51b4cae43a421626aa460a288fbc9 -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 1416,
+  "importance": 0.7,
+  "links": []
+}

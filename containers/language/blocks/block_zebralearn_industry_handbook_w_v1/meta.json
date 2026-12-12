@@ -1,0 +1,13 @@
+{
+  "id": "block_zebralearn_industry_handbook_w_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Zebralearn-Industry_Handbook_w",
+  "source": "Zebralearn-Industry_Handbook_w.pdf",
+  "topic": "finance",
+  "chunks": 429,
+  "importance": 0.7,
+  "links": []
+}

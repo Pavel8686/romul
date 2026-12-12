@@ -1,0 +1,36 @@
+{
+  "id": "block_cnn_v1",
+  "type": "skill_block",
+  "container": "reasoning",
+  "created": "2026-10-15",
+  "version": "v0.6",
+  "description": "CNN для картинок: свёртки, пулинг, Flatten. MNIST 98.95%.",
+  "source": "scripts/romul_v0_6_cnn.py",
+  "artifacts": [
+    "logs/day/romul_v0_6_cnn_curves.png",
+    "logs/day/romul_v0_6_cnn_report.json",
+    "models/v0.6/cnn_best.pt"
+  ],
+  "architecture": "Conv(1->16,k3) -> ReLU -> Pool(2) -> Conv(16->32,k3) -> ReLU -> Pool(2) -> Flatten -> Linear(1568->128) -> ReLU -> Dropout(0.3) -> Linear(128->10)",
+  "task": "MNIST",
+  "metrics": {
+    "val_loss": 0.0315,
+    "val_acc": 0.9895,
+    "epochs": 5,
+    "total_params": 206922,
+    "training_time_sec": 55.9
+  },
+  "comparison_v0_5_mlp": {
+    "mlp_val_acc": 0.9801,
+    "cnn_val_acc": 0.9895,
+    "delta": "+0.94%",
+    "mlp_epochs": 10,
+    "cnn_epochs": 5
+  },
+  "notes": "CNN обогнала MLP по val_acc, val_loss и времени. Чекпоинт сохранён с 4-й эпохи (val_loss=0.0315), несмотря на то что обучение дошло до 5-й.",
+  "importance": 0.9,
+  "links": [
+    {"to": "block_training_v1", "reason": "использует train loop с чекпоинтами"},
+    {"to": "block_data_loader_v1", "reason": "использует MNIST из data/mnist"}
+  ]
+}

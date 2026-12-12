@@ -1,0 +1,13 @@
+{
+  "id": "block_fixed_income_securities___bruc_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Fixed_Income_Securities_-_Bruce_Tuckman",
+  "source": "Fixed_Income_Securities_-_Bruce_Tuckman.pdf",
+  "topic": "finance",
+  "chunks": 1734,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_united_africa_company_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: united_africa_company",
+  "source": "united_africa_company.pdf",
+  "topic": "finance",
+  "chunks": 483,
+  "importance": 0.7,
+  "links": []
+}

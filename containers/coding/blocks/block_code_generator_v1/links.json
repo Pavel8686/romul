@@ -1,0 +1,20 @@
+{
+  "links": [
+    {
+      "source": "block_code_generator_v1",
+      "target": "block_code_reader_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-18",
+      "reason": "дополняет чтение кода"
+    },
+    {
+      "source": "block_code_generator_v1",
+      "target": "block_llm_v1",
+      "type": "excitatory",
+      "weight": 0.7,
+      "last_used": "2026-10-18",
+      "reason": "использует LLM для сложных задач"
+    }
+  ]
+}

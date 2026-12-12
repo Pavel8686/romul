@@ -1,0 +1,40 @@
+{
+  "id": "block_training_v1",
+  "type": "skill_block",
+  "container": "reasoning",
+  "created": "2026-10-15",
+  "version": "v0.5",
+  "description": "Универсальный тренер: train loop, валидация, Dropout, early stopping, чекпоинты",
+  "source": "scripts/train.py",
+  "artifacts": [
+    "logs/day/romul_v0_5_curves.png",
+    "logs/day/romul_v0_5_report.json",
+    "models/v0.5/best.pt"
+  ],
+  "task": "MNIST",
+  "architecture": "784 -> 128 -> ReLU -> Dropout(0.2) -> 64 -> ReLU -> Dropout(0.2) -> 10",
+  "metrics": {
+    "val_loss": 0.06898,
+    "val_acc": 0.9801,
+    "epochs": 10,
+    "batch_size": 64,
+    "training_time_sec": 75.07,
+    "total_params": 109386
+  },
+  "techniques_learned": [
+    "batching",
+    "validation_loop",
+    "dropout",
+    "weight_decay_l2",
+    "early_stopping",
+    "best_checkpoint",
+    "learning_curves",
+    "cross_entropy",
+    "adam"
+  ],
+  "notes": "val_acc выше train_acc из-за Dropout — это нормально. Early stopping не сработал (модель улучшалась до конца).",
+  "importance": 0.9,
+  "links": [
+    {"to": "block_pytorch_v1", "reason": "использует PyTorch как инструмент"}
+  ]
+}

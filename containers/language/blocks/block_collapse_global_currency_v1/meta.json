@@ -1,0 +1,13 @@
+{
+  "id": "block_collapse_global_currency_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: collapse_global_currency",
+  "source": "collapse_global_currency.pdf",
+  "topic": "finance",
+  "chunks": 161,
+  "importance": 0.7,
+  "links": []
+}

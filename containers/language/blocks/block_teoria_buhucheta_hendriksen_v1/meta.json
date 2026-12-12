@@ -1,0 +1,13 @@
+{
+  "id": "block_teoria_buhucheta_hendriksen_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: teoria_buhucheta_hendriksen",
+  "source": "teoria_buhucheta_hendriksen.pdf",
+  "topic": "finance",
+  "chunks": 2505,
+  "importance": 0.7,
+  "links": []
+}

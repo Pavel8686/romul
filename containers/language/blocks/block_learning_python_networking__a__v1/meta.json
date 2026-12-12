@@ -1,0 +1,13 @@
+{
+  "id": "block_learning_python_networking__a__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Learning Python Networking_ A Complete Guide to Build and -- Ortega, José Manuel;Sarker, M O Faruque;Washington, Sam -- 2nd ed, Birmingham, March 2019 -- isbn13 9781789952445 -- 313e6db6a7861608e91553ad2afe76b9 -- ",
+  "source": "Learning Python Networking_ A Complete Guide to Build and -- Ortega, José Manuel;Sarker, M O Faruque;Washington, Sam -- 2nd ed, Birmingham, March 2019 -- isbn13 9781789952445 -- 313e6db6a7861608e91553ad2afe76b9 -- .pdf",
+  "topic": "coding",
+  "chunks": 955,
+  "importance": 0.7,
+  "links": []
+}

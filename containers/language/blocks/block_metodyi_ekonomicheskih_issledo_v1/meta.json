@@ -1,0 +1,13 @@
+{
+  "id": "block_metodyi_ekonomicheskih_issledo_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: metodyi_ekonomicheskih_issledovaniy",
+  "source": "metodyi_ekonomicheskih_issledovaniy.pdf",
+  "topic": "finance",
+  "chunks": 4639,
+  "importance": 0.7,
+  "links": []
+}

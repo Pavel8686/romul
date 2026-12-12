@@ -1,0 +1,13 @@
+{
+  "id": "block_po_tu_storonu_globalnogo_krizi_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: po_tu_storonu_globalnogo_krizisa",
+  "source": "po_tu_storonu_globalnogo_krizisa.pdf",
+  "topic": "finance",
+  "chunks": 592,
+  "importance": 0.7,
+  "links": []
+}

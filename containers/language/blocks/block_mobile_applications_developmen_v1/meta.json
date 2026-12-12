@@ -1,0 +1,13 @@
+{
+  "id": "block_mobile_applications_developmen_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Mobile Applications Development_ with Python in Kivy -- Tarkeshwar Barua; Ruchi Doshi; Kamal Kant Hiran; Walter de -- De Gruyter STEM, 1_ Auflage, -- isbn13 9783110689389 -- d7ed3413765cc01ff6dd66b82e81856f -- Anna",
+  "source": "Mobile Applications Development_ with Python in Kivy -- Tarkeshwar Barua; Ruchi Doshi; Kamal Kant Hiran; Walter de -- De Gruyter STEM, 1_ Auflage, -- isbn13 9783110689389 -- d7ed3413765cc01ff6dd66b82e81856f -- Anna.pdf",
+  "topic": "coding",
+  "chunks": 612,
+  "importance": 0.7,
+  "links": []
+}

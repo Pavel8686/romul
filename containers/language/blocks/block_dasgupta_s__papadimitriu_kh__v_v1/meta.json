@@ -1,0 +1,13 @@
+{
+  "id": "block_dasgupta_s__papadimitriu_kh__v_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: Dasgupta_S__Papadimitriu_Kh__Vazirani_U__Algoritmy",
+  "source": "Dasgupta_S__Papadimitriu_Kh__Vazirani_U__Algoritmy.pdf",
+  "topic": "coding",
+  "chunks": 893,
+  "importance": 0.7,
+  "links": []
+}

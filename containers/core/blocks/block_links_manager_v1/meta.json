@@ -1,0 +1,16 @@
+{
+  "id": "block_links_manager_v1",
+  "type": "core_block",
+  "container": "core",
+  "created": "2026-10-15",
+  "version": "v0.11",
+  "description": "Менеджер связей Romul: загрузка, сохранение, статистика, prune.",
+  "source": "scripts/links_manager.py",
+  "artifacts": [],
+  "api": ["load", "save", "find", "add", "strengthen", "decay_all", "prune_weak", "stats"],
+  "importance": 0.9,
+  "links": [
+    {"to": "block_link_v1", "reason": "содержит коллекцию Link"},
+    {"to": "block_core_v1", "reason": "часть ядра"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_machine_learning_theory_and_ap_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Machine Learning Theory and Applications _ Hands-on Use -- Vasques, Xavier -- -, -, 1, 2024 -- Wiley & Sons, Incorporated, John -- isbn13 9781394220618 -- 0750708e023655e133d06fc6ed26e6a4 -- Anna’s Archive",
+  "source": "Machine Learning Theory and Applications _ Hands-on Use -- Vasques, Xavier -- -, -, 1, 2024 -- Wiley & Sons, Incorporated, John -- isbn13 9781394220618 -- 0750708e023655e133d06fc6ed26e6a4 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1485,
+  "importance": 0.7,
+  "links": []
+}

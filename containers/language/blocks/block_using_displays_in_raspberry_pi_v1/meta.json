@@ -1,0 +1,13 @@
+{
+  "id": "block_using_displays_in_raspberry_pi_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Using Displays in Raspberry Pi Projects _ Learn to program -- Dogan Ibrahim; Elektor-Verlag GmbH -- 1_ Auflage, London, 2021 -- Elektor Verlag GmbH -- isbn13 9783895764219 -- 29b8eab3b759388cff467fc7aff196f3 -- Ann",
+  "source": "Using Displays in Raspberry Pi Projects _ Learn to program -- Dogan Ibrahim; Elektor-Verlag GmbH -- 1_ Auflage, London, 2021 -- Elektor Verlag GmbH -- isbn13 9783895764219 -- 29b8eab3b759388cff467fc7aff196f3 -- Ann.pdf",
+  "topic": "coding",
+  "chunks": 512,
+  "importance": 0.7,
+  "links": []
+}

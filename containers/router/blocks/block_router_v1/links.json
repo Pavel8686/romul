@@ -1,0 +1,28 @@
+{
+  "links": [
+    {
+      "source": "block_router_v1",
+      "target": "block_embedder_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-17",
+      "reason": "embedding-классификация запросов"
+    },
+    {
+      "source": "block_router_v1",
+      "target": "block_rag_v1",
+      "type": "excitatory",
+      "weight": 0.85,
+      "last_used": "2026-10-17",
+      "reason": "маршрутизирует вопросы в RAG"
+    },
+    {
+      "source": "block_router_v1",
+      "target": "block_core_v1",
+      "type": "excitatory",
+      "weight": 0.8,
+      "last_used": "2026-10-17",
+      "reason": "расширяет маршрутизацию ядра"
+    }
+  ]
+}

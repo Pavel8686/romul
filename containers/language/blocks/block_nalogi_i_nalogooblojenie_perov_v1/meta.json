@@ -1,0 +1,13 @@
+{
+  "id": "block_nalogi_i_nalogooblojenie_perov_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: nalogi_i_nalogooblojenie_perov",
+  "source": "nalogi_i_nalogooblojenie_perov.pdf",
+  "topic": "finance",
+  "chunks": 2254,
+  "importance": 0.7,
+  "links": []
+}

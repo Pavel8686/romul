@@ -1,0 +1,175 @@
+"""
+rag.py
+B5 + B8.Б — RAG. Контейнер language. Версия Romul v1.8.Б.
+
+Romul отвечает на вопросы с опорой на знания.
+Режимы: extract (цитаты) или generate (LLM).
+"""
+
+import sys
+import json
+from pathlib import Path
+from datetime import datetime
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from vector_store import VectorStore
+
+
+class RAG:
+    """Retrieval-Augmented Generation для Romul."""
+
+    def __init__(self, root=None, top_k=5, confidence_threshold=0.3,
+                 use_llm=False):
+        if root is None:
+            root = Path(__file__).resolve().parent.parent
+        self.root = Path(root)
+        self.vstore = VectorStore(self.root)
+        self.top_k = top_k
+        self.confidence_threshold = confidence_threshold
+        self.use_llm = use_llm
+
+    def answer(self, query, collections=None, top_k=None):
+        if top_k is None:
+            top_k = self.top_k
+
+        if collections is None:
+            collections = ["knowledge_general", "knowledge_finance", "knowledge_coding"]
+
+        results = self._search(query, collections, top_k)
+
+        if not results:
+            return self._no_answer(query, "Нет релевантных знаний в базе.")
+
+        avg_distance = sum(r["distance"] for r in results[:3]) / min(3, len(results))
+        confidence = round(max(0.0, 1.0 - avg_distance), 3)
+
+        if confidence < self.confidence_threshold:
+            return self._no_answer(
+                query,
+                f"Низкая уверенность ({confidence}). Найденные фрагменты могут быть нерелевантны.",
+                partial_results=results
+            )
+
+        answer_text = self._compose_answer(query, results)
+
+        citations = []
+        for r in results:
+            citations.append({
+                "source": r["metadata"].get("source", "unknown"),
+                "chunk_index": r["metadata"].get("chunk_index", -1),
+                "page": r["metadata"].get("page"),
+                "distance": r["distance"],
+                "text": r["document"][:300] + ("..." if len(r["document"]) > 300 else ""),
+            })
+
+        return {
+            "query": query,
+            "answer": answer_text,
+            "citations": citations,
+            "confidence": confidence,
+            "collection": results[0].get("collection", "unknown"),
+            "timestamp": datetime.now().isoformat(),
+            "mode": "generate" if self.use_llm else "extract",
+        }
+
+    def _search(self, query, collections, top_k):
+        all_results = []
+        for c in collections:
+            try:
+                for r in self.vstore.search(query, n_results=top_k, collection=c):
+                    r["collection"] = c
+                    all_results.append(r)
+            except Exception as e:
+                print(f"  Ошибка в коллекции {c}: {e}")
+        all_results.sort(key=lambda x: x["distance"])
+        return all_results[:top_k]
+
+    def _compose_answer(self, query, results):
+        if not self.use_llm:
+            best = results[0]["document"].strip()
+            if len(best) > 400:
+                best = best[:400] + "..."
+            return best
+
+        try:
+            from llm_generate import generate as llm_generate
+        except Exception as e:
+            print(f"  LLM недоступна: {e}. Fallback на extract.")
+            return results[0]["document"][:400]
+
+        context_parts = []
+        for i, r in enumerate(results[:5], 1):
+            context_parts.append(f"[{i}] {r['document'][:300]}")
+        context = "\n\n".join(context_parts)
+
+        prompt = (
+            f"Ты — финансовый аналитик. Ответь на вопрос КРАТКО (2-4 предложения), "
+            f"используя ТОЛЬКО информацию из фрагментов ниже. "
+            f"Если во фрагментах нет ответа — напиши «Не знаю».\n\n"
+            f"Фрагменты:\n{context}\n\n"
+            f"Вопрос: {query}\n\n"
+            f"Краткий ответ (только из фрагментов):\n"
+        )
+
+        try:
+            generated = llm_generate(
+                prompt,
+                max_length=150,
+                temperature=0.7,
+                top_k=50,
+                top_p=0.9,
+                repetition_penalty=1.1,
+            )
+            if generated.startswith(prompt):
+                generated = generated[len(prompt):].strip()
+            return generated
+        except Exception as e:
+            print(f"  LLM-ошибка: {e}. Fallback на extract.")
+            return results[0]["document"][:400]
+
+    def _no_answer(self, query, reason, partial_results=None):
+        return {
+            "query": query,
+            "answer": f"Я не знаю. {reason}",
+            "citations": [],
+            "confidence": 0.0,
+            "collection": None,
+            "timestamp": datetime.now().isoformat(),
+            "reason": reason,
+            "partial_results": partial_results or [],
+        }
+
+    def format_answer(self, result):
+        print()
+        print("=" * 60)
+        print(f"Вопрос: {result['query']}")
+        print("=" * 60)
+        print(f"Ответ: {result['answer']}")
+        print()
+        print(f"Уверенность: {result['confidence']}")
+        if result.get("mode"):
+            print(f"Режим: {result['mode']}")
+        if result["citations"]:
+            print(f"Источники ({len(result['citations'])}):")
+            for i, c in enumerate(result["citations"], 1):
+                print(f"  {i}. [{c['source']}] dist={c['distance']} — {c['text'][:80]}...")
+        print("=" * 60)
+        print()
+
+
+if __name__ == "__main__":
+    print("=" * 60)
+    print("Тест RAG")
+    print("=" * 60)
+    print()
+
+    for use_llm in [False, True]:
+        print(f"\n{'='*60}")
+        print(f"Режим: {'generate (LLM)' if use_llm else 'extract'}")
+        print(f"{'='*60}")
+        rag = RAG(use_llm=use_llm)
+
+        for q in ["Что такое RSI?", "Что влияет на курс рубля?"]:
+            result = rag.answer(q)
+            rag.format_answer(result)

@@ -1,0 +1,13 @@
+{
+  "id": "block_david_r_anderson_dennis_j_swee_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: David_R_Anderson_Dennis_J_Sweeney_Thomas_A_Williams_Jeffrey_D",
+  "source": "David_R_Anderson_Dennis_J_Sweeney_Thomas_A_Williams_Jeffrey_D.pdf",
+  "topic": "finance",
+  "chunks": 4296,
+  "importance": 0.7,
+  "links": []
+}

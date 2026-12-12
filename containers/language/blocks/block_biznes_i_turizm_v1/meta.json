@@ -1,0 +1,13 @@
+{
+  "id": "block_biznes_i_turizm_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: biznes_i_turizm",
+  "source": "biznes_i_turizm.pdf",
+  "topic": "finance",
+  "chunks": 688,
+  "importance": 0.7,
+  "links": []
+}

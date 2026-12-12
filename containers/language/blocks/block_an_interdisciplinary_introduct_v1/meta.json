@@ -1,0 +1,13 @@
+{
+  "id": "block_an_interdisciplinary_introduct_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: An Interdisciplinary Introduction to Image Processing_ -- Steven L_ Tanimoto -- MIT Press, Cambridge, Mass, 2012 -- The MIT Press -- isbn13 9780262017169 -- 6cf3b0b2068b0f6c2f62ec5833c1d80a -- Anna’s Archive",
+  "source": "An Interdisciplinary Introduction to Image Processing_ -- Steven L_ Tanimoto -- MIT Press, Cambridge, Mass, 2012 -- The MIT Press -- isbn13 9780262017169 -- 6cf3b0b2068b0f6c2f62ec5833c1d80a -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1391,
+  "importance": 0.7,
+  "links": []
+}

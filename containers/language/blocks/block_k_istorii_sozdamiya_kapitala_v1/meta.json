@@ -1,0 +1,13 @@
+{
+  "id": "block_k_istorii_sozdamiya_kapitala_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: k_istorii_sozdamiya_kapitala",
+  "source": "k_istorii_sozdamiya_kapitala.pdf",
+  "topic": "finance",
+  "chunks": 881,
+  "importance": 0.7,
+  "links": []
+}

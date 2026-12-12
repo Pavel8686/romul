@@ -1,0 +1,13 @@
+{
+  "id": "block_data_science_for_marketing_ana_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Data Science for Marketing Analytics_ A practical guide to -- Mirza Rahim Baig, Gururajan Govindan, Vishwesh Ravi Shrimali -- 2nd edition, -- isbn13 9781800560475 -- da5ccc4c91c8f2ed5b2e6e64b34b11ad -- Anna’s Archi",
+  "source": "Data Science for Marketing Analytics_ A practical guide to -- Mirza Rahim Baig, Gururajan Govindan, Vishwesh Ravi Shrimali -- 2nd edition, -- isbn13 9781800560475 -- da5ccc4c91c8f2ed5b2e6e64b34b11ad -- Anna’s Archi.pdf",
+  "topic": "coding",
+  "chunks": 1055,
+  "importance": 0.7,
+  "links": []
+}

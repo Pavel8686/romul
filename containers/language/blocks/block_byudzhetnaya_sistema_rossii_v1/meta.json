@@ -1,0 +1,13 @@
+{
+  "id": "block_byudzhetnaya_sistema_rossii_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: byudzhetnaya_sistema_rossii",
+  "source": "byudzhetnaya_sistema_rossii.pdf",
+  "topic": "finance",
+  "chunks": 2189,
+  "importance": 0.7,
+  "links": []
+}

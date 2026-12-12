@@ -1,0 +1,45 @@
+# Конфигурация Romul
+project:
+  name: Romul
+  version: "0.0"
+  stage: embryo
+
+paths:
+  core: core/
+  containers: containers/
+  models: models/
+  logs: logs/
+  journal: romul_journal.md
+
+memory:
+  types:
+    - working
+    - episodic
+    - semantic
+    - procedural
+  importance_weights:
+    recency: 0.3
+    frequency: 0.3
+    emotional: 0.2
+    connectivity: 0.2
+
+consolidation:
+  schedule: core/schedule.json
+  replay_buffer_size: 1000
+  use_lora: true
+  regression_test: true
+
+logging:
+  level: INFO
+  save_to: logs/
+  format: "%(asctime)s | %(levelname)s | %(message)s"
+
+experimental:
+  forced_learning: false   # ТЕСТОВЫЙ: Romul сам генерирует гипотезы
+  forced_learning_max_hypotheses: 3
+  forced_learning_confidence_threshold: 0.6
+
+embedder:
+  model: large             # small | medium | large
+  batch_size: 128
+  cache_path: data/embeddings_cache.db

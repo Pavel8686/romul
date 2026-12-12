@@ -1,0 +1,13 @@
+{
+  "id": "block_causal_inference_на_python__пр_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Causal Inference на Python_ Причинно-следственные связи в -- Матеуш Факур -- 2025 -- Спринт Бук -- isbn13 9781098140250 -- 59ac6cfbe35ce34f2cdd33bc11394d95 -- Anna’s Archive",
+  "source": "Causal Inference на Python_ Причинно-следственные связи в -- Матеуш Факур -- 2025 -- Спринт Бук -- isbn13 9781098140250 -- 59ac6cfbe35ce34f2cdd33bc11394d95 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1089,
+  "importance": 0.7,
+  "links": []
+}

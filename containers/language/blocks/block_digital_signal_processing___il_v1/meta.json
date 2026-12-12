@@ -1,0 +1,13 @@
+{
+  "id": "block_digital_signal_processing___il_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Digital Signal Processing _ Illustration Using Python -- S_ Esakkirajan, T_ Veerakumar, Badri N_ Subudhi -- 1st ed_ 2023, 1st ed_ 2024, PT, 2024 -- isbn13 9789819967513 -- d441da6e35a3ccc1cab16d20ab65dda6 -- Anna’s",
+  "source": "Digital Signal Processing _ Illustration Using Python -- S_ Esakkirajan, T_ Veerakumar, Badri N_ Subudhi -- 1st ed_ 2023, 1st ed_ 2024, PT, 2024 -- isbn13 9789819967513 -- d441da6e35a3ccc1cab16d20ab65dda6 -- Anna’s.pdf",
+  "topic": "coding",
+  "chunks": 1203,
+  "importance": 0.7,
+  "links": []
+}

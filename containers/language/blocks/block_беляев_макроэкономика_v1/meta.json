@@ -1,0 +1,13 @@
+{
+  "id": "block_беляев_макроэкономика_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Беляев Макроэкономика",
+  "source": "Беляев Макроэкономика.pdf",
+  "topic": "finance",
+  "chunks": 532,
+  "importance": 0.7,
+  "links": []
+}

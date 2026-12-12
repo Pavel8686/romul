@@ -1,0 +1,13 @@
+{
+  "id": "block_ekonomika_8_9_klassy_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ekonomika_8_9_klassy",
+  "source": "ekonomika_8_9_klassy.pdf",
+  "topic": "finance",
+  "chunks": 1856,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_cormen_leiserson_rivest_stein__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: Cormen_Leiserson_Rivest_Stein-Introduction_to_Algorithms-EN",
+  "source": "Cormen_Leiserson_Rivest_Stein-Introduction_to_Algorithms-EN.pdf",
+  "topic": "coding",
+  "chunks": 3680,
+  "importance": 0.7,
+  "links": []
+}

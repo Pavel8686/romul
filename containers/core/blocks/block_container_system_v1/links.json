@@ -1,0 +1,12 @@
+{
+  "links": [
+    {
+      "source": "block_container_system_v1",
+      "target": "block_core_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-15",
+      "reason": "классы Block и Container используются ядром"
+    }
+  ]
+}

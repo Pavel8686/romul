@@ -1,0 +1,13 @@
+{
+  "id": "block_shpargalka_finansy_kredit_erma_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: shpargalka_finansy_kredit_ermasova",
+  "source": "shpargalka_finansy_kredit_ermasova.pdf",
+  "topic": "finance",
+  "chunks": 404,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_rynochnyj_eksperiment_v_razda__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: rynochnyj_eksperiment_v_razda_ekonom_ru",
+  "source": "rynochnyj_eksperiment_v_razda_ekonom_ru.pdf",
+  "topic": "finance",
+  "chunks": 724,
+  "importance": 0.7,
+  "links": []
+}

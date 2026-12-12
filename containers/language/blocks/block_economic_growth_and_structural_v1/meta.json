@@ -1,0 +1,13 @@
+{
+  "id": "block_economic_growth_and_structural_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Economic Growth and Structural Features of Transition -- edited by Enrico Marelli, Marcello Signorelli -- Studies in economic transition, New York, -- isbn13 9780230235700 -- 33a52774e89dc18af541b17845acc808 -- Ann",
+  "source": "Economic Growth and Structural Features of Transition -- edited by Enrico Marelli, Marcello Signorelli -- Studies in economic transition, New York, -- isbn13 9780230235700 -- 33a52774e89dc18af541b17845acc808 -- Ann.pdf",
+  "topic": "finance",
+  "chunks": 1148,
+  "importance": 0.7,
+  "links": []
+}

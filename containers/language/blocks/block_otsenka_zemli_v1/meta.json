@@ -1,0 +1,13 @@
+{
+  "id": "block_otsenka_zemli_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: otsenka_zemli",
+  "source": "otsenka_zemli.pdf",
+  "topic": "finance",
+  "chunks": 309,
+  "importance": 0.7,
+  "links": []
+}

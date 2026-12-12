@@ -1,0 +1,13 @@
+{
+  "id": "block_n_m_rozanova_praktikum_po_kurs_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: N_M_Rozanova_Praktikum_po_kursu_mikroekonomika_Uchebnoe_posobie_dlya_studentov_vuzov",
+  "source": "N_M_Rozanova_Praktikum_po_kursu_mikroekonomika_Uchebnoe_posobie_dlya_studentov_vuzov.pdf",
+  "topic": "finance",
+  "chunks": 1909,
+  "importance": 0.7,
+  "links": []
+}

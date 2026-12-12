@@ -1,0 +1,13 @@
+{
+  "id": "block_essential_tools_for_operations_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Essential_Tools_for_Operations_Management_Tools_Models_and_Approaches_for_Managers_and_Consultants_by_Simon_Burtonshaw-Gunn",
+  "source": "Essential_Tools_for_Operations_Management_Tools_Models_and_Approaches_for_Managers_and_Consultants_by_Simon_Burtonshaw-Gunn.pdf",
+  "topic": "finance",
+  "chunks": 290,
+  "importance": 0.7,
+  "links": []
+}

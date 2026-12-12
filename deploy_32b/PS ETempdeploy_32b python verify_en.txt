@@ -1,0 +1,50 @@
+Installing collected packages: sympy, pillow, torch, torchvision, torchaudio
+  Attempting uninstall: sympy
+    Found existing installation: sympy 1.14.0
+    Uninstalling sympy-1.14.0:
+      Successfully uninstalled sympy-1.14.0
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+accelerate 1.16.0 requires torch>=2.6.0, but you have torch 2.5.1+cu121 which is incompatible.
+Successfully installed pillow-13.0.0 sympy-1.13.1 torch-2.5.1+cu121 torchaudio-2.5.1+cu121 torchvision-0.20.1+cu121
+PS E:\Temp\deploy_32b> python verify_env.py
+torch: 2.5.1+cu121
+cuda: 12.1
+arch list: ['sm_50', 'sm_60', 'sm_61', 'sm_70', 'sm_75', 'sm_80', 'sm_86', 'sm_90']
+device: NVIDIA GeForce RTX 4060
+VRAM GB: 8.0
+bf16: True
+FAIL: need >=24GB for 32B QLoRA
+bnb: 0.50.2
+[transformers] Disabling PyTorch because PyTorch >= 2.6 is required but found 2.5.1+cu121
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+C:\Program Files\Python312\Lib\site-packages\peft\import_utils.py:60: FutureWarning: Support for PyTorch < 2.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have PyTorch 2.5.1+cu121. Please upgrade to PyTorch >= 2.6.
+  warnings.warn(
+Traceback (most recent call last):
+  File "E:\Temp\deploy_32b\verify_env.py", line 26, in <module>
+    import transformers, peft, pytest
+  File "C:\Program Files\Python312\Lib\site-packages\peft\__init__.py", line 17, in <module>
+    from .auto import (
+  File "C:\Program Files\Python312\Lib\site-packages\peft\auto.py", line 32, in <module>
+    from .peft_model import (
+  File "C:\Program Files\Python312\Lib\site-packages\peft\peft_model.py", line 43, in <module>
+    from peft.tuners.lora.variants import get_alora_offsets_for_forward, get_alora_offsets_for_generate
+  File "C:\Program Files\Python312\Lib\site-packages\peft\tuners\__init__.py", line 62, in <module>
+    from .peanut import PeanutConfig, PeanutModel
+  File "C:\Program Files\Python312\Lib\site-packages\peft\tuners\peanut\__init__.py", line 17, in <module>
+    from .config import PeanutConfig
+  File "C:\Program Files\Python312\Lib\site-packages\peft\tuners\peanut\config.py", line 19, in <module>
+    from transformers.activations import ACT2FN
+  File "C:\Program Files\Python312\Lib\site-packages\transformers\activations.py", line 22, in <module>
+    from .integrations.hub_kernels import use_kernel_forward_from_hub
+  File "C:\Program Files\Python312\Lib\site-packages\transformers\integrations\hub_kernels.py", line 26, in <module>
+    from ..conversion_mapping import get_checkpoint_conversion_mapping, register_checkpoint_conversion_mapping
+  File "C:\Program Files\Python312\Lib\site-packages\transformers\conversion_mapping.py", line 21, in <module>
+    from .core_model_loading import (
+  File "C:\Program Files\Python312\Lib\site-packages\transformers\core_model_loading.py", line 37, in <module>
+    from .utils.loading_report import LoadStateDictInfo
+  File "C:\Program Files\Python312\Lib\site-packages\transformers\utils\loading_report.py", line 22, in <module>
+    from ..distributed.pipeline_parallel import PipelineStage
+  File "C:\Program Files\Python312\Lib\site-packages\transformers\distributed\pipeline_parallel.py", line 41, in <module>
+    class PipelineIdentityLayer(nn.Identity):
+                                ^^
+NameError: name 'nn' is not defined

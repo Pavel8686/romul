@@ -1,0 +1,13 @@
+{
+  "id": "block_monetary_financial_policy_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: monetary_financial_policy",
+  "source": "monetary_financial_policy.pdf",
+  "topic": "finance",
+  "chunks": 342,
+  "importance": 0.7,
+  "links": []
+}

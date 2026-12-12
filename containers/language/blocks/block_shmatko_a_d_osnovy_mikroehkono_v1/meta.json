@@ -1,0 +1,13 @@
+{
+  "id": "block_shmatko_a_d_osnovy_mikroehkono_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: shmatko_a_d_osnovy_mikroehkonomiki",
+  "source": "shmatko_a_d_osnovy_mikroehkonomiki.pdf",
+  "topic": "finance",
+  "chunks": 248,
+  "importance": 0.7,
+  "links": []
+}

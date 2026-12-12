@@ -1,0 +1,13 @@
+{
+  "id": "block_earth_observation_using_python_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Earth Observation Using Python _ A Practical Programming -- Rebekah Bradley Esmaili -- Special Publications, Special Publications, 1, 2021 -- John -- isbn13 9781119606888 -- 742b6b868abda1ad0fe7336505d067f2 -- Anna",
+  "source": "Earth Observation Using Python _ A Practical Programming -- Rebekah Bradley Esmaili -- Special Publications, Special Publications, 1, 2021 -- John -- isbn13 9781119606888 -- 742b6b868abda1ad0fe7336505d067f2 -- Anna.pdf",
+  "topic": "coding",
+  "chunks": 725,
+  "importance": 0.7,
+  "links": []
+}

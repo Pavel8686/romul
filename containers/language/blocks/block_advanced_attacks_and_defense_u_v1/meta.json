@@ -1,0 +1,13 @@
+{
+  "id": "block_advanced_attacks_and_defense_u_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Advanced Attacks and Defense using Python_ Python Tools and -- Agbajelola Olasunkanmi -- 2022 -- 0b7c31d3fba370683d366a4a4f2508a2 -- Anna’s Archive",
+  "source": "Advanced Attacks and Defense using Python_ Python Tools and -- Agbajelola Olasunkanmi -- 2022 -- 0b7c31d3fba370683d366a4a4f2508a2 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 15,
+  "importance": 0.7,
+  "links": []
+}

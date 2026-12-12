@@ -1,0 +1,13 @@
+{
+  "id": "block_и_т_балабанов_банки_и_банковск_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: И.Т.Балабанов - Банки и банковское дело - 2003",
+  "source": "И.Т.Балабанов - Банки и банковское дело - 2003.pdf",
+  "topic": "finance",
+  "chunks": 653,
+  "importance": 0.7,
+  "links": []
+}

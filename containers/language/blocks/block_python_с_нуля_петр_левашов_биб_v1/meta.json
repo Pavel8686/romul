@@ -1,0 +1,13 @@
+{
+  "id": "block_python_с_нуля_петр_левашов_биб_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python с нуля -- Петр Левашов -- Библиотека программиста, 2024 -- Питер -- isbn13 9785446121458 -- e85226d4c462a16ea6a7f0bb38d79701 -- Anna’s Archive",
+  "source": "Python с нуля -- Петр Левашов -- Библиотека программиста, 2024 -- Питер -- isbn13 9785446121458 -- e85226d4c462a16ea6a7f0bb38d79701 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1288,
+  "importance": 0.7,
+  "links": []
+}

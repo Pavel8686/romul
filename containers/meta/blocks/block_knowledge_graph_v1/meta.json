@@ -1,0 +1,19 @@
+{
+  "id": "block_knowledge_graph_v1",
+  "type": "skill_block",
+  "container": "meta",
+  "created": "2026-10-19",
+  "version": "v3.7",
+  "description": "Граф знаний: сущности, связи, выводы, пути",
+  "source": "scripts/knowledge_graph.py",
+  "api": ["extract_entities", "extract_relations", "add_from_text", "find_path", "get_neighbors", "infer", "stats"],
+  "nodes": 9,
+  "edges": 8,
+  "density": 0.111,
+  "top_nodes": ["Рубль", "Ключевая ставка", "Инфляция"],
+  "importance": 1.0,
+  "links": [
+    {"to": "block_vector_store_v1", "reason": "источник знаний"},
+    {"to": "block_scientific_discovery_v1", "reason": "использует граф для гипотез"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_proceedings_of_the_22nd_acm_in_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Proceedings of the 22nd ACM international conference on -- Adrian Rosebrock -- Practitioner Edition 1_0, 2021 -- Morgan Kaufmann Publishers -- isbn13 9780080890364 -- 155a37b0c7573800921a9125e1c82c6c -- Anna’s Arch",
+  "source": "Proceedings of the 22nd ACM international conference on -- Adrian Rosebrock -- Practitioner Edition 1_0, 2021 -- Morgan Kaufmann Publishers -- isbn13 9780080890364 -- 155a37b0c7573800921a9125e1c82c6c -- Anna’s Arch.pdf",
+  "topic": "coding",
+  "chunks": 703,
+  "importance": 0.7,
+  "links": []
+}

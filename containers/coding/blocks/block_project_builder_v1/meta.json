@@ -1,0 +1,18 @@
+{
+  "id": "block_project_builder_v1",
+  "type": "skill_block",
+  "container": "coding",
+  "created": "2026-10-18",
+  "version": "v2.8",
+  "description": "Создание Python-проектов по ТЗ: структура, код, тесты, README",
+  "source": "scripts/project_builder.py",
+  "api": ["create", "list_projects", "_classify"],
+  "project_types": ["script", "parser", "data", "web"],
+  "creates": ["main.py", "README.md", "requirements.txt", "tests/test_main.py"],
+  "importance": 1.0,
+  "links": [
+    {"to": "block_code_generator_v1", "reason": "использует генератор"},
+    {"to": "block_refactorer_v1", "reason": "улучшает код"},
+    {"to": "block_debugger_v1", "reason": "проверяет синтаксис"}
+  ]
+}

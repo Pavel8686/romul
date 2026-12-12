@@ -1,0 +1,13 @@
+{
+  "id": "block_management_accounting_yankovsk_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: management_accounting_yankovskii",
+  "source": "management_accounting_yankovskii.pdf",
+  "topic": "finance",
+  "chunks": 900,
+  "importance": 0.7,
+  "links": []
+}

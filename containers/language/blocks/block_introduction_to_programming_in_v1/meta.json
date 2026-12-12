@@ -1,0 +1,13 @@
+{
+  "id": "block_introduction_to_programming_in_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Introduction to Programming in Python _ An Interdisciplinary -- Robert Sedgewick; Kevin Wayne; Robert M Dondero -- Pearson Education (US), [N_p_], -- isbn13 9780134076430 -- aec17e36a3eaacc70a6eb099e5bfc054 -- Anna",
+  "source": "Introduction to Programming in Python _ An Interdisciplinary -- Robert Sedgewick; Kevin Wayne; Robert M Dondero -- Pearson Education (US), [N_p_], -- isbn13 9780134076430 -- aec17e36a3eaacc70a6eb099e5bfc054 -- Anna.pdf",
+  "topic": "coding",
+  "chunks": 2152,
+  "importance": 0.7,
+  "links": []
+}

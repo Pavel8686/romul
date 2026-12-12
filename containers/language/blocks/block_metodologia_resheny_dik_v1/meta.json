@@ -1,0 +1,13 @@
+{
+  "id": "block_metodologia_resheny_dik_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: metodologia_resheny_dik",
+  "source": "metodologia_resheny_dik.pdf",
+  "topic": "finance",
+  "chunks": 758,
+  "importance": 0.7,
+  "links": []
+}

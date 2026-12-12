@@ -1,0 +1,13 @@
+{
+  "id": "block_nauka_i_innovacii_sovremennye__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: nauka_i_innovacii_sovremennye_koncepcii",
+  "source": "nauka_i_innovacii_sovremennye_koncepcii.pdf",
+  "topic": "finance",
+  "chunks": 665,
+  "importance": 0.7,
+  "links": []
+}

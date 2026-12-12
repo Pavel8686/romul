@@ -1,0 +1,12 @@
+{
+  "links": [
+    {
+      "source": "block_numpy_nn_v1",
+      "target": "block_classic_ml_v1",
+      "type": "excitatory",
+      "weight": 0.6,
+      "last_used": "2026-10-14",
+      "reason": "развивает reasoning: понимание внутренней работы моделей"
+    }
+  ]
+}

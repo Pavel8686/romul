@@ -1,0 +1,13 @@
+{
+  "id": "block_изучаем_программирование_на_py_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-24",
+  "version": "v1.1",
+  "description": "Знания из источника: Изучаем программирование на Python ( PDFDrive.com )",
+  "source": "Изучаем программирование на Python ( PDFDrive.com ).pdf",
+  "topic": "coding",
+  "chunks": 2738,
+  "importance": 0.7,
+  "links": []
+}

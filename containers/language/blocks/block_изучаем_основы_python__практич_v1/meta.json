@@ -1,0 +1,13 @@
+{
+  "id": "block_изучаем_основы_python__практич_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Изучаем основы Python_ Практический курс для дата-аналитиков -- Меликов Павел -- 2023 -- Ай Пи Эр Медиа -- isbn13 9785449721624 -- 2e9e38856c15db1063e2617a8230ae12 -- Anna’s Archive",
+  "source": "Изучаем основы Python_ Практический курс для дата-аналитиков -- Меликов Павел -- 2023 -- Ай Пи Эр Медиа -- isbn13 9785449721624 -- 2e9e38856c15db1063e2617a8230ae12 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 35,
+  "importance": 0.7,
+  "links": []
+}

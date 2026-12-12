@@ -1,0 +1,36 @@
+БЛОК 0. ФУНДАМЕНТ И СКЕЛЕТ ПРОЕКТА (✅ ЗАВЕРШЁН)
+
+ЦЕЛЬ: рабочее окружение + структура папок + служебные файлы.
+ВЕРСИЯ: v0.0 «Эмбрион».
+
+СДЕЛАНО:
+1. Окружение romul-env (Python venv).
+2. Установлены: numpy, matplotlib, scikit-learn, torch,
+   torchvision, torchaudio, pyyaml, pandas, tqdm.
+3. Структура папок:
+   core/, containers/{perception,reasoning,language,
+   memory/{working,episodic,semantic,procedural},
+   consolidation,interface,meta}, models/, logs/{day,evening,
+   night,morning,conflicts,growth}/, scripts/.
+4. Созданы файлы:
+   - core/identity.json (name, version 0.0, stage embryo)
+   - core/schedule.json (4 фазы + правила консолидации)
+   - core/core_map.json (пустая карта)
+   - core/links.json (пустой список связей)
+   - config.yaml (project, paths, memory, consolidation, logging)
+   - requirements.txt + requirements_full.txt
+   - romul_journal.md (запись v0.0)
+   - README.md (описание проекта)
+5. Проверка: все JSON + YAML валидны.
+6. Чекпоинт: models/v0.0/ (снимок identity, config, journal).
+
+РЕШЁННЫЕ ПРОБЛЕМЫ:
+- PowerShell не активировал окружение:
+  Set-ExecutionPolicy RemoteSigned -Scope CurrentUser +
+  .\romul-env\Scripts\Activate.ps1 (или CMD: activate.bat)
+- «No module named 'yaml'»: pip install pyyaml
+- ПРАВИЛО: активировать romul-env в каждом сеансе терминала.
+  Проверка: python -c "import sys; print(sys.executable)"
+
+СТАТУС: скелет готов, знаний нет.
+СЛЕДУЮЩИЙ БЛОК: 1 — Данные (perception).

@@ -1,0 +1,13 @@
+{
+  "id": "block_babok___iiba___a_guide_to_the__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-11-30",
+  "version": "v1.1",
+  "description": "Знания из источника: BABOK_-_IIBA_-_A_Guide_to_the_Business_Analysis_Body_of_Knowledge-International_Institute_of_Business_Analysis",
+  "source": "BABOK_-_IIBA_-_A_Guide_to_the_Business_Analysis_Body_of_Knowledge-International_Institute_of_Business_Analysis.pdf",
+  "topic": "finance",
+  "chunks": 1446,
+  "importance": 0.7,
+  "links": []
+}

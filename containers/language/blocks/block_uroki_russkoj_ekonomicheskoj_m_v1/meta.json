@@ -1,0 +1,13 @@
+{
+  "id": "block_uroki_russkoj_ekonomicheskoj_m_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: uroki_russkoj_ekonomicheskoj_mysli",
+  "source": "uroki_russkoj_ekonomicheskoj_mysli.pdf",
+  "topic": "finance",
+  "chunks": 902,
+  "importance": 0.7,
+  "links": []
+}

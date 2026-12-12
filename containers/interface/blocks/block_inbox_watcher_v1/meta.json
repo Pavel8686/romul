@@ -1,0 +1,23 @@
+{
+  "id": "block_inbox_watcher_v1",
+  "type": "skill_block",
+  "container": "interface",
+  "created": "2026-10-19",
+  "version": "v3.10",
+  "description": "Следит за папкой inbox и запускает обучение на новых файлах",
+  "source": "scripts/inbox_watcher.py",
+  "api": ["scan", "find_new", "stats", "reset_state"],
+  "supported_formats": [".pdf", ".txt", ".md", ".djvu"],
+  "folders": {
+    "inbox": "data/inbox/",
+    "books": "data/inbox/books/",
+    "articles": "data/inbox/articles/",
+    "processed": "data/inbox/processed/"
+  },
+  "importance": 1.0,
+  "links": [
+    {"to": "block_knowledge_reader_v1", "reason": "читает файлы"},
+    {"to": "block_auto_sorter_v1", "reason": "классифицирует"},
+    {"to": "block_auto_learning_v1", "reason": "запускает обучение"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_потребительский_спрос__аналити_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-31",
+  "version": "v1.1",
+  "description": "Знания из источника: Потребительский спрос_ аналитическая теория и приложения -- Горбунов В_К_ -- 8489bdc25bf8d8943a397857d6d5a2c9 -- Anna’s Archive",
+  "source": "Потребительский спрос_ аналитическая теория и приложения -- Горбунов В_К_ -- 8489bdc25bf8d8943a397857d6d5a2c9 -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 1,
+  "importance": 0.7,
+  "links": []
+}

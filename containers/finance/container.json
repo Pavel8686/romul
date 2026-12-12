@@ -1,0 +1,19 @@
+{
+  "name": "finance",
+  "description": "Финансовые данные и анализ: котировки, индикаторы, новости, прогнозы, макро, советник",
+  "created": "2026-10-18",
+  "registered_in_core": true,
+  "blocks": [
+    "block_market_data_v1",
+    "block_scheduler_v1",
+    "block_technical_analysis_v1",
+    "block_news_analysis_v1",
+    "block_forecast_v1",
+    "block_financial_advisor_v1",
+    "block_macro_model_v1",
+    "block_real_macro_data_v1"
+  ],
+  "sources": ["moex_iss", "cbr", "kommersant", "interfax"],
+  "tickers": ["USD/RUB", "EUR/RUB"],
+  "db": "data/finance/finance.db"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_ekonom_metode_modeli_bagrinovs_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ekonom_metode_modeli_bagrinovsky",
+  "source": "ekonom_metode_modeli_bagrinovsky.pdf",
+  "topic": "finance",
+  "chunks": 358,
+  "importance": 0.7,
+  "links": []
+}

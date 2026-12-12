@@ -1,0 +1,13 @@
+{
+  "id": "block_intro_to_python_for_computer_s_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Intro to Python for Computer Science and Data Science_ -- Paul J_ Deitel, Harvey M_ Deitel -- 1, 2021 -- Pearson Education, Limited -- isbn13 9781292364902 -- 72b26e5581f9f72de5f6d4815f71a7f6 -- Anna’s Archive",
+  "source": "Intro to Python for Computer Science and Data Science_ -- Paul J_ Deitel, Harvey M_ Deitel -- 1, 2021 -- Pearson Education, Limited -- isbn13 9781292364902 -- 72b26e5581f9f72de5f6d4815f71a7f6 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 2978,
+  "importance": 0.7,
+  "links": []
+}

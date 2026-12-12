@@ -1,0 +1,13 @@
+{
+  "id": "block_econometric_analysis_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: econometric_analysis",
+  "source": "econometric_analysis.pdf",
+  "topic": "finance",
+  "chunks": 5044,
+  "importance": 0.7,
+  "links": []
+}

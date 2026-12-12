@@ -1,0 +1,13 @@
+{
+  "id": "block_06_fe1_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-07",
+  "version": "v1.1",
+  "description": "Знания из источника: 06_fe1",
+  "source": "06_fe1.pdf",
+  "topic": "finance",
+  "chunks": 479,
+  "importance": 0.7,
+  "links": []
+}

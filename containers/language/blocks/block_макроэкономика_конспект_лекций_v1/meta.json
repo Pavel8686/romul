@@ -1,0 +1,13 @@
+{
+  "id": "block_макроэкономика_конспект_лекций_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Макроэкономика. Конспект лекций_Шевчук",
+  "source": "Макроэкономика. Конспект лекций_Шевчук.pdf",
+  "topic": "finance",
+  "chunks": 668,
+  "importance": 0.7,
+  "links": []
+}

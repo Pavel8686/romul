@@ -1,0 +1,13 @@
+{
+  "id": "block_black_hat_python_zeitz_arnolbd_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Black Hat Python -- Zeitz & Arnolbd -- 2022 -- 64f9356dbb992a726a169ec6f6edecf4 -- Anna’s Archive",
+  "source": "Black Hat Python -- Zeitz & Arnolbd -- 2022 -- 64f9356dbb992a726a169ec6f6edecf4 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 537,
+  "importance": 0.7,
+  "links": []
+}

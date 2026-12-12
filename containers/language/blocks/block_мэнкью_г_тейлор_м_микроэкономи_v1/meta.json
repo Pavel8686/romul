@@ -1,0 +1,13 @@
+{
+  "id": "block_мэнкью_г_тейлор_м_микроэкономи_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Мэнкью Г., Тейлор М., Микроэкономика (2019)",
+  "source": "Мэнкью Г., Тейлор М., Микроэкономика (2019).pdf",
+  "topic": "finance",
+  "chunks": 1,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "block_task_generator_v2",
+  "type": "skill_block",
+  "container": "coding",
+  "created": "2026-10-20",
+  "version": "v3.17",
+  "description": "Генератор задач с 8 уровнями (basic → quantum)",
+  "source": "scripts/task_generator_v2.py",
+  "api": ["generate", "mark_success", "stats"],
+  "levels": {
+    "1": "basic",
+    "2": "control",
+    "3": "data",
+    "4": "oop",
+    "5": "algorithms",
+    "6": "ml",
+    "7": "dl",
+    "8": "quantum"
+  },
+  "success_per_level": 10,
+  "importance": 0.95,
+  "links": [
+    {"to": "block_task_generator_v1", "reason": "расширение до 8 уровней"},
+    {"to": "block_self_learning_v1", "reason": "источник задач"}
+  ]
+}

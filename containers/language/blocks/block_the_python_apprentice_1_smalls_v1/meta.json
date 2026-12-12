@@ -1,0 +1,13 @@
+{
+  "id": "block_the_python_apprentice_1_smalls_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: The Python Apprentice (1) -- Smallshire, Robert, Bingham, Austin -- Packt Publishing, [N_p_], 2017 -- Packt Publishing Limited -- isbn13 9781788293181 -- 076bc6be31483416327dab93ac2d9220 -- Anna’s Archive",
+  "source": "The Python Apprentice (1) -- Smallshire, Robert, Bingham, Austin -- Packt Publishing, [N_p_], 2017 -- Packt Publishing Limited -- isbn13 9781788293181 -- 076bc6be31483416327dab93ac2d9220 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 656,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_svoboda_vibirat_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: svoboda_vibirat",
+  "source": "svoboda_vibirat.pdf",
+  "topic": "finance",
+  "chunks": 1116,
+  "importance": 0.7,
+  "links": []
+}

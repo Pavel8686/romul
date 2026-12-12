@@ -1,0 +1,13 @@
+{
+  "id": "block_avstriyskaya_shkola_v_polit_ek_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: avstriyskaya_shkola_v_polit_ekonomii",
+  "source": "avstriyskaya_shkola_v_polit_ekonomii.pdf",
+  "topic": "finance",
+  "chunks": 1913,
+  "importance": 0.7,
+  "links": []
+}

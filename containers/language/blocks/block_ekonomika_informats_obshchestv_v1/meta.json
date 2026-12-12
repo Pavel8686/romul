@@ -1,0 +1,13 @@
+{
+  "id": "block_ekonomika_informats_obshchestv_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ekonomika_informats_obshchestva",
+  "source": "ekonomika_informats_obshchestva.pdf",
+  "topic": "finance",
+  "chunks": 568,
+  "importance": 0.7,
+  "links": []
+}

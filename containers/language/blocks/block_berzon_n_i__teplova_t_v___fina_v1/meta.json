@@ -1,0 +1,13 @@
+{
+  "id": "block_berzon_n_i__teplova_t_v___fina_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-11-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Berzon_N_I__Teplova_T_V_-_Finansovy_menedzhment_2014",
+  "source": "Berzon_N_I__Teplova_T_V_-_Finansovy_menedzhment_2014.pdf",
+  "topic": "finance",
+  "chunks": 1948,
+  "importance": 0.7,
+  "links": []
+}

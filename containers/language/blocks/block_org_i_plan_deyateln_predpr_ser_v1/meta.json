@@ -1,0 +1,13 @@
+{
+  "id": "block_org_i_plan_deyateln_predpr_ser_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: org_i_plan_deyateln_predpr_servisa",
+  "source": "org_i_plan_deyateln_predpr_servisa.pdf",
+  "topic": "finance",
+  "chunks": 963,
+  "importance": 0.7,
+  "links": []
+}

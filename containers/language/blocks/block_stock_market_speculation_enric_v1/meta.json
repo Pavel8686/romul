@@ -1,0 +1,13 @@
+{
+  "id": "block_stock_market_speculation_enric_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: stock_market_speculation_enrichment",
+  "source": "stock_market_speculation_enrichment.pdf",
+  "topic": "finance",
+  "chunks": 133,
+  "importance": 0.7,
+  "links": []
+}

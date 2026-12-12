@@ -1,0 +1,31 @@
+Промт для квантового блока (сохрани):
+
+text
+КОНТЕКСТ: Romul v3.10. Добавляем квантовые нейросети (CPU, симуляция).
+
+ЦЕЛЬ: Self-Learning генерирует квантовые схемы (Qiskit/PennyLane) и тестирует на CPU.
+
+ЭТАПЫ:
+1. Установить qiskit, pennylane, qiskit-machine-learning [citation:11][citation:12]
+2. TaskGenerator: добавить уровень "quantum" (VQC, QCNN)
+3. CodeGenerator: шаблоны для Qiskit/PennyLane
+4. TestGenerator: запуск на симуляторе
+5. Debugger: sandbox для квантовых схем
+6. SelfLearningLoop: добавить quantum-задачи
+
+ОГРАНИЧЕНИЯ:
+- Только CPU (симулятор)
+- 4-8 кубитов
+- Простые схемы (VQC, QCNN)
+
+ОЖИДАНИЕ:
+- Romul генерирует работающие квантовые схемы
+- Loss на симуляторе < 0.1
+- Сохранение в knowledge_coding (тег: quantum)
+
+ПРАВИЛА:
+- Один блок за раз
+- CPU-only
+- Без GPU
+
+ТЕКУЩАЯ ПОЗИЦИЯ: [укажу сам]

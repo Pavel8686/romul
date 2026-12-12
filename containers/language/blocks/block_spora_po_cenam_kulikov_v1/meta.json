@@ -1,0 +1,13 @@
+{
+  "id": "block_spora_po_cenam_kulikov_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: spora_po_cenam_kulikov",
+  "source": "spora_po_cenam_kulikov.pdf",
+  "topic": "finance",
+  "chunks": 266,
+  "importance": 0.7,
+  "links": []
+}

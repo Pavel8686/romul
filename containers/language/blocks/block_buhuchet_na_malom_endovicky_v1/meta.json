@@ -1,0 +1,13 @@
+{
+  "id": "block_buhuchet_na_malom_endovicky_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: buhuchet_na_malom_endovicky",
+  "source": "buhuchet_na_malom_endovicky.pdf",
+  "topic": "finance",
+  "chunks": 670,
+  "importance": 0.7,
+  "links": []
+}

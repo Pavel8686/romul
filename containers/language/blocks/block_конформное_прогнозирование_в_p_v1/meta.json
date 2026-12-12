@@ -1,0 +1,13 @@
+{
+  "id": "block_конформное_прогнозирование_в_p_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Конформное прогнозирование в Python -- Валерий Манохин -- 2024 -- ДМК Пресс -- isbn13 9781805120919 -- 7578bd0c71c9351405d0f562e58ea4a3 -- Anna’s Archive",
+  "source": "Конформное прогнозирование в Python -- Валерий Манохин -- 2024 -- ДМК Пресс -- isbn13 9781805120919 -- 7578bd0c71c9351405d0f562e58ea4a3 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 870,
+  "importance": 0.7,
+  "links": []
+}

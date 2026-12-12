@@ -1,0 +1,13 @@
+{
+  "id": "block_spark_in_action_second_edition_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Spark in Action, Second Edition_ Covers Apache Spark 3 with -- Jean-Georges Perrin; Rob Thomas, (Information technology -- 2nd edition, -- isbn13 9781617295522 -- d1e77df3302d9d820cbd7172b9ddfc14 -- Anna’s Archive",
+  "source": "Spark in Action, Second Edition_ Covers Apache Spark 3 with -- Jean-Georges Perrin; Rob Thomas, (Information technology -- 2nd edition, -- isbn13 9781617295522 -- d1e77df3302d9d820cbd7172b9ddfc14 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1504,
+  "importance": 0.7,
+  "links": []
+}

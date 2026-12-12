@@ -1,0 +1,142 @@
+(romul-env) PS D:\Romul> python -X utf8 .\scripts\reocr_15_books.py
+=== Найдено PDF ===
+  OK: Makkonell_Ekonomix_1 -> knowledge_finance
+  OK: Makkonell_Ekonomix_2 -> knowledge_finance
+  OK: Makroekonomika_Agapova_Seregina -> knowledge_finance
+  OK: Pindai_774_k_Mikroekonomika -> knowledge_finance
+  OK: Аналитические методы принятия решений в институцио -> knowledge_finance
+  OK: Исследование различий в темпах экономического рост -> knowledge_finance
+  OK: Конкурентоспособность России в 90-е годы -> knowledge_finance
+  OK: Практикум по математической статистике -> knowledge_finance
+  OK: Экономические циклы в промышленном производстве -> knowledge_finance
+  OK: Practical Programming_ An Introduction to Computer -> knowledge_coding
+  OK: Principles of programming languages -> knowledge_coding
+  OK: Programming Machine Learning -> knowledge_coding
+  OK: Библиотека Keras -> knowledge_coding
+  OK: Мультиагентное обучение с подкреплением -> knowledge_coding
+  OK: Простой Pytрon просто с ноля -> knowledge_coding
+
+=== OCR 15 книг (это займёт ~2-5 ч) ===
+
+
+[1/15] Makkonell_Ekonomix_1.pdf
+  -> knowledge_finance
+      OCR: 533/533
+    Символов после OCR: 2119890
+    Chunks: 3029
+    OK: загружено 3029 chunks в knowledge_finance
+    [MOVED] PDF -> scans/processed/Makkonell_Ekonomix_1.pdf
+
+[2/15] Makkonell_Ekonomix_2.pdf
+  -> knowledge_finance
+      OCR: 461/461
+    Символов после OCR: 2000384
+    Chunks: 2858
+    OK: загружено 2858 chunks в knowledge_finance
+    [MOVED] PDF -> scans/processed/Makkonell_Ekonomix_2.pdf
+
+[3/15] Makroekonomika_Agapova_Seregina.pdf
+  -> knowledge_finance
+      OCR: 447/447
+    Символов после OCR: 790205
+    Chunks: 1129
+    OK: загружено 1129 chunks в knowledge_finance
+    [MOVED] PDF -> scans/processed/Makroekonomika_Agapova_Seregina.pdf
+
+[4/15] Pindai_774_k_Mikroekonomika.pdf
+  -> knowledge_finance
+      OCR: 771/771
+    Символов после OCR: 1849693
+    Chunks: 2642
+    OK: загружено 2642 chunks в knowledge_finance
+    [MOVED] PDF -> scans/processed/Pindai_774_k_Mikroekonomika.pdf
+
+[5/15] Аналитические методы принятия решений в институциональной -- Жуков К_Г
+  -> knowledge_finance
+      OCR: 4/4
+    Символов после OCR: 18436
+    Chunks: 27
+    OK: загружено 27 chunks в knowledge_finance
+    [MOVED] PDF -> scans/processed/Аналитические методы принятия решений в институциональной --
+
+[6/15] Исследование различий в темпах экономического роста -- Денисон Э_Ф_ --
+  -> knowledge_finance
+      OCR: 646/646
+    Символов после OCR: 1695796
+    Chunks: 2423
+    OK: загружено 2423 chunks в knowledge_finance
+    [MOVED] PDF -> scans/processed/Исследование различий в темпах экономического роста -- Денис
+
+[7/15] Конкурентоспособность России в 90-е годы -- Гельвановский М_И_ (рук_)
+  -> knowledge_finance
+      OCR: 126/126
+    Символов после OCR: 366333
+    Chunks: 524
+    OK: загружено 524 chunks в knowledge_finance
+    [MOVED] PDF -> scans/processed/Конкурентоспособность России в 90-е годы -- Гельвановский М_
+
+[8/15] Практикум по математической статистике_ Проверка гипотез с -- Глебов В
+  -> knowledge_finance
+      OCR: 86/86
+    Символов после OCR: 52575
+    Chunks: 76
+    OK: загружено 76 chunks в knowledge_finance
+    [MOVED] PDF -> scans/processed/Практикум по математической статистике_ Проверка гипотез с -
+
+[9/15] Экономические циклы в промышленном производстве -- Жуков К_Г_ -- e0ded
+  -> knowledge_finance
+      OCR: 6/6
+    Символов после OCR: 28768
+    Chunks: 42
+    OK: загружено 42 chunks в knowledge_finance
+    [MOVED] PDF -> scans/processed/Экономические циклы в промышленном производстве -- Жуков К_Г
+
+[10/15] Practical Programming_ An Introduction to Computer Science -- Paul Gri
+  -> knowledge_coding
+      OCR: 388/388
+    Символов после OCR: 638375
+    Chunks: 912
+    OK: загружено 912 chunks в knowledge_coding
+    [WARN] move error: [WinError 3] Системе не удается найти указанный путь
+
+[11/15] Principles of programming languages _ design, evaluation, -- Bruce J_
+  -> knowledge_coding
+      OCR: 696/696
+    Символов после OCR: 1313058
+    Chunks: 1876
+    OK: загружено 1876 chunks в knowledge_coding
+    [MOVED] PDF -> scans/processed/Principles of programming languages _ design, evaluation, --
+
+[12/15] Programming Machine Learning_ Machine Learning Basics -- Kavishankar -
+  -> knowledge_coding
+      OCR: 558/558
+    Символов после OCR: 420372
+    Chunks: 601
+    OK: загружено 601 chunks в knowledge_coding
+    [MOVED] PDF -> scans/processed/Programming Machine Learning_ Machine Learning Basics -- Kav
+
+[13/15] Библиотека Keras - инструмент глубокого обучения_ Реализация -- Антони
+  -> knowledge_coding
+      OCR: 298/298
+    Символов после OCR: 495058
+    Chunks: 708
+    OK: загружено 708 chunks в knowledge_coding
+    [WARN] move error: [WinError 3] Системе не удается найти указанный путь
+
+[14/15] Мультиагентное обучение с подкреплением_ учебное пособие -- А_ Н_ Алфи
+  -> knowledge_coding
+      OCR: 225/225
+    Символов после OCR: 414135
+    Chunks: 592
+    OK: загружено 592 chunks в knowledge_coding
+    [WARN] move error: [WinError 3] Системе не удается найти указанный путь
+
+[15/15] Простой Pytрon просто с ноля -- Рик Гаско -- 2019 -- СОЛОН-Пресс -- is
+  -> knowledge_coding
+      OCR: 258/258
+    Символов после OCR: 373582
+    Chunks: 534
+    OK: загружено 534 chunks в knowledge_coding
+    [MOVED] PDF -> scans/processed/Простой Pytрon просто с ноля -- Рик Гаско -- 2019 -- СОЛОН-П
+
+=== ИТОГО: OK=15, FAIL=0 ===

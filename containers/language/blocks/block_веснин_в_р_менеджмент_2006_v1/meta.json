@@ -1,0 +1,13 @@
+{
+  "id": "block_веснин_в_р_менеджмент_2006_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Веснин В. Р. - Менеджмент - 2006",
+  "source": "Веснин В. Р. - Менеджмент - 2006.pdf",
+  "topic": "finance",
+  "chunks": 1815,
+  "importance": 0.7,
+  "links": []
+}

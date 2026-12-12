@@ -1,0 +1,13 @@
+{
+  "id": "block_python_для_сетевых_инженеров___v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python для сетевых инженеров_ Выпуск 3_0 -- Наташа Самойленко -- 2021 -- 53f6732ad05bf197ae9b1820b4c52e7c -- Anna’s Archive",
+  "source": "Python для сетевых инженеров_ Выпуск 3_0 -- Наташа Самойленко -- 2021 -- 53f6732ad05bf197ae9b1820b4c52e7c -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1483,
+  "importance": 0.7,
+  "links": []
+}

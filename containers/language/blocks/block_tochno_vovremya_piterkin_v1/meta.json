@@ -1,0 +1,13 @@
+{
+  "id": "block_tochno_vovremya_piterkin_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: tochno_vovremya_piterkin",
+  "source": "tochno_vovremya_piterkin.pdf",
+  "topic": "finance",
+  "chunks": 1129,
+  "importance": 0.7,
+  "links": []
+}

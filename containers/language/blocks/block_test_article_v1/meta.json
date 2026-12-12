@@ -1,0 +1,13 @@
+{
+  "id": "block_test_article_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-17",
+  "version": "v1.1",
+  "description": "Знания из источника: test_article",
+  "source": "test_article.txt",
+  "topic": "finance",
+  "chunks": 2,
+  "importance": 0.7,
+  "links": []
+}

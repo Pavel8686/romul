@@ -1,0 +1,13 @@
+{
+  "id": "block_макроэкономика_кузнецов_б_т__0_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Макроэкономика -- Кузнецов Б_Т_ -- 08ae49901b0416624e41f4a5366c7096 -- Anna’s Archive",
+  "source": "Макроэкономика -- Кузнецов Б_Т_ -- 08ae49901b0416624e41f4a5366c7096 -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 972,
+  "importance": 0.7,
+  "links": []
+}

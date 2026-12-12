@@ -1,0 +1,13 @@
+{
+  "id": "block_глубокое_обучение_без_математи_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Глубокое обучение без математики_ Практика -- Эндрю Гласснер -- 2, 1, 2020 -- ДМК Пресс -- isbn13 9785970607671 -- 42feb6fd376e3c5fe6ee063d7e952f44 -- Anna’s Archive",
+  "source": "Глубокое обучение без математики_ Практика -- Эндрю Гласснер -- 2, 1, 2020 -- ДМК Пресс -- isbn13 9785970607671 -- 42feb6fd376e3c5fe6ee063d7e952f44 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1751,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_малыхин_в_и_финансовая_математ_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Малыхин В.И. - Финансовая математика - 2003",
+  "source": "Малыхин В.И. - Финансовая математика - 2003.pdf",
+  "topic": "finance",
+  "chunks": 708,
+  "importance": 0.7,
+  "links": []
+}

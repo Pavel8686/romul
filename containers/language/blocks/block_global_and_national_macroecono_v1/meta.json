@@ -1,0 +1,13 @@
+{
+  "id": "block_global_and_national_macroecono_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: GLOBAL AND NATIONAL MACROECONOMETRIC MODELLING_ A LONG-RUN -- Anthony Garratt; Kevin Lee; M_ Hashem Pesaran; Professor of -- September 11, 2006 -- isbn13 9780191538018 -- f008c11b88849d045f6902dd7fd3d5b7 -- Anna’s ",
+  "source": "GLOBAL AND NATIONAL MACROECONOMETRIC MODELLING_ A LONG-RUN -- Anthony Garratt; Kevin Lee; M_ Hashem Pesaran; Professor of -- September 11, 2006 -- isbn13 9780191538018 -- f008c11b88849d045f6902dd7fd3d5b7 -- Anna’s .pdf",
+  "topic": "finance",
+  "chunks": 1152,
+  "importance": 0.7,
+  "links": []
+}

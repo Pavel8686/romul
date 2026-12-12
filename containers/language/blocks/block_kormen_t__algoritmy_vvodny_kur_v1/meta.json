@@ -1,0 +1,13 @@
+{
+  "id": "block_kormen_t__algoritmy_vvodny_kur_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: Kormen_T__Algoritmy_vvodny_kurs",
+  "source": "Kormen_T__Algoritmy_vvodny_kurs.pdf",
+  "topic": "coding",
+  "chunks": 714,
+  "importance": 0.7,
+  "links": []
+}

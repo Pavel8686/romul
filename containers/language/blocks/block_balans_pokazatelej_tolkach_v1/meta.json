@@ -1,0 +1,13 @@
+{
+  "id": "block_balans_pokazatelej_tolkach_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: balans_pokazatelej_tolkach",
+  "source": "balans_pokazatelej_tolkach.pdf",
+  "topic": "finance",
+  "chunks": 1405,
+  "importance": 0.7,
+  "links": []
+}

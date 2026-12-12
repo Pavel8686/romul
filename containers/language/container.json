@@ -1,0 +1,17 @@
+{
+  "name": "language",
+  "description": "Речь, текст, языковые модели, чтение и RAG",
+  "created": "2026-10-15",
+  "registered_in_core": true,
+  "blocks": [
+    "block_tokenizer_v1",
+    "block_lm_v1",
+    "block_generator_v1",
+    "block_knowledge_reader_v1",
+    "block_test_article_v1",
+    "block_rag_v1",
+    "block_bpe_tokenizer_v1",
+    "block_lm_bpe_v1",
+    "block_llm_v1"
+  ]
+}

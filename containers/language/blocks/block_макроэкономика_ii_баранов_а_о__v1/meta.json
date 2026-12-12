@@ -1,0 +1,13 @@
+{
+  "id": "block_макроэкономика_ii_баранов_а_о__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Макроэкономика II -- Баранов А_О_ -- 2003 -- 9ab1487289ec1c72f2e8bf5fa60db105 -- Anna’s Archive",
+  "source": "Макроэкономика II -- Баранов А_О_ -- 2003 -- 9ab1487289ec1c72f2e8bf5fa60db105 -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 25,
+  "importance": 0.7,
+  "links": []
+}

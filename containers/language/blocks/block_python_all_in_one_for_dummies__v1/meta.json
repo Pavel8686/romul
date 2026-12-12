@@ -1,0 +1,13 @@
+{
+  "id": "block_python_all_in_one_for_dummies__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Python All-in-One For Dummies (For Dummies (Computer_Tech)) -- John C_ Shovic, Alan Simpson, John Shovic -- --For dummies, 2nd edition, Hoboken, NJ _, -- isbn13 9781119557593 -- da86f0bcad090465c17ba1d25893d5cf -- ",
+  "source": "Python All-in-One For Dummies (For Dummies (Computer_Tech)) -- John C_ Shovic, Alan Simpson, John Shovic -- --For dummies, 2nd edition, Hoboken, NJ _, -- isbn13 9781119557593 -- da86f0bcad090465c17ba1d25893d5cf -- .pdf",
+  "topic": "coding",
+  "chunks": 1550,
+  "importance": 0.7,
+  "links": []
+}

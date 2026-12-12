@@ -1,0 +1,13 @@
+{
+  "id": "block_построение_систем_машинного_об_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Построение систем машинного обучения на языке Python -- Коэльо Л_П_, Ричарт В_ -- Packt Publishing, Birmingham, England, 2015 -- Packt Publishing - -- isbn13 9781336281325 -- c80248363300e19da3a95e02f4921ccb -- Ann",
+  "source": "Построение систем машинного обучения на языке Python -- Коэльо Л_П_, Ричарт В_ -- Packt Publishing, Birmingham, England, 2015 -- Packt Publishing - -- isbn13 9781336281325 -- c80248363300e19da3a95e02f4921ccb -- Ann.pdf",
+  "topic": "coding",
+  "chunks": 772,
+  "importance": 0.7,
+  "links": []
+}

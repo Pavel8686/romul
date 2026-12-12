@@ -1,0 +1,17 @@
+{
+  "id": "block_technical_analysis_v1",
+  "type": "skill_block",
+  "container": "finance",
+  "created": "2026-10-18",
+  "version": "v2.1",
+  "description": "Технический анализ: SMA, EMA, RSI, MACD, Bollinger, ATR, тренд, сигналы",
+  "source": "scripts/technical_analysis.py",
+  "api": ["analyze", "sma", "ema", "rsi", "macd", "bollinger", "atr"],
+  "indicators": ["sma", "ema", "rsi", "macd", "bollinger", "atr"],
+  "signals": ["overbought", "oversold", "bullish", "bearish", "above_upper", "below_lower"],
+  "trends": ["up", "down", "sideways"],
+  "importance": 0.95,
+  "links": [
+    {"to": "block_market_data_v1", "reason": "использует котировки"}
+  ]
+}

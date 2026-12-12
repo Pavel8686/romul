@@ -1,0 +1,13 @@
+{
+  "id": "block_industriya_borby_s_tabakom_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: industriya_borby_s_tabakom",
+  "source": "industriya_borby_s_tabakom.pdf",
+  "topic": "finance",
+  "chunks": 400,
+  "importance": 0.7,
+  "links": []
+}

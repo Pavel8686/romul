@@ -1,0 +1,13 @@
+{
+  "id": "block_python_3__das_umfassende_handb_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Python 3_ Das umfassende Handbuch_ Sprachgrundlagen, -- Johannes Ernesti, Peter Kaiser -- Rheinwerk computing, 5_, aktualisierte Auflage, Bonn, 2017 -- isbn13 9783836258647 -- 8c506b32ed386435936b8798bb03fa43 -- An",
+  "source": "Python 3_ Das umfassende Handbuch_ Sprachgrundlagen, -- Johannes Ernesti, Peter Kaiser -- Rheinwerk computing, 5_, aktualisierte Auflage, Bonn, 2017 -- isbn13 9783836258647 -- 8c506b32ed386435936b8798bb03fa43 -- An.pdf",
+  "topic": "coding",
+  "chunks": 2564,
+  "importance": 0.7,
+  "links": []
+}

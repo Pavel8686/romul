@@ -1,0 +1,13 @@
+{
+  "id": "block_globalnyj_krizis_v_retrospekti_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: globalnyj_krizis_v_retrospektive",
+  "source": "globalnyj_krizis_v_retrospektive.pdf",
+  "topic": "finance",
+  "chunks": 1165,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_the_financial_times_guide_to_i_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: The_Financial_Times_guide_to_investing_The_definitive_companion",
+  "source": "The_Financial_Times_guide_to_investing_The_definitive_companion.pdf",
+  "topic": "finance",
+  "chunks": 1810,
+  "importance": 0.7,
+  "links": []
+}

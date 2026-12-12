@@ -1,0 +1,13 @@
+{
+  "id": "block_architecture_patterns_with_pyt_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: Architecture-Patterns-with-Python",
+  "source": "Architecture-Patterns-with-Python.pdf",
+  "topic": "coding",
+  "chunks": 702,
+  "importance": 0.7,
+  "links": []
+}

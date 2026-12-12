@@ -1,0 +1,13 @@
+{
+  "id": "block_python_distilled_developer_s_l_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Python Distilled (Developer's Library) -- David M_ Beazley -- Developer's Library, 1, 2021 -- Pearson Education, Limited -- isbn13 9780134173276 -- 24ecec9a39ceab2751d0d39b3c5512ce -- Anna’s Archive",
+  "source": "Python Distilled (Developer's Library) -- David M_ Beazley -- Developer's Library, 1, 2021 -- Pearson Education, Limited -- isbn13 9780134173276 -- 24ecec9a39ceab2751d0d39b3c5512ce -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 870,
+  "importance": 0.7,
+  "links": []
+}

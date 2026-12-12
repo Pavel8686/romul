@@ -1,0 +1,13 @@
+{
+  "id": "block_экономическая_теория_килина_о__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-31",
+  "version": "v1.1",
+  "description": "Знания из источника: Экономическая теория -- Килина О_ В_ -- 2018 -- ТУСУР -- isbn13 9785774904631 -- eed4f90d83864a87917585c467272831 -- Anna’s Archive",
+  "source": "Экономическая теория -- Килина О_ В_ -- 2018 -- ТУСУР -- isbn13 9785774904631 -- eed4f90d83864a87917585c467272831 -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 60,
+  "importance": 0.7,
+  "links": []
+}

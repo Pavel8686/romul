@@ -1,0 +1,13 @@
+{
+  "id": "block_abel_i_bernanke_makroekonomika_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Abel_i_Bernanke_Makroekonomika",
+  "source": "Abel_i_Bernanke_Makroekonomika.pdf",
+  "topic": "finance",
+  "chunks": 3182,
+  "importance": 0.7,
+  "links": []
+}

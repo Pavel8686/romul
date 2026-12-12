@@ -1,0 +1,525 @@
+{
+  "timestamp": "2026-10-15T18:03:54.038566",
+  "results": [
+    {
+      "params": {
+        "lr": 0.001,
+        "hidden": 128,
+        "dropout": 0.2
+      },
+      "score": 1.0
+    },
+    {
+      "params": {
+        "lr": 0.001,
+        "hidden": 128,
+        "dropout": 0.1
+      },
+      "score": 0.95
+    },
+    {
+      "params": {
+        "lr": 0.001,
+        "hidden": 128,
+        "dropout": 0.3
+      },
+      "score": 0.95
+    },
+    {
+      "params": {
+        "lr": 0.0001,
+        "hidden": 128,
+        "dropout": 0.2
+      },
+      "score": 0.91
+    },
+    {
+      "params": {
+        "lr": 0.001,
+        "hidden": 128,
+        "dropout": 0.0
+      },
+      "score": 0.9
+    },
+    {
+      "params": {
+        "lr": 0.001,
+        "hidden": 64,
+        "dropout": 0.2
+      },
+      "score": 0.872
+    },
+    {
+      "params": {
+        "lr": 0.0001,
+        "hidden": 128,
+        "dropout": 0.1
+      },
+      "score": 0.86
+    },
+    {
+      "params": {
+        "lr": 0.0001,
+        "hidden": 128,
+        "dropout": 0.3
+      },
+      "score": 0.86
+    },
+    {
+      "params": {
+        "lr": 0.001,
+        "hidden": 64,
+        "dropout": 0.1
+      },
+      "score": 0.822
+    },
+    {
+      "params": {
+        "lr": 0.001,
+        "hidden": 64,
+        "dropout": 0.3
+      },
+      "score": 0.822
+    },
+    {
+      "params": {
+        "lr": 0.0001,
+        "hidden": 128,
+        "dropout": 0.0
+      },
+      "score": 0.81
+    },
+    {
+      "params": {
+        "lr": 0.001,
+        "hidden": 32,
+        "dropout": 0.2
+      },
+      "score": 0.808
+    },
+    {
+      "params": {
+        "lr": 0.0001,
+        "hidden": 64,
+        "dropout": 0.2
+      },
+      "score": 0.782
+    },
+    {
+      "params": {
+        "lr": 0.001,
+        "hidden": 64,
+        "dropout": 0.0
+      },
+      "score": 0.772
+    },
+    {
+      "params": {
+        "lr": 0.001,
+        "hidden": 32,
+        "dropout": 0.1
+      },
+      "score": 0.758
+    },
+    {
+      "params": {
+        "lr": 0.001,
+        "hidden": 32,
+        "dropout": 0.3
+      },
+      "score": 0.758
+    },
+    {
+      "params": {
+        "lr": 0.001,
+        "hidden": 256,
+        "dropout": 0.2
+      },
+      "score": 0.744
+    },
+    {
+      "params": {
+        "lr": 0.0001,
+        "hidden": 64,
+        "dropout": 0.1
+      },
+      "score": 0.732
+    },
+    {
+      "params": {
+        "lr": 0.0001,
+        "hidden": 64,
+        "dropout": 0.3
+      },
+      "score": 0.732
+    },
+    {
+      "params": {
+        "lr": 0.0001,
+        "hidden": 32,
+        "dropout": 0.2
+      },
+      "score": 0.718
+    },
+    {
+      "params": {
+        "lr": 0.001,
+        "hidden": 32,
+        "dropout": 0.0
+      },
+      "score": 0.708
+    },
+    {
+      "params": {
+        "lr": 0.001,
+        "hidden": 256,
+        "dropout": 0.1
+      },
+      "score": 0.694
+    },
+    {
+      "params": {
+        "lr": 0.001,
+        "hidden": 256,
+        "dropout": 0.3
+      },
+      "score": 0.694
+    },
+    {
+      "params": {
+        "lr": 0.0001,
+        "hidden": 64,
+        "dropout": 0.0
+      },
+      "score": 0.682
+    },
+    {
+      "params": {
+        "lr": 0.0001,
+        "hidden": 32,
+        "dropout": 0.1
+      },
+      "score": 0.668
+    },
+    {
+      "params": {
+        "lr": 0.0001,
+        "hidden": 32,
+        "dropout": 0.3
+      },
+      "score": 0.668
+    },
+    {
+      "params": {
+        "lr": 0.0001,
+        "hidden": 256,
+        "dropout": 0.2
+      },
+      "score": 0.654
+    },
+    {
+      "params": {
+        "lr": 0.001,
+        "hidden": 256,
+        "dropout": 0.0
+      },
+      "score": 0.644
+    },
+    {
+      "params": {
+        "lr": 0.0001,
+        "hidden": 32,
+        "dropout": 0.0
+      },
+      "score": 0.618
+    },
+    {
+      "params": {
+        "lr": 0.0001,
+        "hidden": 256,
+        "dropout": 0.1
+      },
+      "score": 0.604
+    },
+    {
+      "params": {
+        "lr": 0.0001,
+        "hidden": 256,
+        "dropout": 0.3
+      },
+      "score": 0.604
+    },
+    {
+      "params": {
+        "lr": 0.0001,
+        "hidden": 256,
+        "dropout": 0.0
+      },
+      "score": 0.554
+    },
+    {
+      "params": {
+        "lr": 0.01,
+        "hidden": 128,
+        "dropout": 0.2
+      },
+      "score": 0.1
+    },
+    {
+      "params": {
+        "lr": 0.01,
+        "hidden": 128,
+        "dropout": 0.1
+      },
+      "score": 0.05
+    },
+    {
+      "params": {
+        "lr": 0.01,
+        "hidden": 128,
+        "dropout": 0.3
+      },
+      "score": 0.05
+    },
+    {
+      "params": {
+        "lr": 0.1,
+        "hidden": 32,
+        "dropout": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.1,
+        "hidden": 32,
+        "dropout": 0.1
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.1,
+        "hidden": 32,
+        "dropout": 0.2
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.1,
+        "hidden": 32,
+        "dropout": 0.3
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.1,
+        "hidden": 64,
+        "dropout": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.1,
+        "hidden": 64,
+        "dropout": 0.1
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.1,
+        "hidden": 64,
+        "dropout": 0.2
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.1,
+        "hidden": 64,
+        "dropout": 0.3
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.1,
+        "hidden": 128,
+        "dropout": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.1,
+        "hidden": 128,
+        "dropout": 0.1
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.1,
+        "hidden": 128,
+        "dropout": 0.2
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.1,
+        "hidden": 128,
+        "dropout": 0.3
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.1,
+        "hidden": 256,
+        "dropout": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.1,
+        "hidden": 256,
+        "dropout": 0.1
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.1,
+        "hidden": 256,
+        "dropout": 0.2
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.1,
+        "hidden": 256,
+        "dropout": 0.3
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.01,
+        "hidden": 32,
+        "dropout": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.01,
+        "hidden": 32,
+        "dropout": 0.1
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.01,
+        "hidden": 32,
+        "dropout": 0.2
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.01,
+        "hidden": 32,
+        "dropout": 0.3
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.01,
+        "hidden": 64,
+        "dropout": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.01,
+        "hidden": 64,
+        "dropout": 0.1
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.01,
+        "hidden": 64,
+        "dropout": 0.2
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.01,
+        "hidden": 64,
+        "dropout": 0.3
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.01,
+        "hidden": 128,
+        "dropout": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.01,
+        "hidden": 256,
+        "dropout": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.01,
+        "hidden": 256,
+        "dropout": 0.1
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.01,
+        "hidden": 256,
+        "dropout": 0.2
+      },
+      "score": 0.0
+    },
+    {
+      "params": {
+        "lr": 0.01,
+        "hidden": 256,
+        "dropout": 0.3
+      },
+      "score": 0.0
+    }
+  ],
+  "best": {
+    "params": {
+      "lr": 0.001,
+      "hidden": 128,
+      "dropout": 0.2
+    },
+    "score": 1.0
+  }
+}

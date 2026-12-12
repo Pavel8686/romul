@@ -1,0 +1,13 @@
+{
+  "id": "block_russian_imf_annual_report_2026_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-20",
+  "version": "v1.1",
+  "description": "Знания из источника: russian-imf-annual-report-2026",
+  "source": "russian-imf-annual-report-2026.pdf",
+  "topic": "finance",
+  "chunks": 277,
+  "importance": 0.7,
+  "links": []
+}

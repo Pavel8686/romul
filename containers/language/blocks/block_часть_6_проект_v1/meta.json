@@ -1,0 +1,13 @@
+{
+  "id": "block_часть_6_проект_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Часть 6 проект",
+  "source": "Часть 6 проект.pdf",
+  "topic": "finance",
+  "chunks": 1131,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,19 @@
+{
+  "id": "block_rag_v1",
+  "type": "skill_block",
+  "container": "language",
+  "created": "2026-10-17",
+  "version": "v1.5",
+  "description": "RAG: ответы с опорой на знания из VectorStore",
+  "source": "scripts/rag.py",
+  "api": ["answer", "format_answer"],
+  "mode": "extract",
+  "top_k": 5,
+  "confidence_threshold": 0.3,
+  "future": "generate (с LLM, Блок 24)",
+  "importance": 0.95,
+  "links": [
+    {"to": "block_vector_store_v1", "reason": "ищет в векторной базе"},
+    {"to": "block_embedder_v1", "reason": "использует embedder для поиска"}
+  ]
+}

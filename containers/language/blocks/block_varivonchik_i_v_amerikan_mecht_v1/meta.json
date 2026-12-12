@@ -1,0 +1,13 @@
+{
+  "id": "block_varivonchik_i_v_amerikan_mecht_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: varivonchik_i_v_amerikan_mechta_segodnya",
+  "source": "varivonchik_i_v_amerikan_mechta_segodnya.pdf",
+  "topic": "finance",
+  "chunks": 1224,
+  "importance": 0.7,
+  "links": []
+}

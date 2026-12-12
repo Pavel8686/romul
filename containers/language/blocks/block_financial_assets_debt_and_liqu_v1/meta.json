@@ -1,0 +1,13 @@
+{
+  "id": "block_financial_assets_debt_and_liqu_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Financial assets, debt, and liquidity crises _ a Keynesian -- Matthieu Charpe & Carl Chiarella & Peter Flaschel & Willi -- 1, 2011 -- Cambridge -- isbn13 9780511792540 -- 51965e4f18a9fe1732b9d2e967e332f1 -- Anna’s ",
+  "source": "Financial assets, debt, and liquidity crises _ a Keynesian -- Matthieu Charpe & Carl Chiarella & Peter Flaschel & Willi -- 1, 2011 -- Cambridge -- isbn13 9780511792540 -- 51965e4f18a9fe1732b9d2e967e332f1 -- Anna’s .pdf",
+  "topic": "finance",
+  "chunks": 1735,
+  "importance": 0.7,
+  "links": []
+}

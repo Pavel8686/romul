@@ -1,0 +1,13 @@
+{
+  "id": "block_kali_linux__библия_пентестера__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Kali Linux_ Библия Пентестера_ -- Гас Хаваджа -- Для профессионалов, 1, 2023 -- Питер -- isbn13 9785446129713 -- 6fb943b4d0a245e97e6e33969da4f278 -- Anna’s Archive",
+  "source": "Kali Linux_ Библия Пентестера_ -- Гас Хаваджа -- Для профессионалов, 1, 2023 -- Питер -- isbn13 9785446129713 -- 6fb943b4d0a245e97e6e33969da4f278 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1051,
+  "importance": 0.7,
+  "links": []
+}

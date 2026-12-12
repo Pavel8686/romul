@@ -1,0 +1,31 @@
+{
+  "runs": [
+    {
+      "cycles": 2,
+      "total_tasks": 9,
+      "total_code_success": 9,
+      "total_code_failed": 0,
+      "total_hypotheses": 10,
+      "started_at": "2026-10-19T12:05:12.087294",
+      "finished_at": "2026-10-19T12:05:19.475348"
+    },
+    {
+      "cycles": 1,
+      "total_tasks": 3,
+      "total_code_success": 3,
+      "total_code_failed": 0,
+      "total_hypotheses": 5,
+      "started_at": "2026-10-19T12:21:50.523249",
+      "finished_at": "2026-10-19T12:21:51.100158"
+    },
+    {
+      "cycles": 1,
+      "total_tasks": 3,
+      "total_code_success": 3,
+      "total_code_failed": 0,
+      "total_hypotheses": 11,
+      "started_at": "2026-10-26T21:28:22.325026",
+      "finished_at": "2026-10-26T21:28:46.897154"
+    }
+  ]
+}

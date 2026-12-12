@@ -1,0 +1,13 @@
+{
+  "id": "block_k_proyektu_zakona_o_kulture_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: k_proyektu_zakona_o_kulture",
+  "source": "k_proyektu_zakona_o_kulture.pdf",
+  "topic": "finance",
+  "chunks": 464,
+  "importance": 0.7,
+  "links": []
+}

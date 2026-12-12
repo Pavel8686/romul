@@ -1,0 +1,13 @@
+{
+  "id": "block_practical_guide_to_pressure_ve_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Practical Guide to Pressure Vessel Manufacturing (Mechanical -- Hans Petter Langtangen -- Dekker Mechanical Engineering, 1st, 2002 -- CRC Press, -- isbn13 9780203908433 -- e15d241a8ede3359c4797c520d5593b0 -- Anna’s",
+  "source": "Practical Guide to Pressure Vessel Manufacturing (Mechanical -- Hans Petter Langtangen -- Dekker Mechanical Engineering, 1st, 2002 -- CRC Press, -- isbn13 9780203908433 -- e15d241a8ede3359c4797c520d5593b0 -- Anna’s.pdf",
+  "topic": "coding",
+  "chunks": 496,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_макроэкономика_валдайцева_м_в__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Макроэкономика -- Валдайцева М_В -- 0 -- ИТМО -- 019214ab9cd44ad9cb0696a3d264defd -- Anna’s Archive",
+  "source": "Макроэкономика -- Валдайцева М_В -- 0 -- ИТМО -- 019214ab9cd44ad9cb0696a3d264defd -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 169,
+  "importance": 0.7,
+  "links": []
+}

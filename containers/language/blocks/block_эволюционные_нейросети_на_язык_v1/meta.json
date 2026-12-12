@@ -1,0 +1,13 @@
+{
+  "id": "block_эволюционные_нейросети_на_язык_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Эволюционные нейросети на языке Python -- Ярослав Омельяненко; пер_ с англ_ В_ С_ Яценкова -- 1, 2020 -- ДМК Пресс -- isbn13 9781838822002 -- fba3cb3bf0a20c485b57856af3d81bab -- Anna’s Archive",
+  "source": "Эволюционные нейросети на языке Python -- Ярослав Омельяненко; пер_ с англ_ В_ С_ Яценкова -- 1, 2020 -- ДМК Пресс -- isbn13 9781838822002 -- fba3cb3bf0a20c485b57856af3d81bab -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 876,
+  "importance": 0.7,
+  "links": []
+}

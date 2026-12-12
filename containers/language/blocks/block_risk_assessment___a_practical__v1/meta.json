@@ -1,0 +1,13 @@
+{
+  "id": "block_risk_assessment___a_practical__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Risk assessment _ a practical guide to assessing operational -- Georgi Popov, Bruce K_ Lyon, Bruce D_ Hollcroft -- 2, 2021 -- Wiley & Sons, -- isbn13 9781118911044 -- 7dd6761e974fb31612e164b5d7933937 -- Anna’s Arch",
+  "source": "Risk assessment _ a practical guide to assessing operational -- Georgi Popov, Bruce K_ Lyon, Bruce D_ Hollcroft -- 2, 2021 -- Wiley & Sons, -- isbn13 9781118911044 -- 7dd6761e974fb31612e164b5d7933937 -- Anna’s Arch.pdf",
+  "topic": "coding",
+  "chunks": 1755,
+  "importance": 0.7,
+  "links": []
+}

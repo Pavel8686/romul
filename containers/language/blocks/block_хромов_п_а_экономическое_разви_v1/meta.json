@@ -1,0 +1,13 @@
+{
+  "id": "block_хромов_п_а_экономическое_разви_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Хромов П.А. Экономическое развитие России. В XIX-XX веках. 1800-1917",
+  "source": "Хромов П.А. Экономическое развитие России. В XIX-XX веках. 1800-1917.pdf",
+  "topic": "finance",
+  "chunks": 1607,
+  "importance": 0.7,
+  "links": []
+}

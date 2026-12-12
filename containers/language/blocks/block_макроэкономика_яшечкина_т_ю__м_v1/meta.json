@@ -1,0 +1,13 @@
+{
+  "id": "block_макроэкономика_яшечкина_т_ю__м_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Макроэкономика -- Яшечкина Т_Ю_, Маклярский Б_М_ -- 2003 -- ec8f8e03b404ac3226c52b03992b0f9f -- Anna’s Archive",
+  "source": "Макроэкономика -- Яшечкина Т_Ю_, Маклярский Б_М_ -- 2003 -- ec8f8e03b404ac3226c52b03992b0f9f -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 48,
+  "importance": 0.7,
+  "links": []
+}

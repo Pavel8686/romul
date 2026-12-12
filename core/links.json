@@ -1,0 +1,1056 @@
+{
+  "links": [
+    {
+      "source": "block_classic_ml_v1",
+      "target": "block_data_loader_v1",
+      "weight": 0.659,
+      "type": "excitatory",
+      "last_used": "2026-10-14",
+      "used_count": 0
+    },
+    {
+      "source": "block_numpy_nn_v1",
+      "target": "block_classic_ml_v1",
+      "weight": 0.5649,
+      "type": "excitatory",
+      "last_used": "2026-10-14",
+      "used_count": 0
+    },
+    {
+      "source": "block_pytorch_v1",
+      "target": "block_numpy_nn_v1",
+      "weight": 0.7061,
+      "type": "excitatory",
+      "last_used": "2026-10-14",
+      "used_count": 0
+    },
+    {
+      "source": "block_training_v1",
+      "target": "block_pytorch_v1",
+      "weight": 0.7532,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_cnn_v1",
+      "target": "block_training_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_cnn_v1",
+      "target": "block_data_loader_v1",
+      "weight": 0.5649,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_lstm_v1",
+      "target": "block_cnn_v1",
+      "weight": 0.4706,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_lstm_v1",
+      "target": "block_training_v1",
+      "weight": 0.659,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_tokenizer_v1",
+      "target": "block_data_loader_v1",
+      "weight": 0.4706,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_lm_v1",
+      "target": "block_tokenizer_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_lm_v1",
+      "target": "block_lstm_v1",
+      "weight": 0.659,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_generator_v1",
+      "target": "block_lm_v1",
+      "weight": 0.8945,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_generator_v1",
+      "target": "block_tokenizer_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_container_system_v1",
+      "target": "block_core_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_memory_v1",
+      "target": "block_core_v1",
+      "weight": 0.7532,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_memory_v1",
+      "target": "block_container_system_v1",
+      "weight": 0.659,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_link_v1",
+      "target": "block_links_manager_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_links_manager_v1",
+      "target": "block_link_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_links_manager_v1",
+      "target": "block_core_v1",
+      "weight": 0.7532,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_salience_v1",
+      "target": "block_core_v1",
+      "weight": 0.7532,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_consolidator_v1",
+      "target": "block_memory_v1",
+      "weight": 0.8945,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_consolidator_v1",
+      "target": "block_links_manager_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_consolidator_v1",
+      "target": "block_salience_v1",
+      "weight": 0.659,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_consolidator_v1",
+      "target": "block_core_v1",
+      "weight": 0.8945,
+      "type": "inhibitory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_cli_v1",
+      "target": "block_core_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_cli_v1",
+      "target": "block_memory_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_cli_v1",
+      "target": "block_consolidator_v1",
+      "weight": 0.7532,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_cli_v1",
+      "target": "block_generator_v1",
+      "weight": 0.7532,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_self_improve_v1",
+      "target": "block_memory_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_self_improve_v1",
+      "target": "block_core_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_health_v1",
+      "target": "block_core_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_health_v1",
+      "target": "block_memory_v1",
+      "weight": 0.7061,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_health_v1",
+      "target": "block_links_manager_v1",
+      "weight": 0.7061,
+      "type": "excitatory",
+      "last_used": "2026-10-15",
+      "used_count": 0
+    },
+    {
+      "source": "block_vector_store_v1",
+      "target": "block_memory_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-16",
+      "used_count": 0
+    },
+    {
+      "source": "block_vector_store_v1",
+      "target": "block_core_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-16",
+      "used_count": 0
+    },
+    {
+      "source": "block_knowledge_reader_v1",
+      "target": "block_vector_store_v1",
+      "weight": 0.8945,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_knowledge_reader_v1",
+      "target": "block_memory_v1",
+      "weight": 0.659,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_unknown_memory_v1",
+      "target": "block_memory_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_retrospection_v1",
+      "target": "block_unknown_memory_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_retrospection_v1",
+      "target": "block_vector_store_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_forced_learning_v1",
+      "target": "block_unknown_memory_v1",
+      "weight": 0.659,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_feedback_v1",
+      "target": "block_memory_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_consolidator_v1",
+      "target": "block_retrospection_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_embedder_v1",
+      "target": "block_vector_store_v1",
+      "weight": 0.8945,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_rag_v1",
+      "target": "block_vector_store_v1",
+      "weight": 0.8945,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_rag_v1",
+      "target": "block_embedder_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_router_v1",
+      "target": "block_embedder_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_router_v1",
+      "target": "block_rag_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_router_v1",
+      "target": "block_core_v1",
+      "weight": 0.7532,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_gui_v1",
+      "target": "block_cli_v1",
+      "weight": 0.7532,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_gui_v1",
+      "target": "block_router_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_gui_v1",
+      "target": "block_rag_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_bpe_tokenizer_v1",
+      "target": "block_tokenizer_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_lm_bpe_v1",
+      "target": "block_bpe_tokenizer_v1",
+      "weight": 0.8945,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_lm_bpe_v1",
+      "target": "block_lm_v1",
+      "weight": 0.7532,
+      "type": "excitatory",
+      "last_used": "2026-10-17",
+      "used_count": 0
+    },
+    {
+      "source": "block_llm_v1",
+      "target": "block_lm_bpe_v1",
+      "weight": 0.659,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_llm_v1",
+      "target": "block_rag_v1",
+      "weight": 0.7532,
+      "type": "inhibitory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_market_data_v1",
+      "target": "block_core_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_scheduler_v1",
+      "target": "block_market_data_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_scheduler_v1",
+      "target": "block_consolidator_v1",
+      "weight": 0.659,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_technical_analysis_v1",
+      "target": "block_market_data_v1",
+      "weight": 0.8945,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_news_analysis_v1",
+      "target": "block_market_data_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_forecast_v1",
+      "target": "block_market_data_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_forecast_v1",
+      "target": "block_technical_analysis_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_forecast_v1",
+      "target": "block_news_analysis_v1",
+      "weight": 0.659,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_financial_advisor_v1",
+      "target": "block_market_data_v1",
+      "weight": 0.8945,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_financial_advisor_v1",
+      "target": "block_technical_analysis_v1",
+      "weight": 0.8945,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_financial_advisor_v1",
+      "target": "block_news_analysis_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_financial_advisor_v1",
+      "target": "block_forecast_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_code_reader_v1",
+      "target": "block_vector_store_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_code_reader_v1",
+      "target": "block_knowledge_reader_v1",
+      "weight": 0.659,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_code_generator_v1",
+      "target": "block_code_reader_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_code_generator_v1",
+      "target": "block_llm_v1",
+      "weight": 0.659,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_debugger_v1",
+      "target": "block_code_generator_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_refactorer_v1",
+      "target": "block_code_generator_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_project_builder_v1",
+      "target": "block_code_generator_v1",
+      "weight": 0.8945,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_project_builder_v1",
+      "target": "block_refactorer_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_project_builder_v1",
+      "target": "block_debugger_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_lora_trainer_v1",
+      "target": "block_llm_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_auto_learning_v1",
+      "target": "block_consolidator_v1",
+      "weight": 0.8945,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_auto_learning_v1",
+      "target": "block_retrospection_v1",
+      "weight": 0.8945,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_auto_learning_v1",
+      "target": "block_unknown_memory_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_temporal_knowledge_v1",
+      "target": "block_vector_store_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_temporal_knowledge_v1",
+      "target": "block_memory_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_auto_sorter_v1",
+      "target": "block_vector_store_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_auto_sorter_v1",
+      "target": "block_embedder_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_auto_sorter_v1",
+      "target": "block_memory_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-18",
+      "used_count": 0
+    },
+    {
+      "source": "block_macro_model_v1",
+      "target": "block_market_data_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071763",
+      "used_count": 6
+    },
+    {
+      "source": "block_macro_model_v1",
+      "target": "block_forecast_v1",
+      "weight": 0.9133,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071768",
+      "used_count": 6
+    },
+    {
+      "source": "block_task_generator_v1",
+      "target": "block_self_learning_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071771",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_learning_v1",
+      "target": "block_task_generator_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071773",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_learning_v1",
+      "target": "block_code_generator_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071775",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_learning_v1",
+      "target": "block_debugger_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071776",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_learning_v1",
+      "target": "block_vector_store_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071778",
+      "used_count": 6
+    },
+    {
+      "source": "block_scientific_discovery_v1",
+      "target": "block_vector_store_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071779",
+      "used_count": 6
+    },
+    {
+      "source": "block_scientific_discovery_v1",
+      "target": "block_temporal_knowledge_v1",
+      "weight": 0.9133,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071781",
+      "used_count": 6
+    },
+    {
+      "source": "block_scientific_discovery_v1",
+      "target": "block_llm_v1",
+      "weight": 0.772,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071782",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_reflection_v1",
+      "target": "block_vector_store_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071784",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_reflection_v1",
+      "target": "block_unknown_memory_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071785",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_reflection_v1",
+      "target": "block_rag_v1",
+      "weight": 0.9133,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071787",
+      "used_count": 6
+    },
+    {
+      "source": "block_knowledge_graph_v1",
+      "target": "block_vector_store_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071788",
+      "used_count": 6
+    },
+    {
+      "source": "block_knowledge_graph_v1",
+      "target": "block_scientific_discovery_v1",
+      "weight": 0.9133,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071790",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_improvement_loop_v1",
+      "target": "block_self_learning_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071791",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_improvement_loop_v1",
+      "target": "block_consolidator_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071793",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_improvement_loop_v1",
+      "target": "block_self_reflection_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071794",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_improvement_loop_v1",
+      "target": "block_scientific_discovery_v1",
+      "weight": 0.9133,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071796",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_improvement_loop_v1",
+      "target": "block_knowledge_graph_v1",
+      "weight": 0.9133,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071797",
+      "used_count": 6
+    },
+    {
+      "source": "block_chat_integration_v1",
+      "target": "block_cli_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071799",
+      "used_count": 6
+    },
+    {
+      "source": "block_chat_integration_v1",
+      "target": "block_self_improvement_loop_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071800",
+      "used_count": 6
+    },
+    {
+      "source": "block_chat_integration_v1",
+      "target": "block_self_learning_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071801",
+      "used_count": 6
+    },
+    {
+      "source": "block_chat_integration_v1",
+      "target": "block_scientific_discovery_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071803",
+      "used_count": 6
+    },
+    {
+      "source": "block_chat_integration_v1",
+      "target": "block_knowledge_graph_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071805",
+      "used_count": 6
+    },
+    {
+      "source": "block_chat_integration_v1",
+      "target": "block_self_reflection_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071806",
+      "used_count": 6
+    },
+    {
+      "source": "block_chat_integration_v1",
+      "target": "block_temporal_knowledge_v1",
+      "weight": 0.9133,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071808",
+      "used_count": 6
+    },
+    {
+      "source": "block_inbox_watcher_v1",
+      "target": "block_knowledge_reader_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071809",
+      "used_count": 6
+    },
+    {
+      "source": "block_inbox_watcher_v1",
+      "target": "block_auto_sorter_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071810",
+      "used_count": 6
+    },
+    {
+      "source": "block_inbox_watcher_v1",
+      "target": "block_auto_learning_v1",
+      "weight": 0.9415,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071812",
+      "used_count": 6
+    },
+    {
+      "source": "block_real_macro_data_v1",
+      "target": "block_macro_model_v1",
+      "weight": 0.8945,
+      "type": "excitatory",
+      "last_used": "2026-10-19",
+      "used_count": 0
+    },
+    {
+      "source": "block_real_macro_data_v1",
+      "target": "block_market_data_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-19",
+      "used_count": 0
+    },
+    {
+      "source": "block_knowledge_metrics_v1",
+      "target": "block_vector_store_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-19",
+      "used_count": 0
+    },
+    {
+      "source": "block_knowledge_metrics_v1",
+      "target": "block_market_data_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-19",
+      "used_count": 0
+    },
+    {
+      "source": "block_adapter_trainer_v1",
+      "target": "block_lora_trainer_v1",
+      "weight": 0.8945,
+      "type": "excitatory",
+      "last_used": "2026-10-19",
+      "used_count": 0
+    },
+    {
+      "source": "block_adapter_trainer_v1",
+      "target": "block_vector_store_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-19",
+      "used_count": 0
+    },
+    {
+      "source": "block_adapter_trainer_v1",
+      "target": "block_auto_sorter_v1",
+      "weight": 0.8003,
+      "type": "excitatory",
+      "last_used": "2026-10-19",
+      "used_count": 0
+    },
+    {
+      "source": "block_code_fixer_v1",
+      "target": "block_debugger_v1",
+      "weight": 0.8945,
+      "type": "excitatory",
+      "last_used": "2026-10-20",
+      "used_count": 0
+    },
+    {
+      "source": "block_code_fixer_v1",
+      "target": "block_vector_store_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-20",
+      "used_count": 0
+    },
+    {
+      "source": "block_syntax_fixer_v1",
+      "target": "block_code_fixer_v1",
+      "weight": 0.8945,
+      "type": "excitatory",
+      "last_used": "2026-10-20",
+      "used_count": 0
+    },
+    {
+      "source": "block_task_generator_v2",
+      "target": "block_task_generator_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-20",
+      "used_count": 0
+    },
+    {
+      "source": "block_task_generator_v2",
+      "target": "block_self_learning_v1",
+      "weight": 0.8945,
+      "type": "excitatory",
+      "last_used": "2026-10-20",
+      "used_count": 0
+    },
+    {
+      "source": "block_quantum_generator_v1",
+      "target": "block_code_generator_v1",
+      "weight": 0.8474,
+      "type": "excitatory",
+      "last_used": "2026-10-20",
+      "used_count": 0
+    },
+    {
+      "source": "block_quantum_generator_v1",
+      "target": "block_task_generator_v2",
+      "weight": 0.8945,
+      "type": "excitatory",
+      "last_used": "2026-10-20",
+      "used_count": 0
+    }
+  ],
+  "meta": {
+    "total": 131,
+    "last_updated": "2026-12-09"
+  }
+}

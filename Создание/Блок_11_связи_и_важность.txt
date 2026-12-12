@@ -1,0 +1,49 @@
+БЛОК 11. СВЯЗИ И ВАЖНОСТЬ ⭐
+КОНТЕЙНЕР: core
+ВЕРСИЯ: v0.11 «понимает ценность»
+АРТЕФАКТ: core/importance.py, core/links_manager.py
+
+ЦЕЛЬ: реализовать синапсы и формулу важности.
+
+ФОРМУЛА ВАЖНОСТИ:
+importance = 0.3*recency + 0.3*frequency + 0.2*emotional + 0.2*connectivity
+
+ГДЕ:
+- recency — экспоненциальное затухание от last_used.
+- frequency — нормированное число использований.
+- emotional — вес обратной связи (-1..+1).
+- connectivity — нормированное число связей блока.
+
+СВОЙСТВА СВЯЗИ:
+- source_block, target_block
+- weight (0.0–1.0)
+- last_used
+- type: excitatory / inhibitory
+
+ПРАВИЛА ОБУЧЕНИЯ СВЯЗЕЙ:
+- Активировалась → weight += 0.01.
+- Не использовалась N дней → weight *= 0.99.
+- weight < 0.1 → помечается «слабой», кандидат на удаление.
+
+ЭТАПЫ:
+1. Класс Link: source, target, weight, last_used, type.
+2. Класс LinksManager:
+   - add_link, strengthen, decay, prune.
+   - get_links(block_id).
+3. Функция calculate_importance(block) → float.
+4. Функция update_importance(block).
+5. Salience — временное усиление (модуль salience.py).
+6. Тесты: усиление, затухание, prune, importance.
+
+ПРОВЕРКА:
+- Связь усиливается при активации.
+- Через 100 «дней» симуляции слабая связь удаляется.
+- Важность корректно меняется по формуле.
+
+АРТЕФАКТЫ:
+- core/importance.py, core/links_manager.py, core/salience.py
+- links_history.json (версионирование связей)
+- tests/test_importance.py
+- Запись v0.11
+
+СЛЕДУЮЩИЙ БЛОК: 12 — Консолидация 4 фазы (consolidation). ⭐

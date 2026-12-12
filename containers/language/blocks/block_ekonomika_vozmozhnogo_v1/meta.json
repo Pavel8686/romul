@@ -1,0 +1,13 @@
+{
+  "id": "block_ekonomika_vozmozhnogo_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ekonomika_vozmozhnogo",
+  "source": "ekonomika_vozmozhnogo.pdf",
+  "topic": "finance",
+  "chunks": 386,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_язык_программирования_python_с_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Язык программирования Python -- Сузи Р_В_ -- 2006 -- Интернет-университет информационных технологий, Бином_ -- 110e89478670ba3fd4ed77c749b7371c -- Anna’s Archive",
+  "source": "Язык программирования Python -- Сузи Р_В_ -- 2006 -- Интернет-университет информационных технологий, Бином_ -- 110e89478670ba3fd4ed77c749b7371c -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 635,
+  "importance": 0.7,
+  "links": []
+}

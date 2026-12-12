@@ -1,0 +1,13 @@
+{
+  "id": "block_серегина_макроэкономика_1_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-31",
+  "version": "v1.1",
+  "description": "Знания из источника: Серегина.Макроэкономика-1",
+  "source": "Серегина.Макроэкономика-1.pdf",
+  "topic": "finance",
+  "chunks": 66,
+  "importance": 0.7,
+  "links": []
+}

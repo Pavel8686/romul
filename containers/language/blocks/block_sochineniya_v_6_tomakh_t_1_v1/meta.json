@@ -1,0 +1,13 @@
+{
+  "id": "block_sochineniya_v_6_tomakh_t_1_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: sochineniya_v_6_tomakh_t_1",
+  "source": "sochineniya_v_6_tomakh_t_1.pdf",
+  "topic": "finance",
+  "chunks": 2027,
+  "importance": 0.7,
+  "links": []
+}

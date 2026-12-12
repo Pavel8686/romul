@@ -1,0 +1,13 @@
+{
+  "id": "block_ehkonomicheskij_rost_v_stranah_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ehkonomicheskij_rost_v_stranah_vostoka_2",
+  "source": "ehkonomicheskij_rost_v_stranah_vostoka_2.pdf",
+  "topic": "finance",
+  "chunks": 686,
+  "importance": 0.7,
+  "links": []
+}

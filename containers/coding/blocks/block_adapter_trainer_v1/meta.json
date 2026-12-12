@@ -1,0 +1,20 @@
+{
+  "id": "block_adapter_trainer_v1",
+  "type": "skill_block",
+  "container": "coding",
+  "created": "2026-10-19",
+  "version": "v3.13",
+  "description": "Авто-обучение LoRA при 100+ chunks в категории",
+  "source": "scripts/adapter_trainer.py",
+  "api": ["train", "check_all", "stats", "_collect_data"],
+  "threshold": 100,
+  "trained": {
+    "coding": {"samples": 37, "loss": 5.0}
+  },
+  "importance": 0.95,
+  "links": [
+    {"to": "block_lora_trainer_v1", "reason": "запускает LoRA fine-tune"},
+    {"to": "block_vector_store_v1", "reason": "собирает данные"},
+    {"to": "block_auto_sorter_v1", "reason": "получает категории"}
+  ]
+}

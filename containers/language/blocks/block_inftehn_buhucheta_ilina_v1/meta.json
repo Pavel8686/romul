@@ -1,0 +1,13 @@
+{
+  "id": "block_inftehn_buhucheta_ilina_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: inftehn_buhucheta_ilina",
+  "source": "inftehn_buhucheta_ilina.pdf",
+  "topic": "finance",
+  "chunks": 1893,
+  "importance": 0.7,
+  "links": []
+}

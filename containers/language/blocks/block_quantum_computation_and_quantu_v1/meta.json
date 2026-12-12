@@ -1,0 +1,13 @@
+{
+  "id": "block_quantum_computation_and_quantu_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Quantum Computation and Quantum Information Simulation using -- SHINIL_ CHO -- IOP Publishing, Bristol [England] [Temple Circus, Temple -- Iop -- isbn13 9780750339612 -- 87f2f61d6568e24a8705e14f2b5215be -- Anna’s A",
+  "source": "Quantum Computation and Quantum Information Simulation using -- SHINIL_ CHO -- IOP Publishing, Bristol [England] [Temple Circus, Temple -- Iop -- isbn13 9780750339612 -- 87f2f61d6568e24a8705e14f2b5215be -- Anna’s A.pdf",
+  "topic": "coding",
+  "chunks": 219,
+  "importance": 0.7,
+  "links": []
+}

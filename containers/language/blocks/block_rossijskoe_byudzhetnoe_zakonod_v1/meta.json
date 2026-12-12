@@ -1,0 +1,13 @@
+{
+  "id": "block_rossijskoe_byudzhetnoe_zakonod_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: rossijskoe_byudzhetnoe_zakonodatelstvo",
+  "source": "rossijskoe_byudzhetnoe_zakonodatelstvo.pdf",
+  "topic": "finance",
+  "chunks": 277,
+  "importance": 0.7,
+  "links": []
+}

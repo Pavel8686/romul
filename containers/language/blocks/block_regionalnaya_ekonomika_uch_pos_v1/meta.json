@@ -1,0 +1,13 @@
+{
+  "id": "block_regionalnaya_ekonomika_uch_pos_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: regionalnaya_ekonomika_uch_pos",
+  "source": "regionalnaya_ekonomika_uch_pos.pdf",
+  "topic": "finance",
+  "chunks": 1135,
+  "importance": 0.7,
+  "links": []
+}

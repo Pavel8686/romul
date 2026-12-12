@@ -1,0 +1,13 @@
+{
+  "id": "block_prolivy_mira_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: prolivy_mira",
+  "source": "prolivy_mira.pdf",
+  "topic": "finance",
+  "chunks": 2591,
+  "importance": 0.7,
+  "links": []
+}

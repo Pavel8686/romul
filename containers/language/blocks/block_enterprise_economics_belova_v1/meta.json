@@ -1,0 +1,13 @@
+{
+  "id": "block_enterprise_economics_belova_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: enterprise_economics_belova",
+  "source": "enterprise_economics_belova.pdf",
+  "topic": "finance",
+  "chunks": 123,
+  "importance": 0.7,
+  "links": []
+}

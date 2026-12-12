@@ -1,0 +1,13 @@
+{
+  "id": "block_ehkon_rossii_potencial_strateg_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ehkon_rossii_potencial_strateg_razvitiya",
+  "source": "ehkon_rossii_potencial_strateg_razvitiya.pdf",
+  "topic": "finance",
+  "chunks": 858,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_esse_o_neformalnoy_ekonomike_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: esse_o_neformalnoy_ekonomike",
+  "source": "esse_o_neformalnoy_ekonomike.pdf",
+  "topic": "finance",
+  "chunks": 658,
+  "importance": 0.7,
+  "links": []
+}

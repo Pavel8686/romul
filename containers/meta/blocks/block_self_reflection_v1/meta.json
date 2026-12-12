@@ -1,0 +1,18 @@
+{
+  "id": "block_self_reflection_v1",
+  "type": "skill_block",
+  "container": "meta",
+  "created": "2026-10-19",
+  "version": "v3.6",
+  "description": "Саморефлексия: уверенность, полнота, согласованность, рекомендации",
+  "source": "scripts/self_reflection.py",
+  "api": ["reflect", "learn_from_feedback", "stats"],
+  "metrics": ["confidence_score", "completeness", "consistency", "quality_score"],
+  "avg_quality": 0.442,
+  "importance": 1.0,
+  "links": [
+    {"to": "block_vector_store_v1", "reason": "проверяет знания"},
+    {"to": "block_unknown_memory_v1", "reason": "добавляет ошибки"},
+    {"to": "block_rag_v1", "reason": "анализирует RAG-ответы"}
+  ]
+}

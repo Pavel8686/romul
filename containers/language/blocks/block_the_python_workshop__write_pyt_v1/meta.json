@@ -1,0 +1,13 @@
+{
+  "id": "block_the_python_workshop__write_pyt_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: The Python Workshop_ Write Python code to solve challenging -- Corey Wade, Mario Corchero Jimenez, Andrew Bird, Dr_ Lau -- 2, 2022 -- Packt -- isbn13 9781804610619 -- 83b59be0bd507a88a90bca056bbe8ed9 -- Anna’s Arch",
+  "source": "The Python Workshop_ Write Python code to solve challenging -- Corey Wade, Mario Corchero Jimenez, Andrew Bird, Dr_ Lau -- 2, 2022 -- Packt -- isbn13 9781804610619 -- 83b59be0bd507a88a90bca056bbe8ed9 -- Anna’s Arch.pdf",
+  "topic": "coding",
+  "chunks": 1216,
+  "importance": 0.7,
+  "links": []
+}

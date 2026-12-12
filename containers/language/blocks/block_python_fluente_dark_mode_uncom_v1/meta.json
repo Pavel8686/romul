@@ -1,0 +1,13 @@
+{
+  "id": "block_python_fluente_dark_mode_uncom_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Python Fluente (Dark Mode Uncompressed) -- Luciano Ramalho -- Mar 21, 2015 -- Novatec Editora -- isbn13 9788575224625 -- 9fd2dad9f7feebd62bb2a4d2d267a89a -- Anna’s Archive",
+  "source": "Python Fluente (Dark Mode Uncompressed) -- Luciano Ramalho -- Mar 21, 2015 -- Novatec Editora -- isbn13 9788575224625 -- 9fd2dad9f7feebd62bb2a4d2d267a89a -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 2132,
+  "importance": 0.7,
+  "links": []
+}

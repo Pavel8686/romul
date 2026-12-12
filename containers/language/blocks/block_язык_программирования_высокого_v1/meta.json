@@ -1,0 +1,13 @@
+{
+  "id": "block_язык_программирования_высокого_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Язык программирования высокого уровня Python_ Функции, -- Шелудько В_М_ -- 2017 -- ccb5820005e9d120589ede5d0437accd -- Anna’s Archive",
+  "source": "Язык программирования высокого уровня Python_ Функции, -- Шелудько В_М_ -- 2017 -- ccb5820005e9d120589ede5d0437accd -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1,
+  "importance": 0.7,
+  "links": []
+}

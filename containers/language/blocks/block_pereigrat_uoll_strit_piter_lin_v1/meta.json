@@ -1,0 +1,13 @@
+{
+  "id": "block_pereigrat_uoll_strit_piter_lin_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Pereigrat_Uoll-strit_Piter_Linch_Avt",
+  "source": "Pereigrat_Uoll-strit_Piter_Linch_Avt.pdf",
+  "topic": "finance",
+  "chunks": 953,
+  "importance": 0.7,
+  "links": []
+}

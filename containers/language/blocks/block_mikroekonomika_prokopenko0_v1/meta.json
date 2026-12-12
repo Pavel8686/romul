@@ -1,0 +1,13 @@
+{
+  "id": "block_mikroekonomika_prokopenko0_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: mikroekonomika_prokopenko0",
+  "source": "mikroekonomika_prokopenko0.pdf",
+  "topic": "finance",
+  "chunks": 412,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_hands_on_machine_learning_with_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Hands-On Machine Learning with Scikit-Learn, Keras, and -- Aurélien Géron -- 3, 2022 -- O'Reilly Media, Incorporated -- isbn13 9781098122478 -- cefcc52c3cd56f81f3df4fb7a51f0853 -- Anna’s Archive",
+  "source": "Hands-On Machine Learning with Scikit-Learn, Keras, and -- Aurélien Géron -- 3, 2022 -- O'Reilly Media, Incorporated -- isbn13 9781098122478 -- cefcc52c3cd56f81f3df4fb7a51f0853 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 2470,
+  "importance": 0.7,
+  "links": []
+}

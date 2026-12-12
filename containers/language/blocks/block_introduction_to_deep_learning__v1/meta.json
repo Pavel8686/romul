@@ -1,0 +1,13 @@
+{
+  "id": "block_introduction_to_deep_learning__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Introduction to Deep Learning and Neural Networks with -- Ahmed Fawzy Gad, Fatima Ezzahra Jarmouni -- Elsevier Ltd_, Amsterdam, 2020 -- Academic Press -- isbn13 9780323909334 -- 7cb7430374f31195cd5213ade532fcf7 -- ",
+  "source": "Introduction to Deep Learning and Neural Networks with -- Ahmed Fawzy Gad, Fatima Ezzahra Jarmouni -- Elsevier Ltd_, Amsterdam, 2020 -- Academic Press -- isbn13 9780323909334 -- 7cb7430374f31195cd5213ade532fcf7 -- .pdf",
+  "topic": "coding",
+  "chunks": 441,
+  "importance": 0.7,
+  "links": []
+}

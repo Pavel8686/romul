@@ -1,0 +1,13 @@
+{
+  "id": "block_selected_works_menger_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: selected_works_menger",
+  "source": "selected_works_menger.pdf",
+  "topic": "finance",
+  "chunks": 1791,
+  "importance": 0.7,
+  "links": []
+}

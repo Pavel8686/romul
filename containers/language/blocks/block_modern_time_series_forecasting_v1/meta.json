@@ -1,0 +1,13 @@
+{
+  "id": "block_modern_time_series_forecasting_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Modern Time Series Forecasting with Python _ Explore -- Manu Joseph -- 1st edition, Erscheinungsort nicht ermittelbar, 2022 -- Packt Publishing, -- isbn13 9781803232041 -- 5500e943871cba16edff225fbe2c0771 -- Anna’s",
+  "source": "Modern Time Series Forecasting with Python _ Explore -- Manu Joseph -- 1st edition, Erscheinungsort nicht ermittelbar, 2022 -- Packt Publishing, -- isbn13 9781803232041 -- 5500e943871cba16edff225fbe2c0771 -- Anna’s.pdf",
+  "topic": "coding",
+  "chunks": 1425,
+  "importance": 0.7,
+  "links": []
+}

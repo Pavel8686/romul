@@ -1,0 +1,13 @@
+{
+  "id": "block_стороженко_в_п_паруса_ускорени_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Стороженко В.П. - Паруса ускорения",
+  "source": "Стороженко В.П. - Паруса ускорения.pdf",
+  "topic": "finance",
+  "chunks": 400,
+  "importance": 0.7,
+  "links": []
+}

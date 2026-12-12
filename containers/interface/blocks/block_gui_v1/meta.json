@@ -1,0 +1,32 @@
+{
+  "id": "block_gui_v1",
+  "type": "skill_block",
+  "container": "interface",
+  "created": "2026-10-17",
+  "version": "v1.7",
+  "description": "GUI Romul на Gradio 6.x: визуальный чат, кнопки, Router + RAG",
+  "source": "scripts/gui.py",
+  "artifacts": [],
+  "api": ["build_ui", "RomulGUI.respond"],
+  "ui": {
+    "framework": "gradio",
+    "version": "6.30.0",
+    "port": 7860,
+    "features": [
+      "chat_with_history",
+      "messages_format",
+      "send_button",
+      "clear_button",
+      "stats_button",
+      "health_button",
+      "unknown_button",
+      "markdown_responses"
+    ]
+  },
+  "importance": 0.95,
+  "links": [
+    {"to": "block_cli_v1", "reason": "расширение интерфейса"},
+    {"to": "block_router_v1", "reason": "использует Router"},
+    {"to": "block_rag_v1", "reason": "использует RAG для ответов"}
+  ]
+}

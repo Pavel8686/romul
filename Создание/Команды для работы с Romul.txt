@@ -1,0 +1,28 @@
+ Команды для работы с Romul
+ 
+ Запустить длинные циклы для сбора market-данных:
+ & G:\Romul\romul-env\Scripts\python.exe -X utf8 G:\Romul\scripts\auto_learn_loop.py --cycles 20 --no-finance --no-coding --market-gen 3 --market-pop 4
+ 
+ Вариант 3: Обучить адаптер v2
+Пока данных мало (6 market-записей), но можно дождаться ~100 записей и обучить специализированный адаптер.
+
+# Запуск полного цикла (finance + coding + market)
+& G:\Romul\romul-env\Scripts\python.exe -X utf8 G:\Romul\scripts\auto_learn_loop.py --cycles 10 --sleep 60 --max-minutes 480
+
+# Только finance (макроэкономика)
+& G:\Romul\romul-env\Scripts\python.exe -X utf8 G:\Romul\scripts\auto_learn_loop.py --cycles 20 --no-coding --no-market --finance-gen 3 --finance-pop 6
+
+# Только coding (Python)
+& G:\Romul\romul-env\Scripts\python.exe -X utf8 G:\Romul\scripts\auto_learn_loop.py --cycles 20 --no-finance --no-market --coding-gen 3 --coding-pop 4
+
+# Только market (финансовые инструменты)
+& G:\Romul\romul-env\Scripts\python.exe -X utf8 G:\Romul\scripts\auto_learn_loop.py --cycles 20 --no-finance --no-coding --market-gen 3 --market-pop 4
+
+# Ночной цикл (запуск на 8 часов)
+& G:\Romul\romul-env\Scripts\python.exe -X utf8 G:\Romul\scripts\auto_learn_loop.py --cycles 50 --sleep 120 --max-minutes 480 --finance-gen 3 --finance-pop 6 --coding-gen 3 --coding-pop 4 --market-gen 2 --market-pop 3 *>&1 | Tee-Object -FilePath "G:\Romul\logs\night_evolution_$(Get-Date -Format yyyyMMdd_HHmm).log"
+
+# Запуск консолидации (объединение разрозненных знаний)
+& G:\Romul\romul-env\Scripts\python.exe -X utf8 G:\Romul\scripts\consolidator_v2.py
+
+# Консолидация с принудительным слиянием
+& G:\Romul\romul-env\Scripts\python.exe -X utf8 G:\Romul\scripts\consolidator_v2.py --force-merge

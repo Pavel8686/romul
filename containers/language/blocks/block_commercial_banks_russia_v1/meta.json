@@ -1,0 +1,13 @@
+{
+  "id": "block_commercial_banks_russia_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: commercial_banks_russia",
+  "source": "commercial_banks_russia.pdf",
+  "topic": "finance",
+  "chunks": 843,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_robert_m_kunst_introduction_to_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Robert_M_Kunst_Introduction_to_Macroeconomics",
+  "source": "Robert_M_Kunst_Introduction_to_Macroeconomics.pdf",
+  "topic": "finance",
+  "chunks": 173,
+  "importance": 0.7,
+  "links": []
+}

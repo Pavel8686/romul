@@ -1,0 +1,25 @@
+{
+  "id": "block_real_macro_data_v1",
+  "type": "skill_block",
+  "container": "finance",
+  "created": "2026-10-19",
+  "version": "v3.10",
+  "description": "Реальные макро-данные: ЦБ РФ ставка, инфляция, MOEX USD/RUB",
+  "source": "scripts/real_macro_loader.py",
+  "api": ["load_all", "load_cbr_rate", "load_cbr_inflation", "load_moex_usd", "get_data", "stats"],
+  "sources": {
+    "cbr_rate": "HTML-парсинг https://www.cbr.ru/hd_base/KeyRate/",
+    "cbr_inflation": "SOAP InflationXML https://www.cbr.ru/secinfo/secinfo.asmx",
+    "moex_usd": "MOEX ISS API"
+  },
+  "records": 51,
+  "date_range": ["2023-01-01", "2026-10-19"],
+  "with_rate": 51,
+  "with_inflation": 45,
+  "with_usd_rub": 1,
+  "importance": 1.0,
+  "links": [
+    {"to": "block_macro_model_v1", "reason": "источник данных для VAR"},
+    {"to": "block_market_data_v1", "reason": "дополняет рыночные данные"}
+  ]
+}

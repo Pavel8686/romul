@@ -1,0 +1,13 @@
+{
+  "id": "block_python__книга_рецептов__бизли__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python_ Книга рецептов_ -- Бизли Д_ -- 2013 -- a30680266bc595c3c90c071d976b4d29 -- Anna’s Archive",
+  "source": "Python_ Книга рецептов_ -- Бизли Д_ -- 2013 -- a30680266bc595c3c90c071d976b4d29 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1972,
+  "importance": 0.7,
+  "links": []
+}

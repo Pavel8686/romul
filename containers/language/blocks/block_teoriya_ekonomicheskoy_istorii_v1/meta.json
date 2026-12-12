@@ -1,0 +1,13 @@
+{
+  "id": "block_teoriya_ekonomicheskoy_istorii_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: teoriya_ekonomicheskoy_istorii",
+  "source": "teoriya_ekonomicheskoy_istorii.pdf",
+  "topic": "finance",
+  "chunks": 621,
+  "importance": 0.7,
+  "links": []
+}

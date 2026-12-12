@@ -1,0 +1,13 @@
+{
+  "id": "block_sem_instrumentov_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: sem_instrumentov",
+  "source": "sem_instrumentov.pdf",
+  "topic": "finance",
+  "chunks": 251,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,16 @@
+import sys
+sys.path.insert(0, '.')
+from scripts.chat import RomulChat
+c = RomulChat()
+print("=== /rag ===")
+c.handle_command("/rag")
+print("=== /rag hybrid off ===")
+c.handle_command("/rag hybrid off")
+print("=== /rag hybrid on ===")
+c.handle_command("/rag hybrid on")
+print("=== /rag alpha 0.5 ===")
+c.handle_command("/rag alpha 0.5")
+print("=== /bm25-rebuild ===")
+c.handle_command("/bm25-rebuild")
+print("=== /ask ===")
+c.handle_command("/ask Что такое RSI?")

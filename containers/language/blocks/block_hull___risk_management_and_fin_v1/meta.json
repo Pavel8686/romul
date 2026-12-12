@@ -1,0 +1,13 @@
+{
+  "id": "block_hull___risk_management_and_fin_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Hull_-_Risk_Management_and_Financial_Institutio",
+  "source": "Hull_-_Risk_Management_and_Financial_Institutio.pdf",
+  "topic": "finance",
+  "chunks": 2451,
+  "importance": 0.7,
+  "links": []
+}

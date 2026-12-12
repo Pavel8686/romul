@@ -1,0 +1,13 @@
+{
+  "id": "block_planirovanie_predpriyatiya_lya_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: planirovanie_predpriyatiya_lyasko",
+  "source": "planirovanie_predpriyatiya_lyasko.pdf",
+  "topic": "finance",
+  "chunks": 676,
+  "importance": 0.7,
+  "links": []
+}

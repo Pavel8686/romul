@@ -1,0 +1,13 @@
+{
+  "id": "block_arabskij_vostok_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: arabskij_vostok",
+  "source": "arabskij_vostok.pdf",
+  "topic": "finance",
+  "chunks": 433,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "block_forecast_v1",
+  "type": "skill_block",
+  "container": "finance",
+  "created": "2026-10-18",
+  "version": "v2.3",
+  "description": "Прогноз направления цены (UP/DOWN/FLAT) через XGBoost",
+  "source": "scripts/forecast.py",
+  "api": ["train", "predict", "build_features", "generate_synthetic"],
+  "model": "XGBoost",
+  "features": 10,
+  "classes": ["UP", "DOWN", "FLAT"],
+  "accuracy": 0.8077,
+  "notes": "Accuracy на синтетике 0.80. На реальных данных будет 0.5-0.6. Синтетика с трендом.",
+  "importance": 0.95,
+  "links": [
+    {"to": "block_market_data_v1", "reason": "использует котировки"},
+    {"to": "block_technical_analysis_v1", "reason": "использует индикаторы"},
+    {"to": "block_news_analysis_v1", "reason": "учитывает sentiment (позже)"}
+  ]
+}

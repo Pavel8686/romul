@@ -1,0 +1,13 @@
+{
+  "id": "block_python_все_в_одном_для_чайнико_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python все в одном для чайников, 3-е издание -- Джон Шовик, Алан Симпсон -- 3, 2026 -- Bombora -- isbn13 9785042015038 -- d545a44b583b4c651d03cc5c51b4e44c -- Anna’s Archive",
+  "source": "Python все в одном для чайников, 3-е издание -- Джон Шовик, Алан Симпсон -- 3, 2026 -- Bombora -- isbn13 9785042015038 -- d545a44b583b4c651d03cc5c51b4e44c -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1687,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_самое_полное_руководство_по_ра_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Самое полное руководство по разработке на Python в примерах -- Stack Overflow, GoalKicker_com -- Программирование от экспертов, 2024 -- Издательство -- isbn13 9785171602529 -- 97ca22c56e399eb39ec7b96eab4f332c -- An",
+  "source": "Самое полное руководство по разработке на Python в примерах -- Stack Overflow, GoalKicker_com -- Программирование от экспертов, 2024 -- Издательство -- isbn13 9785171602529 -- 97ca22c56e399eb39ec7b96eab4f332c -- An.pdf",
+  "topic": "coding",
+  "chunks": 14,
+  "importance": 0.7,
+  "links": []
+}

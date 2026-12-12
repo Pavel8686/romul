@@ -1,0 +1,277 @@
+# 📋 ПРОМТ ДЛЯ ПРОДОЛЖЕНИЯ РАБОТЫ НАД ROMUL (скопируй в новый чат)
+
+---
+
+## КОНТЕКСТ: Что такое Romul
+
+**Romul** — самообучающаяся ИИ-система на Python (`D:\Romul`), проект эволюционирует с v0.0 (2026-10-13) до v4.14 (сейчас 2026-11-03). Ведётся **«Журнал эволюции Romul»** (`romul_journal.md`) — все изменения фиксируются там.
+
+**Стек:**
+- Python 3.14, venv: `D:\Romul\romul-env\Scripts\python.exe`
+- ChromaDB 1.x (векторная БД), sentence-transformers (`paraphrase-multilingual-MiniLM-L12-v2`, 384 dim)
+- Qwen2.5-7B-Instruct (GGUF, 4.68 GB) — `/ask --llm`, `/generate-instruct`
+- rugpt3small (125M) — LoRA адаптеры (`coding`, `finance`)
+- Tesseract 5.4.0 + pytesseract + pdf2image + Poppler 25.07.0 — OCR
+- pypdf, gradio, pymorphy3, pytest
+
+**Структура:**
+- `D:\Romul\scripts\` — все скрипты (`chat.py`, `inbox_watcher.py`, `knowledge_reader.py`, `vector_store.py`, `adapter_trainer.py`, `auto_learning.py`, `ocr_scan_pdf.py` и др.)
+- `D:\Romul\data\inbox\` — книги (`books/`, `processed/`, `scans/`, `scans/processed/`, `read_books/`, `crash/`)
+- `D:\Romul\data\vector_db\` — ChromaDB
+- `D:\Romul\adapters\` — LoRA (`coding/`, `finance/`)
+- `D:\Romul\models\` — GGUF модели, чекпоинты
+- `D:\Romul\data\chat_history\` — сессии чата
+- `D:\Romul\romul_journal.md` — журнал (последняя запись V4.13)
+
+---
+
+## ЧТО СДЕЛАНО (краткая хронология последних сессий)
+
+### V4.11 — Singleton VectorStore
+**Проблема:** ChromaDB 1.x на Windows падает с `access violation` при >1 `PersistentClient` на одну БД. `chat.py` создаёт 15+ классов (RAG, InboxWatcher, KnowledgeMetrics, AdapterTrainer, ...), каждый — свой `VectorStore`.
+
+**Фикс:** monkey-patch `VectorStore.__init__` в `chat.py` (singleton `_VSTORE_SINGLETON`). Патч: `scripts/patch_chat_vstore_singleton.py`.
+
+### V4.12 — Батчи в `add_documents` + `crash_dir` + `get_all`
+**Проблема:** Rust-биндинги ChromaDB падают на больших `col.add` (BATCH=5000).
+
+**Фикс:**
+- `vector_store.add_documents` → батчи 500 + `try/except` (`patch_vector_store_batch_v2.py`);
+- `vector_store.get_all` → батчи 500 (`patch_vector_store_getall_batch.py`);
+- `inbox_watcher.crash_dir` → битые PDF в `crash/` (`patch_inbox_watcher_crash_dir_v3.py`).
+
+### V4.13 — Inbox-гигиена: `read_books`, `scans`, MAX_PATH, эмодзи
+**Фиксы:**
+- `read_books` — уже прочитанные книги → `data/inbox/read_books/` (`patch_inbox_read_books_v3.py`);
+- `_safe_dest` — обход MAX_PATH (`\\?\` + сокращение имён > 80 символов) в `read_books` (`patch_inbox_read_books_maxpath.py`);
+- `knowledge_reader.read_pdf` — `raise` только при `PdfReader` (битые PDF → `crash/`), сканы (0 текста) → `("", [])` (`patch_knowledge_reader_raise_v2.py`);
+- `_process_file` — пустой `text` (< 50) **ИЛИ** `ingest` вернул `None` (chunks 0) → `data/inbox/scans/` (`patch_inbox_scans_v3.py` + `patch_inbox_scans_v4.py`);
+- 13 эмодзи в `chat.py` → `[SAVE]`, `[WARN]`, `[FAIL]`, `[OK]` (`patch_chat_no_emoji_v2.py`) — фикс `UnicodeEncodeError` (cp1251).
+
+**Массовый scan:** цикл `/inbox scan --limit 10` × 100 итераций (~11 ч, свежий Rust HNSW каждые 10 книг). Результат:
+- `books/` — 981 → **0** (все обработаны);
+- `processed/` — 418 → **1119**;
+- `read_books/` — 5 → **104**;
+- `scans/` — 0 → **154**;
+- `crash/` — 1 → **2**.
+
+### V4.14 — OCR всех 154 сканов
+**Tesseract:** 5.4.0 + `rus`, `eng`, `chi_sim`, `chi_tra`, `osd` (5 языков). `where.exe tesseract` не находил, но `Test-Path "C:\Program Files\Tesseract-OCR\tesseract.exe"` → True (проблема была в `PATH`).
+
+**Poppler:** 25.07.0 (`C:\Users\Romul\AppData\Local\Microsoft\WinGet\Packages\oschwartz10612.Poppler_...\poppler-25.07.0\Library\bin`).
+
+**Скрипт:** `scripts/ocr_scan_pdf.py` (pytesseract + pdf2image, **батчи 50 страниц** — фикс `MemoryError`, явные пути `TESSERACT_CMD` + `POPPLER_PATH`).
+
+**Патчи:**
+- `patch_ocr_batch.py` (V4.14b) — батчи 50 страниц;
+- `patch_ocr_move_processed.py` (V4.14e) — после OCR PDF → `data/inbox/scans/processed/` (чтобы не читать повторно);
+- `move_processed_scans.py` (V4.14f) — ручное перемещение 10 обработанных PDF.
+
+**Результаты OCR:**
+- **15 CJK** (9 `chi_sim+eng`, 5 `chi_tra+eng`, 1 смешанный) — **~16 000** chunks;
+- **139 русских/английских** (`rus+eng`) — **~50 000+** chunks;
+- **`scans/`** → 0 PDF (все обработаны, в `scans/processed/`);
+- **`knowledge stats`:** было 533 691 coding / 404 911 finance, стало **~590 000 coding / ~420 000 finance / ~1 020 000 всего**.
+
+**Улучшенный regex** для батчей (finance раньше coding + английские ключевые слова: `macro`, `econom`, `financ`, `bank`, `trade`, `budget`, `ekonom` (латиница с k), `makro`, `micro`, `programming`, `keras`, `машинн`, `глубок`, `подкреплен`, `computer science`, `machine learning`, `pytorch`, `tensorflow` + русские `валют`, `курс`, `ставк`, `акци`, `облигац`, `капитал`, `деньг`, `кредит`, `налог`, `бюджет`, `статистик`, `цикл`, `микро`, `инвестиц`).
+
+---
+
+## 🎯 ГДЕ МЫ ОСТАНОВИЛИСЬ (ТЕКУЩАЯ ЗАДАЧА)
+
+### Проблема: 15 книг попали не в те коллекции
+
+**Пользователь сообщил:**
+- **9 книг должны быть в `finance`, но попали в `coding`/`general`:**
+  - `Makkonell_Ekonomix_1.pdf`
+  - `Makkonell_Ekonomix_2.pdf`
+  - `Makroekonomika_Agapova_Seregina.pdf`
+  - `Pindai_774_k_Mikroekonomika.pdf`
+  - `Аналитические методы принятия решений в институциональной -- Жуков К_Г_`
+  - `Исследование различий в темпах экономического роста -- Денисон Э_Ф_`
+  - `Конкурентоспособность России в 90-е годы -- Гельвановский М_И_`
+  - `Практикум по математической статистике_ Проверка гипотез -- Глебов В_И_`
+  - `Экономические циклы в промышленном производстве -- Жуков К_Г_`
+
+- **6 книг должны быть в `coding`, но попали в `finance`:**
+  - `Practical Programming_ An Introduction to Computer Science -- Paul Gries`
+  - `Principles of programming languages -- Bruce J_ MacLennan`
+  - `Programming Machine Learning_ Machine Learning Basics -- Kavishankar`
+  - `Библиотека Keras - инструмент глубокого обучения -- Антонио Джулли`
+  - `Мультиагентное обучение с подкреплением_ учебное пособие -- А_ Н_ Алфимцев`
+  - `Простой Pytрon просто с ноля -- Рик Гаско`
+
+### Причина ошибки
+Regex в PowerShell-цикле не учёл:
+1. **Латиницу с `k`** (`Ekonomix`, `Makroekonomika`, `Mikroekonomika`) — regex искал русские `экономик`/`макро`/`микро` или английские `econom`/`macro` (с `c`), но не `ekonom`/`makro`/`mikro` (с `k`);
+2. **Английские** `programming`, `computer science`, `machine learning` — regex искал русские `программ`/`разработ`;
+3. **`Keras`**, **`глубокое обучение`**, **`подкрепление`** — не в regex;
+4. **Порядок** — старый regex был coding раньше finance.
+
+### Что уже сделано для исправления
+
+1. **`scripts/move_wrong_collections.py`** — попытка переместить 15 книг через `reader.ingest`. **НО:** PDF — **сканы** (0 текста, `reader.ingest` FAIL), **скрипт удалил старые записи** (~16 000 chunks) **из** `general`/`coding`/`finance`, **но не восстановил** (нужен OCR).
+
+2. **`scripts/reocr_15_books.py`** — восстановление 15 книг через OCR. **Первая попытка FAIL:** `ModuleNotFoundError: No module named 'pytesseract'` — `subprocess.run(["python", ...])` запускал **системный** `python` (не `romul-env`).
+
+3. **`scripts/patch_reocr_venv.py`** (V4.14h2) — патч: `"python"` → `sys.executable` в `reocr_15_books.py`. **Применён ✅:**
+   ```
+   OK: reocr_15_books.py — sys.executable (V4.14h2)
+   ```
+   Проверка: `import sys` (строка 2) + `sys.executable` (строка 61) — **на месте.**
+
+### Что НЕ сделано (следующий шаг)
+
+**15 PDF найдены** в `D:\Romul\data\inbox\scans\processed\`:
+- `Makkonell_Ekonomix_1.pdf`
+- `Makkonell_Ekonomix_2.pdf`
+- `Makroekonomika_Agapova_Seregina.pdf`
+- `Pindai_774_k_Mikroekonomika.pdf`
+- `Аналитические методы принятия решений в институциональной -- Жуков К_Г_ -- 33e2f17af0a04583e32f06a3808c3ff2 -- Anna's Archive.pdf`
+- `Исследование различий в темпах экономического роста -- Денисон Э_Ф_ -- 9f0ee412cd8db4f69c8e024bfb0e7ab7 -- Anna's Archive.pdf`
+- `Конкурентоспособность России в 90-е годы -- Гельвановский М_И_ (рук_) -- 0031cb2ac902048a69f7d5da7ea4f960 -- Anna's Archive.pdf`
+- `Практикум по математической статистике_ Проверка гипотез с -- Глебов В_И_, Криволапов С_Я_ -- 01dc0d9d74329f977fb159ab2d02c3c6 -- Anna's Archive.pdf`
+- `Экономические циклы в промышленном производстве -- Жуков К_Г_ -- e0ded60c6835de6f13f966314d3cbb4a -- Anna's Archive.pdf`
+- `Practical Programming_ An Introduction to Computer Science -- Paul Gries; Jennifer Campbell; Jason Montojo -- The pragmatic programmers, 2nd -- isbn13 9781937785451 -- 900a83ad57e4bcd25389e2eb7d556199 -- Ann.pdf`
+- `Principles of programming languages _ design, evaluation, -- Bruce J_ MacLennan -- 2nd, 1995 -- Oxford University Press, USA -- isbn13 9780195105834 -- 6347be09d0daedca0216a7034d531663 -- Anna's Archive.pdf`
+- `Programming Machine Learning_ Machine Learning Basics -- Kavishankar -- 2024 -- Independently Published -- 113b40ee02366a49de40bcf2d99f7243 -- Anna's Archive.pdf`
+- `Библиотека Keras - инструмент глубокого обучения_ Реализация -- Антонио Джулли, Суджит Пал; пер_ с англ_ Слинкин А_ А -- 1, 2018 -- ДМК Пресс -- isbn13 9781787128422 -- 6f4028c1a764b4bfb3d78aa7da968901 -- Anna's Ar.pdf`
+- `Мультиагентное обучение с подкреплением_ учебное пособие -- А_ Н_ Алфимцев; Федеральное государственное бюджетное -- 1, 2021 -- Изд-во МГТУ им_ Н_ Э_ -- isbn13 9785703856161 -- aba57a6f58f20ccd041c0ddaa6630867 -- A.pdf`
+- `Простой Pytрon просто с ноля -- Рик Гаско -- 2019 -- СОЛОН-Пресс -- isbn13 9785913593344 -- 93a2f835407612bb81e6e0e671574bee -- Anna's Archive.pdf`
+
+**Следующий шаг:** **запустить** `reocr_15_books.py` (после патча V4.14h2):
+
+```powershell
+python -X utf8 .\scripts\reocr_15_books.py
+```
+
+**Ожидание** (~2–5 ч):
+- **9 книг** → `knowledge_finance` (Makkonell ×2, Makroekonomika, Pindai, Аналитические методы, Исследование различий, Конкурентоспособность, Практикум, Экономические циклы);
+- **6 книг** → `knowledge_coding` (Practical Programming, Principles of programming, Programming ML, Keras, Мультиагентное, Простой Python).
+
+**После** — `/knowledge stats` (ожидание: `coding: ~575 000`, `finance: ~430 000`, `Всего: ~995 000+`).
+
+---
+
+## 📊 ТЕКУЩИЕ МЕТРИКИ (на момент остановки)
+
+```
+knowledge stats:
+  Книг: 1118
+  Всего chunks: ~976 286 (после батча 10 + чистки)
+  coding: ~557 052 (после батча 10; должно стать ~575 000 после восстановления 6 книг)
+  finance: ~409 923 (после батча 10; должно стать ~430 000 после восстановления 9 книг)
+  general: ~5 273 (после чистки 3 записей без source)
+  medicine: 1
+
+scans/: 0 PDF (все 154 обработаны, в scans/processed/)
+scans/processed/: 154 PDF (архив)
+books/: 0
+read_books/: 104
+crash/: 2
+
+LoRA:
+  coding: 533 691 chunks (loss 5.97) — устарела (нужен train)
+  finance: 404 911 chunks (loss 6.41) — устарела (нужен train)
+```
+
+**`/adapters check --dry-run`** (ожидание):
+```
+LoRA finance: 404911 → ~430000 (+~25000), 🔄 переобучить
+LoRA coding: 533691 → ~575000 (+~41000), 🔄 переобучить
+```
+
+**После восстановления 15 книг** — нужен **train** (`/adapters train coding` + `/adapters train finance`, ~800 сек × 2).
+
+---
+
+## 🔧 КЛЮЧЕВЫЕ ФАЙЛЫ (на что смотреть)
+
+### `scripts/ocr_scan_pdf.py` (V4.14e)
+```python
+TESSERACT_CMD = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+POPPLER_PATH = r"C:\Users\Romul\AppData\Local\Microsoft\WinGet\Packages\oschwartz10612.Poppler_Microsoft.Winget.Source_8wekyb3d8bbwe\poppler-25.07.0\Library\bin"
+# Батчи по 50 страниц, PDF → scans/processed/ после OCR
+```
+
+### `scripts/reocr_15_books.py` (V4.14h2)
+```python
+import sys
+import subprocess
+# ...
+result = subprocess.run(
+    [sys.executable, "-X", "utf8", "scripts/ocr_scan_pdf.py", str(pdf), coll, "rus+eng"],
+    capture_output=True, text=True, encoding="utf-8", errors="replace",
+)
+```
+
+### `scripts/move_wrong_collections.py`
+**Уже запущен** — удалил старые записи (16 000 chunks), но не восстановил (PDF — сканы). **Не запускать повторно** (только удалит).
+
+### `scripts/chat.py`
+- `run()` → `_save_history()` → `[SAVE]` (эмодзи убраны);
+- `handle_command` → `/adapters train|check|stats`, `/inbox scan`, `/knowledge stats`;
+- Singleton `VectorStore` (V4.11).
+
+### `scripts/inbox_watcher.py`
+- `_process_file` → `crash_dir` (битые PDF), `scans/` (пустой text + ingest None), `read_books/` (уже прочитанные, `_safe_dest` обход MAX_PATH);
+- `find_new()` → MD5 + title + name (V4.10).
+
+---
+
+## ⚠️ ВАЖНЫЕ УРОКИ (не повторять ошибки)
+
+1. **`subprocess.run(["python", ...])`** — запускает **системный** Python. **Всегда** `sys.executable` (или `D:\Romul\romul-env\Scripts\python.exe`).
+2. **`_ocr_scan_pdf.py`** без перемещения PDF → повторный OCR тех же файлов (**дубли** в ChromaDB).
+3. **`reader.ingest`** не работает для **сканов** (0 текста) — нужен **OCR** (`ocr_scan_pdf.py`).
+4. **Порядок regex** — finance **раньше** coding (иначе `python` в `Econometric Python` перебивает finance).
+5. **Латиница** — `ekonom`/`makro`/`mikro` (с `k`), `programming`, `computer science`, `machine learning` — не русские аналоги.
+6. **PowerShell `\u`** в regex **не работает** (для CJK — через Python).
+7. **`Get-Content`** без `-Encoding UTF8` портит UTF-8 (кракозябры) — использовать `-Encoding UTF8` или Python.
+8. **`pk_compile`** проверяет синтаксис, но **не имена** (`NameError` — только runtime).
+9. **`read_text(encoding="utf-8", errors="replace")`** — для файлов с кракозябрами (cp1251).
+10. **`patch_*.py`** — писать **идемпотентно** (SKIP, если уже есть), **проверять маркеры** (`Select-String`), **бэкапы** (`Copy-Item *.bak`).
+
+---
+
+## 🚀 ПРОДОЛЖЕНИЕ (прямо сейчас)
+
+```powershell
+# 1. Проверить, что окружение = romul-env
+python -c "import sys; print(sys.executable)"  # → D:\Romul\romul-env\Scripts\python.exe
+
+# 2. Запустить восстановление 15 книг (~2–5 ч)
+python -X utf8 .\scripts\reocr_15_books.py
+
+# 3. После — проверить метрики
+python -X utf8 scripts\chat.py
+# > /knowledge stats
+# > /adapters check --dry-run
+# > /quit
+
+# 4. Если LoRA 🔄 — train
+# > /adapters train coding
+# > /adapters train finance
+# > /quit
+```
+
+**Ожидание после восстановления:**
+- `coding: ~575 000` (+~18 000 от 6 книг);
+- `finance: ~430 000` (+~20 000 от 9 книг);
+- `Всего: ~995 000+`.
+
+**После train:**
+- LoRA coding: loss ~5.9, 575k chunks;
+- LoRA finance: loss ~6.4, 430k chunks.
+
+**Финальная цель:** Romul с ~1 000 000 chunks, актуальными LoRA, возможностями `/ask`, `/ask --llm`, `/code`, `/generate-instruct`, RAG по 1118+ книгам.
+
+---
+
+## 📝 ЧТО СООБЩИТЬ В НОВОМ ЧАТЕ
+
+**Скопируй этот промт целиком** и напиши:
+
+> «Продолжаем работу над Romul. Вот контекст: [вставить промт]. Мы остановились на: `reocr_15_books.py` пропатчен (`sys.executable`), 15 PDF найдены в `scans/processed/`. Нужно запустить `python -X utf8 .\scripts\reocr_15_books.py` и проверить результат. Пожалуйста, напомни план и проверь, что всё готово к запуску.»
+
+Новый чат прочитает контекст, проверит состояние (файлы, метрики) и продолжит с шага «запустить `reocr_15_books.py`».

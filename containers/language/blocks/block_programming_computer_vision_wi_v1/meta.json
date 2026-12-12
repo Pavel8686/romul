@@ -1,0 +1,13 @@
+{
+  "id": "block_programming_computer_vision_wi_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Programming Computer Vision with Python _ Tools and -- Solem, Jan Erik -- 1st edition, 2012 -- Reilly - O'Reilly Media -- isbn13 9781449316549 -- 26077ea2d7463f76c34e3d02435aa70f -- Anna’s Archive",
+  "source": "Programming Computer Vision with Python _ Tools and -- Solem, Jan Erik -- 1st edition, 2012 -- Reilly - O'Reilly Media -- isbn13 9781449316549 -- 26077ea2d7463f76c34e3d02435aa70f -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 589,
+  "importance": 0.7,
+  "links": []
+}

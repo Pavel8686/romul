@@ -1,0 +1,13 @@
+{
+  "id": "block_the_quick_expert_s_guide_to__c_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: The Quick Expert's Guide To_ Computing & Programming -- Shahneila Saeed -- Quick expert's guide, 23, London, 2015 -- Wayland (Publishers) Ltd -- isbn13 9780750292788 -- 1c797b1e4b98ca895239acbebde2d523 -- Anna’s Ar",
+  "source": "The Quick Expert's Guide To_ Computing & Programming -- Shahneila Saeed -- Quick expert's guide, 23, London, 2015 -- Wayland (Publishers) Ltd -- isbn13 9780750292788 -- 1c797b1e4b98ca895239acbebde2d523 -- Anna’s Ar.pdf",
+  "topic": "coding",
+  "chunks": 233,
+  "importance": 0.7,
+  "links": []
+}

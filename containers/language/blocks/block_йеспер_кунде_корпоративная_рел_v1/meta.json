@@ -1,0 +1,13 @@
+{
+  "id": "block_йеспер_кунде_корпоративная_рел_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Йеспер Кунде - Корпоративная религия - 2004",
+  "source": "Йеспер Кунде - Корпоративная религия - 2004.pdf",
+  "topic": "finance",
+  "chunks": 545,
+  "importance": 0.7,
+  "links": []
+}

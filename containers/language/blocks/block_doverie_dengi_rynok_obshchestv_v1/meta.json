@@ -1,0 +1,13 @@
+{
+  "id": "block_doverie_dengi_rynok_obshchestv_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: doverie_dengi_rynok_obshchestvo",
+  "source": "doverie_dengi_rynok_obshchestvo.pdf",
+  "topic": "finance",
+  "chunks": 132,
+  "importance": 0.7,
+  "links": []
+}

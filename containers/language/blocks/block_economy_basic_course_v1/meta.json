@@ -1,0 +1,13 @@
+{
+  "id": "block_economy_basic_course_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: economy_basic_course",
+  "source": "economy_basic_course.pdf",
+  "topic": "finance",
+  "chunks": 1031,
+  "importance": 0.7,
+  "links": []
+}

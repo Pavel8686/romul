@@ -1,0 +1,13 @@
+{
+  "id": "block_kembridz_ekon_istor_evr_nov_no_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: kembridz_ekon_istor_evr_nov_noviesh_vr_1",
+  "source": "kembridz_ekon_istor_evr_nov_noviesh_vr_1.pdf",
+  "topic": "finance",
+  "chunks": 1393,
+  "importance": 0.7,
+  "links": []
+}

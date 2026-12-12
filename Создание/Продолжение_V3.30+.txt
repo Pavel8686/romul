@@ -1,0 +1,375 @@
+📋 ПРОМТ ДЛЯ ПРОДОЛЖЕНИЯ РАЗРАБОТКИ ROMUL — v3.29 (закрыт) → v3.30+
+🔑 БЛОК 1: ГДЕ МЫ НАХОДИМСЯ (контекст для себя)
+Дата: 2026-10-24
+Версия ядра: v3.18 (student)
+Версия проекта: v3.29 (закрыт)
+Журнал: romul_journal.md — 2519 строк
+Регрессия: tests/regression_v3.28.py — 36/36 passed
+
+Что сделано в v3.19–v3.29 (последние блоки)
+Блок	Что	Чекпоинт
+v3.19	Quantum в Self-Learning	models/v3.19/
+v3.20	История диалога в RAG	models/v3.20/
+v3.21	SQLite events (EventsDB, 4 события)	models/v3.21/
+v3.22	Авто-переобучение LoRA	models/v3.22/
+v3.23	Миграция БД, /events add, /macro explain, scheduler daemon	models/v3.23.1/–v3.23.4/
+v3.24.1	Реальные данные MOEX (508 записей)	models/v3.24.1/
+v3.24.2	Гибридный RAG (BM25 + cosine, 0.7/0.3)	models/v3.24.2a/b/
+v3.24.3	/bm25-rebuild, /rag hybrid on|off, /rag alpha	models/v3.24.3/
+v3.25.1	Confidence 2.0 (base * source * freshness * support)	models/v3.25.1/
+v3.25.1b	Фикс min_chunks — relevant = distance < 0.4	models/v3.25.1b/
+v3.25.2	SelfReflection 2.0 (4 критерия)	models/v3.25.2/
+v3.25.2b	Фикс пунктуации (re.findall(r'\w+'))	models/v3.25.2b/
+v3.25.3	/reflect в чате (4 критерия)	models/v3.25.3/
+v3.26.1	KG 2.0 (spaCy + регулярки, 1141 узел, 14819 рёбер)	models/v3.26.1/
+v3.26.2	Goal-Setting (GoalManager, /goals, check_goals 86400)	models/v3.26.2/
+v3.26.3	check_daily при старте + /goals check	models/v3.26.3/
+v3.27.1	Creative Discovery (5 гипотез)	models/v3.27.1/
+v3.27.2	Temporal Knowledge 2.0 (events_timeline, temporal_graph 9 узлов, causal_timeline, impact_chain)	models/v3.27.2/
+v3.28.1	Регрессия 36/36	models/v3.28.1/
+v3.28.2	HealthMonitor 2.0 (RAG speed, BM25 cache, vstore 54516 чанков)	models/v3.28.2/
+v3.28.3	docs (architecture.md 3671, containers.md 1626, README.md 2801)	models/v3.28.3/
+V3.28 fixes	unknown_memory (add в level_1, 26 файлов перемещены), retrospection (порог 0.3, пропуск Task:/smalltalk), code_generator (+9 шаблонов)	models/v3.28.3/fixes/
+v3.29	retry_unknown() — 14/14 задач кодинга через CodeGenerator	models/v3.29/ (chat.py 47 408, self_learning.py 14 273)
+Текущее состояние данных
+Компонент	Значение
+Контейнеры	12 зарегистрированных + 5 папок = 17
+Блоки	65
+Связи	131
+Capabilities	221
+VectorStore	12 коллекций, 54 516+ чанков (finance 41 816, coding 23 764 — вырос после ingest книг)
+KG	1141 узел, 14819 рёбер (2.2 MB JSON)
+EventsDB	4 события (rate_hike, sanctions×2, oil_shock)
+prices	514 записей (508 moex + 6 cbr)
+unknown	11 pending (smalltalk, мусор, 2 сложные) + 15 resolved
+LoRA	2 адаптера: finance (loss 6.95), python (loss 7.18)
+goals.json	1 цель
+Известные TODO
+causal_timeline — фильтр по корню (ставк вместо ставка).
+
+impact_chain — события без mentions → 1 узел.
+
+Лемматизация BM25 (pymorphy3 уже установлен) — _tokenize без лемм.
+
+Переиндексация book_ta_v1 — MACD нет чанка.
+
+relevance_threshold — вынести в __init__ (сейчас жёстко 0.4).
+
+influences (англ.) — перевести в влияет в create_creative_hypotheses.
+
+password_issues, paginate_feed — шаблоны есть, но не решены (retry_unknown их не берёт? — проверить).
+
+/unknown discard — команда очистки мусора (TODO).
+
+КРИТИЧЕСКИЕ УРОКИ (не повторять)
+Python-скрипты склейки (_merge_*.py) — надёжнее PowerShell ArrayList.AddRange.
+
+Guard'ы на длину + ключевые строки — обязательны.
+
+Бэкап перед склейкой — Copy-Item.
+
+Measure-Object -Line врёт — (Get-Content).Length.
+
+notepad — не для Python (here-string, BOM).
+
+elif после else — SyntaxError.
+
+Backtick-переносы в PowerShell 5.x — ломаются.
+
+@'...'@ — иногда обрезается (Python-скрипт надёжнее).
+
+if __name__ — при вставке методов проверять, что status_end до if __name__ (иначе метод попадёт в if __name__, а не в класс).
+
+find('}') — обрезает на f"..." — искать с учётом строк.
+
+Что дальше (v3.30+)
+План A → B → C → D:
+
+Шаг	Что	Сложность	Время
+A	/unknown discard + retry_unknown() сложные (password_issues, paginate_feed)	Легко	30 мин
+B	Лемматизация BM25 (pymorphy3)	Средне	1 час
+C	Переиндексация book_ta_v1 (MACD)	Средне	1 час
+D	Новые книги (Python + финансы)	Долго	5–10 часов
+Рекомендация: A → B → C → D (по порядку).
+
+📚 БЛОК 2: КНИГИ ДЛЯ PYTHON (без RL)
+P0 — обязательные (15 книг)
+#	Книга	Зачем
+1	Python. Полное руководство (2022)	Фундамент языка
+2	Изучаем Python (2020)	Глубоко, Mark Lutz
+3	Python Cookbook	Рецепты — идеально для RAG
+4	Автоматизация рутинных задач с помощью Python (2016)	Практика (файлы, regex, web)
+5	Python и анализ данных	Pandas, NumPy — ядро DS
+6	Python и машинное обучение	scikit-learn
+7	Глубокое обучение на Python (2023)	Keras, TF
+8	Основы Python для Data Science (2023)	DS современный
+9	Обработка естественного языка. Python и Spacy на практике	spaCy — прямо для Romul
+10	Алгоритмы (любая)	Фундамент
+11	Алгоритмы Data Science и их практическая реализация на Python (2022)	DS алгоритмы
+12	Python. Исчерпывающее руководство (2023)	Исчерпывающее
+13	Чистый Python	Паттерны, best practices
+14	Автостопом по Python	Обзор экосистемы
+15	Python для сложных задач	Продвинутые задачи
+НЕ брать (RL — не для Python):
+
+Алгоритмы обучения с подкреплением на Python (2020)
+
+Глубокое обучение с подкреплением на Python (2019)
+
+Глубокое обучение с подкреплением теория и практика (2022)
+
+Куда сохранять
+text
+data/inbox/books/python/
+├── python_full_guide_2022.pdf
+├── learning_python_2020.pdf
+├── python_cookbook.pdf
+├── automate_boring_stuff.pdf
+├── python_data_analysis.pdf
+├── python_machine_learning.pdf
+├── deep_learning_python_2023.pdf
+├── python_data_science_2023.pdf
+├── nlp_spacy.pdf
+├── algorithms.pdf
+├── ds_algorithms_2022.pdf
+├── python_comprehensive_2023.pdf
+├── clean_python.pdf
+├── hitchhiker_python.pdf
+└── python_complex_tasks.pdf
+Как запустить ingest
+powershell
+python scripts\chat.py
+> /inbox scan
+> /knowledge stats
+> /adapters train coding
+⚠️ CPU: LoRA — 30+ мин на категорию.
+
+💰 БЛОК 3: КНИГИ ДЛЯ МАКРОЭКОНОМИЧЕСКОЙ МОДЕЛИ (с RL)
+P0 — обязательные (6 книг)
+#	Книга	Зачем
+1	Технический анализ (продвинутый)	RSI, MACD, Bollinger, ATR — базовые
+2	Макроэкономика (учебник, например, Мэнкью)	ВВП, инфляция, ставка, безработица
+3	Инвестиции (Боди, Кейн, Маркус)	Портфель, риски, диверсификация
+4	Финансовые рынки (MOEX, ЦБ РФ)	Реальные данные
+5	Алгоритмы обучения с подкреплением на Python (2020)	RL — для адаптивного помощника
+6	Глубокое обучение с подкреплением на Python (2019)	Deep RL (DQN, PPO, A2C)
+P1 — дополнительные (4 книги)
+#	Книга	Зачем
+7	Глубокое обучение с подкреплением теория и практика (2022)	RL — теория
+8	Байесовский анализ на Python	Байес — для макро-прогнозов
+9	Вероятностное программирование на Python (2019)	PyMC3 — для макро
+10	Python для программирования криптовалют	Крипто — ниша (если нужно)
+Куда сохранять
+text
+data/inbox/books/finance/
+├── technical_analysis_advanced.pdf
+├── macroeconomics.pdf
+├── investments.pdf
+├── financial_markets.pdf
+├── rl_algorithms_python_2020.pdf
+├── deep_rl_python_2019.pdf
+├── deep_rl_theory_2022.pdf
+├── bayesian_analysis.pdf
+├── probabilistic_programming.pdf
+└── crypto_python.pdf
+Как запустить ingest
+powershell
+python scripts\chat.py
+> /inbox scan
+> /knowledge stats
+> /adapters train finance
+🎯 БЛОК 4: АДАПТИВНЫЙ ПОМОЩНИК С RL (макроэкономика)
+Что это
+Адаптивный финансовый советник на основе обучения с подкреплением:
+
+Агент — RL-модель (DQN или PPO).
+
+Среда — история prices (508 записей MOEX) + EventsDB (4 события).
+
+Действия — BUY/SELL/HOLD.
+
+Награда — прибыль с учётом риска (Sharpe ratio, max drawdown).
+
+Что нужно
+Данные — расширить prices до 3–5 лет (сейчас 1 год).
+
+Среда — TradingEnv (gym-like API):
+
+reset() → начальное состояние.
+
+step(action) → (state, reward, done).
+
+state — цены, индикаторы (RSI, MACD), события.
+
+Агент — DQN / PPO (PyTorch).
+
+Обучение — 1000+ эпизодов (CPU — медленно, GPU — быстро).
+
+Интеграция — FinancialAdvisor использует RL-агента (вместо правил).
+
+Книги для RL
+Алгоритмы обучения с подкреплением на Python (2020) — базовые (Q-learning, SARSA).
+
+Глубокое обучение с подкреплением на Python (2019) — DQN, DDPG.
+
+Глубокое обучение с подкреплением теория и практика (2022) — PPO, A2C.
+
+Что НЕ нужно для Python (без RL)
+Для Python RL не разрабатываем — только CodeGenerator (шаблоны + LLM) + SelfLearningLoop (supervised).
+
+💡 БЛОК 5: РЕКОМЕНДАЦИИ ПО УЛУЧШЕНИЮ ROMUL (Python + Финансы)
+Python (кодинг)
+#	Рекомендация	Эффект	Сложность
+1	Лемматизация BM25 (pymorphy3)	ставка = ставки = ставку	Средне
+2	retry_unknown() — сложные (password_issues, paginate_feed)	+2 resolved	Легко
+3	/unknown discard — очистка мусора	Чистота	Легко
+4	Больше шаблонов в CodeGenerator (сортировка, поиск, рекурсия)	+5 задач	Легко
+5	retry_unknown() — use_llm=True (если шаблон не найден)	Больше resolved	Средне
+6	LoRA на книгах P0 (15 книг Python)	LLM лучше генерирует	Долго (CPU)
+7	/learn retry-unknown — команда в чате	Удобство	Легко (уже есть)
+8	TestGenerator — больше тестов (граничные случаи)	Качество	Средне
+9	CodeDebugger — больше safe_builtins (math, re)	Больше кода	Легко
+10	ProjectBuilder — больше типов проектов	Гибкость	Средне
+Финансы (макро)
+#	Рекомендация	Эффект	Сложность
+1	Расширить prices до 3–5 лет	Больше данных для RL	Средне (MOEX API)
+2	book_ta_v1 переиндексация (MACD)	MACD находится	Средне
+3	causal_timeline — фильтр по корню	Timeline с событиями	Легко
+4	impact_chain — связи событий с KG	Цепочки влияний	Средне
+5	RL-агент (DQN/PPO) для FinancialAdvisor	Адаптивный советник	Долго (GPU)
+6	TradingEnv (gym-like)	Среда для RL	Средне
+7	Больше событий в EventsDB (сейчас 4)	Больше контекста	Легко
+8	MacroModel — VAR на реальных данных (сейчас R² 0.89 на синтетике)	Реальные прогнозы	Средне
+9	/macro explain — интерпретация причин (сейчас только события)	Каузальность	Средне
+10	Книги по финансам (6 P0 + 4 P1)	+знания	Долго (CPU)
+Общие
+#	Рекомендация	Эффект	Сложность
+1	GPU (v4.0) — AMP, gradient checkpointing	LoRA ×10–50 быстрее	Ждём GPU
+2	Instruct-LLM (Saiga/Mistral-7B)	Лучше генерация	GPU
+3	Multi-modal (Whisper + CLIP + TTS)	Голос, картинки	GPU
+4	Distributed (DP/DDP)	Масштаб	GPU
+5	int8/ONNX/TensorRT	Быстрее inference	GPU
+🎮 БЛОК 6: ВСЕ КОМАНДЫ ROMUL (для работы с макро и Python)
+Общие команды
+Команда	Что
+/help	Список всех команд
+/version	Версия Romul
+/stats	Сводка (контейнеры, блоки, связи)
+/containers	Список контейнеров
+/blocks <container>	Блоки контейнера
+/memory	Статистика памяти (working, episodic, semantic, procedural)
+/memory add <текст>	Добавить в working
+/memory search <текст>	Поиск
+/consolidate	Цикл консолидации
+/salience	Топ salience
+/route <тип>	Куда маршрутизируется сигнал
+/quit	Выход
+RAG и ответы
+Команда	Что
+/ask <вопрос>	RAG-ответ (hybrid BM25+cosine, confidence 2.0)
+/rag	Статус гибридного поиска (use_hybrid, alpha, BM25 кэш)
+/rag hybrid on|off	Включить/выключить гибрид
+/rag alpha <0.0-1.0>	Вес cosine (BM25 = 1-alpha)
+/bm25-rebuild	Сброс кэша BM25
+/history	История текущей сессии (deque maxlen=6)
+/history-clear	Очистить историю
+Python (кодинг)
+Команда	Что
+/learn start [difficulty] [n]	Self-Learning (8 уровней: basic → quantum)
+/learn stop	Остановить Self-Learning
+/learn retry-unknown [limit]	v3.29: решает задачи из unknown через CodeGenerator
+/generate <старт>	Сгенерировать текст (посимвольный, v0.7)
+/generate-bpe <старт>	Сгенерировать текст (BPE, v1.8)
+/generate-llm <старт>	Сгенерировать текст (rugpt3small)
+/adapters train [cat]	LoRA-адаптер (finance / coding)
+/adapters check [--dry-run]	Проверить пороги (delta >= 100)
+/adapters stats	Статистика адаптеров
+/improve start|stop [n]	Self-Improvement Loop
+/code <задача>	НЕТ — используйте /learn или /ask
+Финансы (макро)
+Команда	Что
+/events list [N]	Последние N событий (EventsDB)
+/events explain <id>	Объяснить событие
+/events stats	Статистика событий
+/events summary <from> <to>	Impact за период
+/events add <date> <type> "<desc>" <impact>	v3.23.2: добавить событие
+/macro explain <field> <from> <to>	v3.23.2: каузальный отчёт (gdp, inflation, rate, usd_rub)
+/temporal timeline <topic>	Временная линия по теме
+/temporal compare <topic> <d1> <d2>	Сравнение знаний на две даты
+/temporal events <start> <end>	v3.27.2: timeline событий
+/temporal causal <topic>	v3.27.2: creative гипотезы + события
+/temporal graph	v3.27.2: граф событий (9 узлов, 6 рёбер)
+/discover <тема>	Scientific Discovery (regular + creative)
+/graph	Статистика Knowledge Graph
+/graph path <from> <to>	Путь в графе
+/graph neighbors <node>	Соседи узла
+SelfReflection и Goals
+Команда	Что
+/reflect <вопрос>	SelfReflection 2.0 (4 критерия: relevance, completeness, accuracy, style)
+/reflection stats	Статистика рефлексий
+/goals	Список целей
+/goals add <text> [--deadline YYYY-MM-DD]	Добавить цель
+/goals progress <id> <0..1>	Обновить прогресс
+/goals check	v3.26.3: проверка просроченных
+/goals stats	Статистика целей
+Knowledge и Inbox
+Команда	Что
+/knowledge stats	Метрики знаний
+/knowledge details <категория>	Детали по категории
+/inbox scan	Обработка data/inbox/ (auto_learn)
+/inbox scan --retrain	v3.22: scan + check_all(force=True)
+/inbox stats	Статистика inbox
+/unknown	Показать unknown-записи (11 pending + 15 resolved)
+/retrospect	Переосмыслить unknown (RAG, порог 0.3, пропуск Task:/smalltalk)
+/force-learn	Forced Learning (тест)
+/feedback good|bad|fix <т>	Обратная связь
+Router и события
+Команда	Что
+/route <тип>	Куда маршрутизируется сигнал
+/route-test <текст>	Проверить Router (keyword + embedding)
+Daemon и scheduler
+Команда	Что
+/daemon	Список задач scheduler (inbox_scan 300s, check_goals 86400s)
+--daemon	Фоновый режим (inbox scan каждые 5 мин)
+--lora-auto	После scan → check_all(force=False)
+🚀 БЛОК 7: ЧТО ДЕЛАТЬ ДАЛЬШЕ (v3.30+)
+План A → B → C → D
+Шаг	Что	Команды	Сложность
+A	/unknown discard + retry_unknown() сложные	/unknown → /learn retry-unknown	Легко
+B	Лемматизация BM25 (pymorphy3)	/bm25-rebuild → /ask	Средне
+C	Переиндексация book_ta_v1 (MACD)	/inbox scan → /ask Что такое MACD?	Средне
+D	Новые книги (Python + финансы)	/inbox scan → /adapters train	Долго
+После D — RL-помощник (v3.31+)
+Расширить prices до 3–5 лет (MOEX API).
+
+TradingEnv — gym-like среда (prices + events + indicators).
+
+DQN/PPO — RL-агент (PyTorch).
+
+Интеграция — FinancialAdvisor использует RL-агента.
+
+Обучение — 1000+ эпизодов (GPU — быстро, CPU — медленно).
+
+После RL — v4.0 (GPU)
+AMP, gradient checkpointing, benchmark ×10–50.
+
+LoRA на 1000+ текстах (loss < 1.0).
+
+Instruct-LLM (Saiga/Mistral-7B).
+
+Multi-modal (Whisper + CLIP + TTS).
+
+Distributed (DP/DDP).
+
+int8/ONNX/TensorRT.
+
+✅ ИТОГ
+v3.29 закрыт. 14 задач кодинга решены. Журнал 2519 строк.
+
+Дальше: A → B → C → D (очистка, лемматизация, MACD, книги). Потом RL-помощник (адаптивный финансовый советник). Потом GPU (v4.0).
+
+Книги для Python: 15 P0 (без RL). Для макро: 6 P0 (с RL). Папки: data/inbox/books/python/ и data/inbox/books/finance/.
+
+Команды: /ask, /learn, /adapters, /inbox, /macro, /events, /temporal, /discover, /goals, /reflect, /rag, /bm25-rebuild.
+
+Начнём с A? 🚀

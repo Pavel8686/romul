@@ -1,0 +1,13 @@
+{
+  "id": "block_25daa4668a536a4e1c8b3a2d842bf5_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-22",
+  "version": "v1.1",
+  "description": "Знания из источника: 25daa4668a536a4e1c8b3a2d842bf56d",
+  "source": "25daa4668a536a4e1c8b3a2d842bf56d.pdf",
+  "topic": "coding",
+  "chunks": 1109,
+  "importance": 0.7,
+  "links": []
+}

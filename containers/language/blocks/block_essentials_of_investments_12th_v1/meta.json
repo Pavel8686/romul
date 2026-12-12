@@ -1,0 +1,13 @@
+{
+  "id": "block_essentials_of_investments_12th_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-25",
+  "version": "v1.1",
+  "description": "Знания из источника: Essentials_of_Investments_12th_Edition__Zvi_Bodie_Alex_Kane_Alan_J_Marcus",
+  "source": "Essentials_of_Investments_12th_Edition__Zvi_Bodie_Alex_Kane_Alan_J_Marcus.pdf",
+  "topic": "finance",
+  "chunks": 3942,
+  "importance": 0.7,
+  "links": []
+}

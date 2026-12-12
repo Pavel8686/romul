@@ -1,0 +1,13 @@
+{
+  "id": "block_ehkonomich_teoriya_v_sankt_pet_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ehkonomich_teoriya_v_sankt_peterb_univer",
+  "source": "ehkonomich_teoriya_v_sankt_peterb_univer.pdf",
+  "topic": "finance",
+  "chunks": 1339,
+  "importance": 0.7,
+  "links": []
+}

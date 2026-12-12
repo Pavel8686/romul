@@ -1,0 +1,12 @@
+{
+  "links": [
+    {
+      "source": "block_news_analysis_v1",
+      "target": "block_market_data_v1",
+      "type": "excitatory",
+      "weight": 0.85,
+      "last_used": "2026-10-18",
+      "reason": "связь новостей с котировками"
+    }
+  ]
+}

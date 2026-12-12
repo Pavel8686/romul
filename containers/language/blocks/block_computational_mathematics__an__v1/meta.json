@@ -1,0 +1,13 @@
+{
+  "id": "block_computational_mathematics__an__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Computational Mathematics_ An introduction to Numerical -- Dimitrios Mitsotakis -- Advances in Applied Mathematics, 1, 2023 -- Chapman and Hall_CRC -- isbn13 9781000889437 -- 703f19c65fbde3d470f2e0baf47b03a4 -- Ann",
+  "source": "Computational Mathematics_ An introduction to Numerical -- Dimitrios Mitsotakis -- Advances in Applied Mathematics, 1, 2023 -- Chapman and Hall_CRC -- isbn13 9781000889437 -- 703f19c65fbde3d470f2e0baf47b03a4 -- Ann.pdf",
+  "topic": "coding",
+  "chunks": 1423,
+  "importance": 0.7,
+  "links": []
+}

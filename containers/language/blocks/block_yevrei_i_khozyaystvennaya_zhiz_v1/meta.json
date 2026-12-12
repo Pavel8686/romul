@@ -1,0 +1,13 @@
+{
+  "id": "block_yevrei_i_khozyaystvennaya_zhiz_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: yevrei_i_khozyaystvennaya_zhizn",
+  "source": "yevrei_i_khozyaystvennaya_zhizn.pdf",
+  "topic": "finance",
+  "chunks": 635,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_ekonometrika_uchebnik_kremer_n_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Ekonometrika_Uchebnik_Kremer_N_Sh__Putko_B_A",
+  "source": "Ekonometrika_Uchebnik_Kremer_N_Sh__Putko_B_A.pdf",
+  "topic": "finance",
+  "chunks": 727,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_finansy_dengi_kredit_krutyakov_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: finansy_dengi_kredit_krutyakova_varlamov",
+  "source": "finansy_dengi_kredit_krutyakova_varlamov.pdf",
+  "topic": "finance",
+  "chunks": 407,
+  "importance": 0.7,
+  "links": []
+}

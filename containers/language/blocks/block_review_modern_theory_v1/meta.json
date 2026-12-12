@@ -1,0 +1,13 @@
+{
+  "id": "block_review_modern_theory_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: review_modern_theory",
+  "source": "review_modern_theory.pdf",
+  "topic": "finance",
+  "chunks": 273,
+  "importance": 0.7,
+  "links": []
+}

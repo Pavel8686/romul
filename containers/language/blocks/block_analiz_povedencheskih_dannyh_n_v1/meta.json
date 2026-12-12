@@ -1,0 +1,13 @@
+{
+  "id": "block_analiz_povedencheskih_dannyh_n_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-20",
+  "version": "v1.1",
+  "description": "Знания из источника: analiz-povedencheskih-dannyh-na-r-i-python",
+  "source": "analiz-povedencheskih-dannyh-na-r-i-python.pdf",
+  "topic": "coding",
+  "chunks": 1134,
+  "importance": 0.7,
+  "links": []
+}

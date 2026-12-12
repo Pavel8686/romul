@@ -1,0 +1,28 @@
+{
+  "id": "block_cli_v1",
+  "type": "skill_block",
+  "container": "interface",
+  "created": "2026-10-15",
+  "version": "v0.13",
+  "description": "CLI-чат Romul: команды, свободный ввод, генерация, консолидация",
+  "source": "scripts/chat.py",
+  "artifacts": [],
+  "api": [
+    "run",
+    "handle_command",
+    "handle_free_text",
+    "cmd_help", "cmd_stats", "cmd_memory_stats", "cmd_generate"
+  ],
+  "commands": [
+    "/help", "/version", "/stats", "/containers", "/blocks",
+    "/memory", "/consolidate", "/salience", "/route",
+    "/generate", "/quit"
+  ],
+  "importance": 0.95,
+  "links": [
+    {"to": "block_core_v1", "reason": "читает карту через ядро"},
+    {"to": "block_memory_v1", "reason": "работает с памятью"},
+    {"to": "block_consolidator_v1", "reason": "запускает цикл по команде"},
+    {"to": "block_generator_v1", "reason": "вызывает генерацию текста"}
+  ]
+}

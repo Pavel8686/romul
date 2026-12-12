@@ -1,0 +1,13 @@
+{
+  "id": "block_kredo_liberala_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: kredo_liberala",
+  "source": "kredo_liberala.pdf",
+  "topic": "finance",
+  "chunks": 1025,
+  "importance": 0.7,
+  "links": []
+}

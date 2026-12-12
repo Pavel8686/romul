@@ -1,0 +1,13 @@
+{
+  "id": "block_kolavt_nauctrud_veorossii_t201_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: kolavt_nauctrud_veorossii_t2019_220",
+  "source": "kolavt_nauctrud_veorossii_t2019_220.pdf",
+  "topic": "finance",
+  "chunks": 549,
+  "importance": 0.7,
+  "links": []
+}

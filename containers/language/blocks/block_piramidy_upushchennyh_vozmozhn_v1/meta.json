@@ -1,0 +1,13 @@
+{
+  "id": "block_piramidy_upushchennyh_vozmozhn_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: piramidy_upushchennyh_vozmozhnostej",
+  "source": "piramidy_upushchennyh_vozmozhnostej.pdf",
+  "topic": "finance",
+  "chunks": 500,
+  "importance": 0.7,
+  "links": []
+}

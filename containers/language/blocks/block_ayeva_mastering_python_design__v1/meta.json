@@ -1,0 +1,13 @@
+{
+  "id": "block_ayeva_mastering_python_design__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: Ayeva_Mastering-Python-Design-Patterns_RuLit_Me_960209",
+  "source": "Ayeva_Mastering-Python-Design-Patterns_RuLit_Me_960209.pdf",
+  "topic": "coding",
+  "chunks": 671,
+  "importance": 0.7,
+  "links": []
+}

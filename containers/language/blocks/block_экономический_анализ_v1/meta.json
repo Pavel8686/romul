@@ -1,0 +1,13 @@
+{
+  "id": "block_экономический_анализ_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Экономический анализ",
+  "source": "Экономический анализ.pdf",
+  "topic": "finance",
+  "chunks": 544,
+  "importance": 0.7,
+  "links": []
+}

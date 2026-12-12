@@ -1,0 +1,25 @@
+Тест после правки
+powershell
+python scripts\chat.py
+text
+> /daemon status
+  Daemon не запущен. Запусти: python scripts\chat.py --daemon
+> /quit
+Критерий: сообщение «Daemon не запущен».
+
+powershell
+python scripts\chat.py --daemon
+text
+🟢 Daemon mode: inbox scan каждые 5 минут
+   Логи: D:\Romul\logs\inbox\scan_20261022.log
+   /daemon status — статус
+   /quit — остановка
+
+> /daemon status
+  Scheduler: 1 задач
+    - inbox_scan (каждые 300 сек)
+> /quit
+Romul засыпает. До встречи.
+  💾 История сохранена: ...
+Daemon остановлен.
+Scheduler остановлен.

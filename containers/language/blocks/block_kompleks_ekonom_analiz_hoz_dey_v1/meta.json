@@ -1,0 +1,13 @@
+{
+  "id": "block_kompleks_ekonom_analiz_hoz_dey_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: kompleks_ekonom_analiz_hoz_deyatel",
+  "source": "kompleks_ekonom_analiz_hoz_deyatel.pdf",
+  "topic": "finance",
+  "chunks": 1956,
+  "importance": 0.7,
+  "links": []
+}

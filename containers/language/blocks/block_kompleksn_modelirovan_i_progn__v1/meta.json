@@ -1,0 +1,13 @@
+{
+  "id": "block_kompleksn_modelirovan_i_progn__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: kompleksn_modelirovan_i_progn_razvitiya",
+  "source": "kompleksn_modelirovan_i_progn_razvitiya.pdf",
+  "topic": "finance",
+  "chunks": 1098,
+  "importance": 0.7,
+  "links": []
+}

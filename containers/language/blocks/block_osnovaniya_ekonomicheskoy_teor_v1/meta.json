@@ -1,0 +1,13 @@
+{
+  "id": "block_osnovaniya_ekonomicheskoy_teor_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: osnovaniya_ekonomicheskoy_teorii",
+  "source": "osnovaniya_ekonomicheskoy_teorii.pdf",
+  "topic": "finance",
+  "chunks": 1221,
+  "importance": 0.7,
+  "links": []
+}

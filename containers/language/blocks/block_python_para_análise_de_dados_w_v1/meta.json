@@ -1,0 +1,13 @@
+{
+  "id": "block_python_para_análise_de_dados_w_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python para análise de dados -- Wes McKinney -- 2nd edition, Sebastopol, CA, 2018 -- O'Reilly Media; O'Reilly Media, Inc_ -- isbn13 9781491957639 -- bf733e6fdcb17bac918ea35fb1c6ae3a -- Anna’s Archive",
+  "source": "Python para análise de dados -- Wes McKinney -- 2nd edition, Sebastopol, CA, 2018 -- O'Reilly Media; O'Reilly Media, Inc_ -- isbn13 9781491957639 -- bf733e6fdcb17bac918ea35fb1c6ae3a -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1260,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_the_pandas_workshop___a_compre_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: The pandas workshop _ a comprehensive guide to using Python -- Blaine Bateman, Saikat Basak, Thomas V_ Joseph, William So -- Birmingham, 2022 -- Packt -- isbn13 9781800208933 -- 5acc10f18e5f07930e18825c260be9bb -- ",
+  "source": "The pandas workshop _ a comprehensive guide to using Python -- Blaine Bateman, Saikat Basak, Thomas V_ Joseph, William So -- Birmingham, 2022 -- Packt -- isbn13 9781800208933 -- 5acc10f18e5f07930e18825c260be9bb -- .pdf",
+  "topic": "coding",
+  "chunks": 1180,
+  "importance": 0.7,
+  "links": []
+}

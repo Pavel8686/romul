@@ -1,0 +1,13 @@
+{
+  "id": "block_черномордик_д_и_экономическая__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Черномордик Д.И. Экономическая политика СССР",
+  "source": "Черномордик Д.И. Экономическая политика СССР.pdf",
+  "topic": "finance",
+  "chunks": 1240,
+  "importance": 0.7,
+  "links": []
+}

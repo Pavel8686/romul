@@ -1,0 +1,13 @@
+{
+  "id": "block_the_little_book_of_common_sens_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: the-little-book-of-common-sense-investing",
+  "source": "the-little-book-of-common-sense-investing.pdf",
+  "topic": "finance",
+  "chunks": 431,
+  "importance": 0.7,
+  "links": []
+}

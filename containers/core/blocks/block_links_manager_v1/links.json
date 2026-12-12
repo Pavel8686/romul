@@ -1,0 +1,20 @@
+{
+  "links": [
+    {
+      "source": "block_links_manager_v1",
+      "target": "block_link_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-15",
+      "reason": "менеджер хранит коллекцию Link"
+    },
+    {
+      "source": "block_links_manager_v1",
+      "target": "block_core_v1",
+      "type": "excitatory",
+      "weight": 0.8,
+      "last_used": "2026-10-15",
+      "reason": "часть ядра Romul"
+    }
+  ]
+}

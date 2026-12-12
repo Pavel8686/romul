@@ -1,0 +1,13 @@
+{
+  "id": "block_dr_david_a_dilts_introduction__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Dr_David_A_Dilts_Introduction_to_Microeconomics",
+  "source": "Dr_David_A_Dilts_Introduction_to_Microeconomics.pdf",
+  "topic": "finance",
+  "chunks": 517,
+  "importance": 0.7,
+  "links": []
+}

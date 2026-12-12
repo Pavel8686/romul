@@ -1,0 +1,13 @@
+{
+  "id": "block_управление_инфляцией_джаншанло_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-31",
+  "version": "v1.1",
+  "description": "Знания из источника: Управление инфляцией -- Джаншанло Р_Е_ -- 2003 -- ТОО Издательство LEM -- isbn13 9789965530999 -- afabae26d31f2fbf1e483093624a9908 -- Anna’s Archive",
+  "source": "Управление инфляцией -- Джаншанло Р_Е_ -- 2003 -- ТОО Издательство LEM -- isbn13 9789965530999 -- afabae26d31f2fbf1e483093624a9908 -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 583,
+  "importance": 0.7,
+  "links": []
+}

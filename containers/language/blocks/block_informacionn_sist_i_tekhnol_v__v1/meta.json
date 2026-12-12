@@ -1,0 +1,13 @@
+{
+  "id": "block_informacionn_sist_i_tekhnol_v__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: informacionn_sist_i_tekhnol_v_ehkonomike",
+  "source": "informacionn_sist_i_tekhnol_v_ehkonomike.pdf",
+  "topic": "finance",
+  "chunks": 807,
+  "importance": 0.7,
+  "links": []
+}

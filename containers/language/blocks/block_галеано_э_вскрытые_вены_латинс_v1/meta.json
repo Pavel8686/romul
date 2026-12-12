@@ -1,0 +1,13 @@
+{
+  "id": "block_галеано_э_вскрытые_вены_латинс_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Галеано Э. Вскрытые вены Латинской Америки",
+  "source": "Галеано Э. Вскрытые вены Латинской Америки.pdf",
+  "topic": "finance",
+  "chunks": 1273,
+  "importance": 0.7,
+  "links": []
+}

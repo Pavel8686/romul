@@ -1,0 +1,13 @@
+{
+  "id": "block_sarancha_i_pchela_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: sarancha_i_pchela",
+  "source": "sarancha_i_pchela.pdf",
+  "topic": "finance",
+  "chunks": 1155,
+  "importance": 0.7,
+  "links": []
+}

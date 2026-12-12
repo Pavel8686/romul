@@ -1,0 +1,28 @@
+{
+  "links": [
+    {
+      "source": "block_scientific_discovery_v1",
+      "target": "block_vector_store_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-19",
+      "reason": "ищет знания"
+    },
+    {
+      "source": "block_scientific_discovery_v1",
+      "target": "block_temporal_knowledge_v1",
+      "type": "excitatory",
+      "weight": 0.85,
+      "last_used": "2026-10-19",
+      "reason": "использует временную ось"
+    },
+    {
+      "source": "block_scientific_discovery_v1",
+      "target": "block_llm_v1",
+      "type": "excitatory",
+      "weight": 0.7,
+      "last_used": "2026-10-19",
+      "reason": "генерирует гипотезы"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_strategicheskij_konkurentnyj_a_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: strategicheskij_konkurentnyj_analiz",
+  "source": "strategicheskij_konkurentnyj_analiz.pdf",
+  "topic": "finance",
+  "chunks": 1338,
+  "importance": 0.7,
+  "links": []
+}

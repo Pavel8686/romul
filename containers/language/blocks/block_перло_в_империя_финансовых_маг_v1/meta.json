@@ -1,0 +1,13 @@
+{
+  "id": "block_перло_в_империя_финансовых_маг_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Перло В. Империя финансовых магнатов",
+  "source": "Перло В. Империя финансовых магнатов.pdf",
+  "topic": "finance",
+  "chunks": 1501,
+  "importance": 0.7,
+  "links": []
+}

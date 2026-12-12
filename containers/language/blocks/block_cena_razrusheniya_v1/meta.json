@@ -1,0 +1,13 @@
+{
+  "id": "block_cena_razrusheniya_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: cena_razrusheniya",
+  "source": "cena_razrusheniya.pdf",
+  "topic": "finance",
+  "chunks": 2947,
+  "importance": 0.7,
+  "links": []
+}

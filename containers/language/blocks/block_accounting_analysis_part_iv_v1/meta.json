@@ -1,0 +1,13 @@
+{
+  "id": "block_accounting_analysis_part_iv_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: accounting_analysis_part_iv",
+  "source": "accounting_analysis_part_iv.pdf",
+  "topic": "finance",
+  "chunks": 855,
+  "importance": 0.7,
+  "links": []
+}

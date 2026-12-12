@@ -1,0 +1,13 @@
+{
+  "id": "block_istoriya_ekonomicheskih_ucheni_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: istoriya_ekonomicheskih_ucheniy",
+  "source": "istoriya_ekonomicheskih_ucheniy.pdf",
+  "topic": "finance",
+  "chunks": 12225,
+  "importance": 0.7,
+  "links": []
+}

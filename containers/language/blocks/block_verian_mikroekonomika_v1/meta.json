@@ -1,0 +1,13 @@
+{
+  "id": "block_verian_mikroekonomika_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Verian_Mikroekonomika",
+  "source": "Verian_Mikroekonomika.pdf",
+  "topic": "finance",
+  "chunks": 1742,
+  "importance": 0.7,
+  "links": []
+}

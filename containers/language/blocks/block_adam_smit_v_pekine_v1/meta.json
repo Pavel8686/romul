@@ -1,0 +1,13 @@
+{
+  "id": "block_adam_smit_v_pekine_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: adam_smit_v_pekine",
+  "source": "adam_smit_v_pekine.pdf",
+  "topic": "finance",
+  "chunks": 1439,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_ekonometrika_kniga_1_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-20",
+  "version": "v1.1",
+  "description": "Знания из источника: ekonometrika_kniga_1",
+  "source": "ekonometrika_kniga_1.pdf",
+  "topic": "general",
+  "chunks": 1735,
+  "importance": 0.7,
+  "links": []
+}

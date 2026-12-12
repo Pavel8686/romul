@@ -1,0 +1,13 @@
+{
+  "id": "block_tsifrovaya_transformatsiya_kit_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: tsifrovaya_transformatsiya_kitaya",
+  "source": "tsifrovaya_transformatsiya_kitaya.pdf",
+  "topic": "finance",
+  "chunks": 784,
+  "importance": 0.7,
+  "links": []
+}

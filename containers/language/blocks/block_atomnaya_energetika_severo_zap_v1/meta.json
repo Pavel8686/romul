@@ -1,0 +1,13 @@
+{
+  "id": "block_atomnaya_energetika_severo_zap_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: atomnaya_energetika_severo_zapada_rossii",
+  "source": "atomnaya_energetika_severo_zapada_rossii.pdf",
+  "topic": "finance",
+  "chunks": 43,
+  "importance": 0.7,
+  "links": []
+}

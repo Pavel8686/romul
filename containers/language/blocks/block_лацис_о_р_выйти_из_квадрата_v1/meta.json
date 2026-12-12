@@ -1,0 +1,13 @@
+{
+  "id": "block_лацис_о_р_выйти_из_квадрата_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Лацис О.Р. - Выйти из квадрата",
+  "source": "Лацис О.Р. - Выйти из квадрата.pdf",
+  "topic": "finance",
+  "chunks": 1245,
+  "importance": 0.7,
+  "links": []
+}

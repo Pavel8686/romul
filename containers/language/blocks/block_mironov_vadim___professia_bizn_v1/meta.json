@@ -1,0 +1,13 @@
+{
+  "id": "block_mironov_vadim___professia_bizn_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Mironov_Vadim_-_Professia_biznes-analitik_3-e_izdanie_-_2023",
+  "source": "Mironov_Vadim_-_Professia_biznes-analitik_3-e_izdanie_-_2023.pdf",
+  "topic": "finance",
+  "chunks": 419,
+  "importance": 0.7,
+  "links": []
+}

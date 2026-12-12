@@ -1,0 +1,13 @@
+{
+  "id": "block_ekonomika_transn_predpriyatiya_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ekonomika_transn_predpriyatiya",
+  "source": "ekonomika_transn_predpriyatiya.pdf",
+  "topic": "finance",
+  "chunks": 1498,
+  "importance": 0.7,
+  "links": []
+}

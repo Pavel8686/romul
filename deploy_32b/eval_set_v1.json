@@ -1,0 +1,671 @@
+{
+ "version": 1,
+ "rows": [
+  {
+   "category": "coding",
+   "spec": "bfs",
+   "prompt": "Напиши функцию bfs(graph, start): список вершин в порядке обхода в ширину.",
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "coding",
+   "spec": "binary_search",
+   "prompt": "Напиши функцию binary_search(arr, t): индекс t в отсортированном arr или -1. Только O(log n), без arr.index.",
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "coding",
+   "spec": "chunk_list",
+   "prompt": "Напиши функцию chunk_list(xs, k): список подсписков длины k, последний может быть короче.",
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "coding",
+   "spec": "dfs",
+   "prompt": "Напиши функцию dfs(graph, start): список вершин в порядке обхода в глубину.",
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "coding",
+   "spec": "dijkstra",
+   "prompt": "Напиши функцию dijkstra(graph, start): словарь кратчайших расстояний.",
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "coding",
+   "spec": "inorder",
+   "prompt": "Напиши функцию inorder(tree): список значений в порядке симметричного обхода дерева.",
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "coding",
+   "spec": "is_balanced",
+   "prompt": "Напиши функцию is_balanced(s): True, если скобки ()[]{} сбалансированы.",
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "coding",
+   "spec": "kmp_search",
+   "prompt": "Напиши функцию kmp_search(text, pat): индекс первого вхождения или -1.",
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "coding",
+   "spec": "longest_common_prefix",
+   "prompt": "Напиши функцию longest_common_prefix(strs): общий префикс списка строк.",
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "coding",
+   "spec": "memoize",
+   "prompt": "Напиши декоратор memoize, кэширующий результат по аргументам.",
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "coding",
+   "spec": "merge_sort",
+   "prompt": "Напиши функцию merge_sort(arr): новый отсортированный список сортировкой слиянием.",
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "coding",
+   "spec": "paginate_feed",
+   "prompt": "Напиши функцию paginate_feed(items, size): генератор страниц по size элементов.",
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "coding",
+   "spec": "password_issues",
+   "prompt": "Напиши функцию password_issues(s): список проблем пароля в порядке short, no_digit, no_upper, no_lower. short если длина меньше 8.",
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "coding",
+   "spec": "quicksort",
+   "prompt": "Напиши функцию quicksort(arr): новый отсортированный список быстрой сортировкой.",
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "coding",
+   "spec": "read_file",
+   "prompt": "Напиши функцию read_file(path): содержимое файла в кодировке utf-8.",
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "coding",
+   "spec": "second_largest",
+   "prompt": "Напиши функцию second_largest(xs): второй по величине уникальный элемент.",
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "coding",
+   "spec": "sieve_of_eratosthenes",
+   "prompt": "Напиши функцию sieve_of_eratosthenes(n): список простых чисел до n включительно.",
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "coding",
+   "spec": "write_file",
+   "prompt": "Напиши функцию write_file(path, text): записывает text в файл в utf-8.",
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=83, индекс цен P=123 (база=100), реальный выпуск Y=163. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=83, индекс цен P=123 (база=100), реальный выпуск Y=163. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 83, \"P\": 123, \"Y\": 163}, \"answer\": 2.415542}",
+   "expected": 2.415542168674699,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=135, индекс цен P=117 (база=100), реальный выпуск Y=213. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=135, индекс цен P=117 (база=100), реальный выпуск Y=213. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 135, \"P\": 117, \"Y\": 213}, \"answer\": 1.846}",
+   "expected": 1.846,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=133, индекс цен P=112 (база=100), реальный выпуск Y=227. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=133, индекс цен P=112 (база=100), реальный выпуск Y=227. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 133, \"P\": 112, \"Y\": 227}, \"answer\": 1.911579}",
+   "expected": 1.911578947368421,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=105, индекс цен P=113 (база=100), реальный выпуск Y=141. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=105, индекс цен P=113 (база=100), реальный выпуск Y=141. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 105, \"P\": 113, \"Y\": 141}, \"answer\": 1.517429}",
+   "expected": 1.5174285714285713,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=141, индекс цен P=105 (база=100), реальный выпуск Y=276. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=141, индекс цен P=105 (база=100), реальный выпуск Y=276. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 141, \"P\": 105, \"Y\": 276}, \"answer\": 2.055319}",
+   "expected": 2.0553191489361704,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=136, индекс цен P=126 (база=100), реальный выпуск Y=197. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=136, индекс цен P=126 (база=100), реальный выпуск Y=197. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 136, \"P\": 126, \"Y\": 197}, \"answer\": 1.825147}",
+   "expected": 1.8251470588235295,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=103, индекс цен P=108 (база=100), реальный выпуск Y=153. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=103, индекс цен P=108 (база=100), реальный выпуск Y=153. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 103, \"P\": 108, \"Y\": 153}, \"answer\": 1.604272}",
+   "expected": 1.6042718446601942,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=112, индекс цен P=100 (база=100), реальный выпуск Y=186. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=112, индекс цен P=100 (база=100), реальный выпуск Y=186. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 112, \"P\": 100, \"Y\": 186}, \"answer\": 1.660714}",
+   "expected": 1.6607142857142858,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=106, индекс цен P=123 (база=100), реальный выпуск Y=229. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=106, индекс цен P=123 (база=100), реальный выпуск Y=229. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 106, \"P\": 123, \"Y\": 229}, \"answer\": 2.657264}",
+   "expected": 2.657264150943396,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=62, индекс цен P=106 (база=100), реальный выпуск Y=252. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=62, индекс цен P=106 (база=100), реальный выпуск Y=252. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 62, \"P\": 106, \"Y\": 252}, \"answer\": 4.308387}",
+   "expected": 4.308387096774194,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=112, индекс цен P=123 (база=100), реальный выпуск Y=296. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=112, индекс цен P=123 (база=100), реальный выпуск Y=296. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 112, \"P\": 123, \"Y\": 296}, \"answer\": 3.250714}",
+   "expected": 3.250714285714286,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=138, индекс цен P=123 (база=100), реальный выпуск Y=154. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=138, индекс цен P=123 (база=100), реальный выпуск Y=154. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 138, \"P\": 123, \"Y\": 154}, \"answer\": 1.372609}",
+   "expected": 1.372608695652174,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=50, индекс цен P=94 (база=100), реальный выпуск Y=215. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=50, индекс цен P=94 (база=100), реальный выпуск Y=215. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 50, \"P\": 94, \"Y\": 215}, \"answer\": 4.042}",
+   "expected": 4.042,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=133, индекс цен P=124 (база=100), реальный выпуск Y=242. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=133, индекс цен P=124 (база=100), реальный выпуск Y=242. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 133, \"P\": 124, \"Y\": 242}, \"answer\": 2.256241}",
+   "expected": 2.2562406015037593,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=122, индекс цен P=106 (база=100), реальный выпуск Y=288. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=122, индекс цен P=106 (база=100), реальный выпуск Y=288. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 122, \"P\": 106, \"Y\": 288}, \"answer\": 2.502295}",
+   "expected": 2.502295081967213,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=130, индекс цен P=90 (база=100), реальный выпуск Y=283. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=130, индекс цен P=90 (база=100), реальный выпуск Y=283. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 130, \"P\": 90, \"Y\": 283}, \"answer\": 1.959231}",
+   "expected": 1.9592307692307693,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=111, индекс цен P=121 (база=100), реальный выпуск Y=186. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=111, индекс цен P=121 (база=100), реальный выпуск Y=186. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 111, \"P\": 121, \"Y\": 186}, \"answer\": 2.027568}",
+   "expected": 2.0275675675675675,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=138, индекс цен P=90 (база=100), реальный выпуск Y=133. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=138, индекс цен P=90 (база=100), реальный выпуск Y=133. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 138, \"P\": 90, \"Y\": 133}, \"answer\": 0.867391}",
+   "expected": 0.8673913043478261,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=136, индекс цен P=90 (база=100), реальный выпуск Y=123. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=136, индекс цен P=90 (база=100), реальный выпуск Y=123. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 136, \"P\": 90, \"Y\": 123}, \"answer\": 0.813971}",
+   "expected": 0.8139705882352941,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "quantity_velocity",
+   "prompt": "M=50, индекс цен P=102 (база=100), реальный выпуск Y=116. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.",
+   "text": "M=50, индекс цен P=102 (база=100), реальный выпуск Y=116. Из M*V = (P/100)*Y найди V = P*Y/(100*M). Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"quantity_velocity\", \"params\": {\"M\": 50, \"P\": 102, \"Y\": 116}, \"answer\": 2.3664}",
+   "expected": 2.3664,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=242, реальный=166. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=242, реальный=166. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 166, \"nom\": 242}, \"answer\": 145.783133}",
+   "expected": 145.78313253012047,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=220, реальный=271. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=220, реальный=271. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 271, \"nom\": 220}, \"answer\": 81.180812}",
+   "expected": 81.18081180811808,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=309, реальный=266. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=309, реальный=266. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 266, \"nom\": 309}, \"answer\": 116.165414}",
+   "expected": 116.16541353383458,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=330, реальный=211. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=330, реальный=211. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 211, \"nom\": 330}, \"answer\": 156.398104}",
+   "expected": 156.39810426540285,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=331, реальный=283. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=331, реальный=283. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 283, \"nom\": 331}, \"answer\": 116.961131}",
+   "expected": 116.96113074204948,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=255, реальный=272. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=255, реальный=272. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 272, \"nom\": 255}, \"answer\": 93.75}",
+   "expected": 93.75,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=327, реальный=206. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=327, реальный=206. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 206, \"nom\": 327}, \"answer\": 158.737864}",
+   "expected": 158.7378640776699,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=151, реальный=224. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=151, реальный=224. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 224, \"nom\": 151}, \"answer\": 67.410714}",
+   "expected": 67.41071428571429,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=315, реальный=212. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=315, реальный=212. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 212, \"nom\": 315}, \"answer\": 148.584906}",
+   "expected": 148.58490566037736,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=306, реальный=124. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=306, реальный=124. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 124, \"nom\": 306}, \"answer\": 246.774194}",
+   "expected": 246.7741935483871,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=326, реальный=225. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=326, реальный=225. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 225, \"nom\": 326}, \"answer\": 144.888889}",
+   "expected": 144.88888888888889,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=274, реальный=276. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=274, реальный=276. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 276, \"nom\": 274}, \"answer\": 99.275362}",
+   "expected": 99.27536231884058,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=128, реальный=101. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=128, реальный=101. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 101, \"nom\": 128}, \"answer\": 126.732673}",
+   "expected": 126.73267326732673,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=246, реальный=266. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=246, реальный=266. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 266, \"nom\": 246}, \"answer\": 92.481203}",
+   "expected": 92.4812030075188,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=176, реальный=245. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=176, реальный=245. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 245, \"nom\": 176}, \"answer\": 71.836735}",
+   "expected": 71.83673469387755,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=112, реальный=261. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=112, реальный=261. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 261, \"nom\": 112}, \"answer\": 42.911877}",
+   "expected": 42.911877394636015,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=234, реальный=223. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=234, реальный=223. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 223, \"nom\": 234}, \"answer\": 104.932735}",
+   "expected": 104.93273542600896,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=110, реальный=277. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=110, реальный=277. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 277, \"nom\": 110}, \"answer\": 39.711191}",
+   "expected": 39.71119133574007,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=112, реальный=273. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=112, реальный=273. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 273, \"nom\": 112}, \"answer\": 41.025641}",
+   "expected": 41.02564102564102,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "gdp_deflator",
+   "prompt": "Номинальный ВВП=161, реальный=101. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.",
+   "text": "Номинальный ВВП=161, реальный=101. Найди дефлятор (%) = nom / real * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"gdp_deflator\", \"params\": {\"real\": 101, \"nom\": 161}, \"answer\": 159.405941}",
+   "expected": 159.40594059405942,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=46, население труд. возраста WAP=76. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=46, население труд. возраста WAP=76. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 76, \"LF\": 46}, \"answer\": 60.526316}",
+   "expected": 60.526315789473685,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=44, население труд. возраста WAP=87. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=44, население труд. возраста WAP=87. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 87, \"LF\": 44}, \"answer\": 50.574713}",
+   "expected": 50.57471264367817,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=45, население труд. возраста WAP=82. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=45, население труд. возраста WAP=82. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 82, \"LF\": 45}, \"answer\": 54.878049}",
+   "expected": 54.87804878048781,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=57, население труд. возраста WAP=87. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=57, население труд. возраста WAP=87. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 87, \"LF\": 57}, \"answer\": 65.517241}",
+   "expected": 65.51724137931035,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=52, население труд. возраста WAP=75. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=52, население труд. возраста WAP=75. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 75, \"LF\": 52}, \"answer\": 69.333333}",
+   "expected": 69.33333333333334,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=42, население труд. возраста WAP=96. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=42, население труд. возраста WAP=96. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 96, \"LF\": 42}, \"answer\": 43.75}",
+   "expected": 43.75,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=57, население труд. возраста WAP=86. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=57, население труд. возраста WAP=86. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 86, \"LF\": 57}, \"answer\": 66.27907}",
+   "expected": 66.27906976744185,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=35, население труд. возраста WAP=91. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=35, население труд. возраста WAP=91. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 91, \"LF\": 35}, \"answer\": 38.461538}",
+   "expected": 38.46153846153847,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=55, население труд. возраста WAP=88. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=55, население труд. возраста WAP=88. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 88, \"LF\": 55}, \"answer\": 62.5}",
+   "expected": 62.5,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=54, население труд. возраста WAP=66. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=54, население труд. возраста WAP=66. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 66, \"LF\": 54}, \"answer\": 81.818182}",
+   "expected": 81.81818181818183,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=57, население труд. возраста WAP=91. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=57, население труд. возраста WAP=91. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 91, \"LF\": 57}, \"answer\": 62.637363}",
+   "expected": 62.637362637362635,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=36, население труд. возраста WAP=93. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=36, население труд. возраста WAP=93. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 93, \"LF\": 36}, \"answer\": 38.709677}",
+   "expected": 38.70967741935484,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=60, население труд. возраста WAP=60. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=60, население труд. возраста WAP=60. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 60, \"LF\": 60}, \"answer\": 100.0}",
+   "expected": 100.0,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=60, население труд. возраста WAP=94. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=60, население труд. возраста WAP=94. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 94, \"LF\": 60}, \"answer\": 63.829787}",
+   "expected": 63.829787234042556,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=38, население труд. возраста WAP=96. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=38, население труд. возраста WAP=96. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 96, \"LF\": 38}, \"answer\": 39.583333}",
+   "expected": 39.58333333333333,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=30, население труд. возраста WAP=100. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=30, население труд. возраста WAP=100. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 100, \"LF\": 30}, \"answer\": 30.0}",
+   "expected": 30.0,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=45, население труд. возраста WAP=90. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=45, население труд. возраста WAP=90. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 90, \"LF\": 45}, \"answer\": 50.0}",
+   "expected": 50.0,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=56, население труд. возраста WAP=60. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=56, население труд. возраста WAP=60. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 60, \"LF\": 56}, \"answer\": 93.333333}",
+   "expected": 93.33333333333333,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=32, население труд. возраста WAP=60. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=32, население труд. возраста WAP=60. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 60, \"LF\": 32}, \"answer\": 53.333333}",
+   "expected": 53.333333333333336,
+   "control_ok": true,
+   "in_train": false
+  },
+  {
+   "category": "finance",
+   "spec": "lfpr",
+   "prompt": "Рабочая сила LF=36, население труд. возраста WAP=60. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.",
+   "text": "Рабочая сила LF=36, население труд. возраста WAP=60. Найди уровень участия (%) = LF / WAP * 100. Ответ - одно число.\n[MACRO_TASK]{\"kind\": \"lfpr\", \"params\": {\"WAP\": 60, \"LF\": 36}, \"answer\": 60.0}",
+   "expected": 60.0,
+   "control_ok": true,
+   "in_train": false
+  }
+ ]
+}

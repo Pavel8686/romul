@@ -1,0 +1,13 @@
+{
+  "id": "block_statistics_data_mining_and_mac_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Statistics, Data Mining, and Machine Learning in Astronomy_ -- Željko Ivezic, Andrew J_ Connolly, Jacob T_ VanderPlas, -- Princeton Series in Modern -- isbn13 9780691151687 -- 4e6fe828ffbb1d950dde7dd6bd462753 -- An",
+  "source": "Statistics, Data Mining, and Machine Learning in Astronomy_ -- Željko Ivezic, Andrew J_ Connolly, Jacob T_ VanderPlas, -- Princeton Series in Modern -- isbn13 9780691151687 -- 4e6fe828ffbb1d950dde7dd6bd462753 -- An.pdf",
+  "topic": "coding",
+  "chunks": 1693,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_i_a_kim_uchebnik_i_praktikum_d_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: I_A_Kim_Uchebnik_i_praktikum_dlya_akademicheskogo_bakalavriata",
+  "source": "I_A_Kim_Uchebnik_i_praktikum_dlya_akademicheskogo_bakalavriata.pdf",
+  "topic": "finance",
+  "chunks": 106,
+  "importance": 0.7,
+  "links": []
+}

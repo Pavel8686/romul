@@ -1,0 +1,13 @@
+{
+  "id": "block_economic_activity_russian_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: economic_activity_russian",
+  "source": "economic_activity_russian.pdf",
+  "topic": "finance",
+  "chunks": 477,
+  "importance": 0.7,
+  "links": []
+}

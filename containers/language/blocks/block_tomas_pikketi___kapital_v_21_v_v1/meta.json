@@ -1,0 +1,13 @@
+{
+  "id": "block_tomas_pikketi___kapital_v_21_v_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Tomas_Pikketi_-_Kapital_v_21_veke_2015",
+  "source": "Tomas_Pikketi_-_Kapital_v_21_veke_2015.pdf",
+  "topic": "finance",
+  "chunks": 2515,
+  "importance": 0.7,
+  "links": []
+}

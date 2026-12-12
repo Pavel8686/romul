@@ -1,0 +1,13 @@
+{
+  "id": "block_программирование_на_python_с_п_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Программирование на Python с помощью GitHub Copilot и -- Портер Лео, Зингаро Даниэль -- 2024 -- Питер -- isbn13 9785446140770 -- 8cb0a8d966bfa2823a9f78b119dd2a1d -- Anna’s Archive",
+  "source": "Программирование на Python с помощью GitHub Copilot и -- Портер Лео, Зингаро Даниэль -- 2024 -- Питер -- isbn13 9785446140770 -- 8cb0a8d966bfa2823a9f78b119dd2a1d -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 985,
+  "importance": 0.7,
+  "links": []
+}

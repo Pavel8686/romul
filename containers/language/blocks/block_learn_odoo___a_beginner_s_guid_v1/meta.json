@@ -1,0 +1,13 @@
+{
+  "id": "block_learn_odoo___a_beginner_s_guid_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Learn Odoo _ A Beginner's Guide to Designing, Configuring, -- Greg Moss; Safari, an O'Reilly Media Company -- 1st edition_, 2019 -- Packt Publishing, -- isbn13 9781789531480 -- 3e259c3203300393b930ae5a546c3df3 -- A",
+  "source": "Learn Odoo _ A Beginner's Guide to Designing, Configuring, -- Greg Moss; Safari, an O'Reilly Media Company -- 1st edition_, 2019 -- Packt Publishing, -- isbn13 9781789531480 -- 3e259c3203300393b930ae5a546c3df3 -- A.pdf",
+  "topic": "coding",
+  "chunks": 720,
+  "importance": 0.7,
+  "links": []
+}

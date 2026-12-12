@@ -1,0 +1,15 @@
+{
+  "id": "block_refactorer_v1",
+  "type": "skill_block",
+  "container": "coding",
+  "created": "2026-10-18",
+  "version": "v2.7",
+  "description": "Рефакторинг Python-кода: black, isort, простые улучшения",
+  "source": "scripts/code_debugger.py",
+  "api": ["format_code", "sort_imports", "simple_improvements", "full_refactor"],
+  "tools": ["black", "isort"],
+  "importance": 0.9,
+  "links": [
+    {"to": "block_code_generator_v1", "reason": "улучшает сгенерированный код"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_the_ultimate_raspberry_pi_eboo_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: The Ultimate Raspberry Pi eBook Bundle [4 books in 1] -- Ashwin Pajankar, Tim Cox, Andrew K_ Dennis, Richard Grimmett -- Packt Publishing, Birmingham, -- isbn13 9781784395605 -- 7c4f42fcd8a1b699a83278cc961ead81 -- ",
+  "source": "The Ultimate Raspberry Pi eBook Bundle [4 books in 1] -- Ashwin Pajankar, Tim Cox, Andrew K_ Dennis, Richard Grimmett -- Packt Publishing, Birmingham, -- isbn13 9781784395605 -- 7c4f42fcd8a1b699a83278cc961ead81 -- .pdf",
+  "topic": "coding",
+  "chunks": 1858,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_макроэкономика_бункина_семенов_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-31",
+  "version": "v1.1",
+  "description": "Знания из источника: Макроэкономика_Бункина_Семенов",
+  "source": "Макроэкономика_Бункина_Семенов.pdf",
+  "topic": "finance",
+  "chunks": 1416,
+  "importance": 0.7,
+  "links": []
+}

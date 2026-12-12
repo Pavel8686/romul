@@ -1,0 +1,12 @@
+{
+  "links": [
+    {
+      "source": "block_lora_trainer_v1",
+      "target": "block_llm_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-18",
+      "reason": "fine-tune базовой LLM"
+    }
+  ]
+}

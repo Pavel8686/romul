@@ -1,0 +1,13 @@
+{
+  "id": "block_praktikum_po_nalog_kisilevich_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: praktikum_po_nalog_kisilevich",
+  "source": "praktikum_po_nalog_kisilevich.pdf",
+  "topic": "finance",
+  "chunks": 728,
+  "importance": 0.7,
+  "links": []
+}

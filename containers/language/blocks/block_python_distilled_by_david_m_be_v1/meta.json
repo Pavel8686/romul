@@ -1,0 +1,13 @@
+{
+  "id": "block_python_distilled_by_david_m_be_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: Python Distilled by David M. Beazley_bibis.ir",
+  "source": "Python Distilled by David M. Beazley_bibis.ir.pdf",
+  "topic": "coding",
+  "chunks": 860,
+  "importance": 0.7,
+  "links": []
+}

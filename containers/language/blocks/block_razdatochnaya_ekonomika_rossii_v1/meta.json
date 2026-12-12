@@ -1,0 +1,13 @@
+{
+  "id": "block_razdatochnaya_ekonomika_rossii_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: razdatochnaya_ekonomika_rossii",
+  "source": "razdatochnaya_ekonomika_rossii.pdf",
+  "topic": "finance",
+  "chunks": 342,
+  "importance": 0.7,
+  "links": []
+}

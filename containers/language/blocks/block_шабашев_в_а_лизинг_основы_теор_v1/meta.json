@@ -1,0 +1,13 @@
+{
+  "id": "block_шабашев_в_а_лизинг_основы_теор_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Шабашев В.А. - Лизинг. Основы теории и практики - 2005",
+  "source": "Шабашев В.А. - Лизинг. Основы теории и практики - 2005.pdf",
+  "topic": "finance",
+  "chunks": 506,
+  "importance": 0.7,
+  "links": []
+}

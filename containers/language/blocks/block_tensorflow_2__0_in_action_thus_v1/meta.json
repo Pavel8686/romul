@@ -1,0 +1,13 @@
+{
+  "id": "block_tensorflow_2__0_in_action_thus_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: TensorFlow 2_ 0 in Action -- Thushan Ganegedara -- 1, 2022 -- Manning Publications Co_ LLC; Manning -- isbn13 9781617298349 -- 05890b2585ea3cf4fb0f8c632e2b6656 -- Anna’s Archive",
+  "source": "TensorFlow 2_ 0 in Action -- Thushan Ganegedara -- 1, 2022 -- Manning Publications Co_ LLC; Manning -- isbn13 9781617298349 -- 05890b2585ea3cf4fb0f8c632e2b6656 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1981,
+  "importance": 0.7,
+  "links": []
+}

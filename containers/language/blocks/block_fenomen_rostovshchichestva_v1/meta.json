@@ -1,0 +1,13 @@
+{
+  "id": "block_fenomen_rostovshchichestva_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: fenomen_rostovshchichestva",
+  "source": "fenomen_rostovshchichestva.pdf",
+  "topic": "finance",
+  "chunks": 1119,
+  "importance": 0.7,
+  "links": []
+}

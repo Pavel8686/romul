@@ -1,0 +1,13 @@
+{
+  "id": "block_lektsii_po_teorii_igr_2_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: lektsii_po_teorii_igr_2",
+  "source": "lektsii_po_teorii_igr_2.pdf",
+  "topic": "finance",
+  "chunks": 253,
+  "importance": 0.7,
+  "links": []
+}

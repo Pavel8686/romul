@@ -1,0 +1,13 @@
+{
+  "id": "block_simple_conversations_about_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: simple_conversations_about",
+  "source": "simple_conversations_about.pdf",
+  "topic": "finance",
+  "chunks": 344,
+  "importance": 0.7,
+  "links": []
+}

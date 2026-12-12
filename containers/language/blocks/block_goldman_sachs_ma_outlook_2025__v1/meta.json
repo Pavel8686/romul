@@ -1,0 +1,13 @@
+{
+  "id": "block_goldman_sachs_ma_outlook_2025__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Goldman_Sachs_MA_Outlook_2025_14_pgs",
+  "source": "Goldman_Sachs_MA_Outlook_2025_14_pgs.pdf",
+  "topic": "finance",
+  "chunks": 39,
+  "importance": 0.7,
+  "links": []
+}

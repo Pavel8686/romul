@@ -1,0 +1,13 @@
+{
+  "id": "block_opencv_4_with_python_blueprint_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: OPENCV 4 WITH PYTHON BLUEPRINTS - _ become proficient in -- Dr_ Menua Gevorgyan; Arsen Mamikonyan; Michael Beyeler -- 2nd edition, 2020 -- Packt -- isbn13 9781789617634 -- dcefd7aec7b7134ad21f290ea3fe4c1b -- Anna’s",
+  "source": "OPENCV 4 WITH PYTHON BLUEPRINTS - _ become proficient in -- Dr_ Menua Gevorgyan; Arsen Mamikonyan; Michael Beyeler -- 2nd edition, 2020 -- Packt -- isbn13 9781789617634 -- dcefd7aec7b7134ad21f290ea3fe4c1b -- Anna’s.pdf",
+  "topic": "coding",
+  "chunks": 794,
+  "importance": 0.7,
+  "links": []
+}

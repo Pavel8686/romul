@@ -1,0 +1,13 @@
+{
+  "id": "block_погружение_в_python_3_dive_int_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Погружение в Python 3 (Dive into Python 3) -- Пилгрим Марк -- 2009 -- Самиздат -- 972e9aa974ea7e35a95377af302bba26 -- Anna’s Archive",
+  "source": "Погружение в Python 3 (Dive into Python 3) -- Пилгрим Марк -- 2009 -- Самиздат -- 972e9aa974ea7e35a95377af302bba26 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 566,
+  "importance": 0.7,
+  "links": []
+}

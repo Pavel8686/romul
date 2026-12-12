@@ -1,0 +1,13 @@
+{
+  "id": "block_predvidenie_geologa_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: predvidenie_geologa",
+  "source": "predvidenie_geologa.pdf",
+  "topic": "finance",
+  "chunks": 175,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_comments_third_volume_3_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: comments_third_volume_3",
+  "source": "comments_third_volume_3.pdf",
+  "topic": "finance",
+  "chunks": 793,
+  "importance": 0.7,
+  "links": []
+}

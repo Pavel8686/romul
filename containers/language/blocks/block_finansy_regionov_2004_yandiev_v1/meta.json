@@ -1,0 +1,13 @@
+{
+  "id": "block_finansy_regionov_2004_yandiev_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: finansy_regionov_2004_yandiev",
+  "source": "finansy_regionov_2004_yandiev.pdf",
+  "topic": "finance",
+  "chunks": 529,
+  "importance": 0.7,
+  "links": []
+}

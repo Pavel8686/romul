@@ -1,0 +1,13 @@
+{
+  "id": "block_math_and_architectures_of_deep_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Math and Architectures of Deep Learning - MEAP Version 10 -- Krishnendu Chaudhury; Ananya H_ Ashok; Sujay Narumanchi; -- MEAP Edition, 2021 -- Manning -- isbn13 9781617296482 -- c575a59fbe22ed6bc543d6bebd6eaa46 -- ",
+  "source": "Math and Architectures of Deep Learning - MEAP Version 10 -- Krishnendu Chaudhury; Ananya H_ Ashok; Sujay Narumanchi; -- MEAP Edition, 2021 -- Manning -- isbn13 9781617296482 -- c575a59fbe22ed6bc543d6bebd6eaa46 -- .pdf",
+  "topic": "coding",
+  "chunks": 1307,
+  "importance": 0.7,
+  "links": []
+}

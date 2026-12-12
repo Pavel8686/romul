@@ -1,0 +1,13 @@
+{
+  "id": "block_python_for_data_analysis_data__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-24",
+  "version": "v1.1",
+  "description": "Знания из источника: Python for Data Analysis-Data Wrangling with pandas, NumPy, and Jupyter_bibis.ir",
+  "source": "Python for Data Analysis-Data Wrangling with pandas, NumPy, and Jupyter_bibis.ir.pdf",
+  "topic": "coding",
+  "chunks": 1225,
+  "importance": 0.7,
+  "links": []
+}

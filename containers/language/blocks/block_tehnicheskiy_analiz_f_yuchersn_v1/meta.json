@@ -1,0 +1,13 @@
+{
+  "id": "block_tehnicheskiy_analiz_f_yuchersn_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-24",
+  "version": "v1.1",
+  "description": "Знания из источника: tehnicheskiy-analiz-f-yuchersnyh-rynkov-teoriya-i-praktika",
+  "source": "tehnicheskiy-analiz-f-yuchersnyh-rynkov-teoriya-i-praktika.pdf",
+  "topic": "finance",
+  "chunks": 1476,
+  "importance": 0.7,
+  "links": []
+}

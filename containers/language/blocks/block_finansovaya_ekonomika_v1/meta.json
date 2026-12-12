@@ -1,0 +1,13 @@
+{
+  "id": "block_finansovaya_ekonomika_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: finansovaya_ekonomika",
+  "source": "finansovaya_ekonomika.pdf",
+  "topic": "finance",
+  "chunks": 2600,
+  "importance": 0.7,
+  "links": []
+}

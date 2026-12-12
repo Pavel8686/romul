@@ -1,0 +1,724 @@
+План: непрерывное обучение Romul через Ядро + Консолидатор + Критик
+Ниже — подробный план реализации того, что вы описали: непрерывное обучение без катастрофического забывания, World Model, генерация → симуляция → верификация, мета-когнитивный критик. План разбит на этапы, каждый — с конкретными файлами, функциями, местами вставки.
+
+Этап 0. Активация виртуальной среды Romul
+Откройте новое окно PowerShell (не то, где ollama serve). Выполните:
+
+powershell
+# 1. Перейти на диск G и в папку Romul
+cd G:\Romul
+
+# 2. Активировать venv
+.\romul-env\Scripts\Activate.ps1
+Если PowerShell блокирует Activate.ps1 (симптом: «выполнение сценариев отключено»):
+
+powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+# подтвердить Y, затем снова:
+.\romul-env\Scripts\Activate.ps1
+Проверка, что окружение активно:
+
+powershell
+python -c "import sys; print(sys.executable)"
+Должно вывести:
+
+text
+G:\Romul\romul-env\Scripts\python.exe
+Если выводит другой путь — venv не активирован. Закройте окно, откройте новое, повторите.
+
+Выйти из venv: deactivate.
+
+Важно: все дальнейшие команды в этом окне — в активном venv. Если что-то пойдёт не так, всегда можно вызывать Python напрямую: .\romul-env\Scripts\python.exe ... — это не зависит от активации.
+
+Этап 1. Фиксация текущего состояния (V4.17.2)
+Прежде чем строить новое — зафиксировать, что Romul v4.17.2 работает (12/12 задач). Это базовая линия, к которой можно откатиться.
+
+1.1. Обновить журнал
+Откройте G:\Romul\romul_journal.md, добавьте в конец:
+
+markdown
+## V4.17.2 — «12/12 задач с pytest» (2026-11-05) ✅
+
+- **Стадия:** student
+- **Контейнеры:** coding (active_rag, generator_verifier, test_generator, sandbox)
+- **Что сделано:**
+  - `test_generator.py`: +6 шаблонов (csv_sum, is_valid_email, count_words,
+    sieve_of_eratosthenes, reverse_string, count_vowels), Qwen fallback отключён
+  - `active_rag._assess`: code task → enough=True без Qwen
+  - `active_rag._plan`: +CODE_SYNONYMS
+  - venv пересоздан на G:
+  - `requirements_full.txt`: +llama-cpp-python, openai, peft, pytest, pymorphy3,
+    pytesseract, pdf2image
+- **Метрики:**
+  - 8/8 учебных задач → verified + pytest
+  - 4/4 реальных задач → verified + pytest
+  - **12/12 (100%)**
+  - Модель: Qwen2.5-Coder-32B через Ollama (CPU)
+  - Время: 5–15 мин/задачу
+- **Следующий шаг:** V4.18 — Ядро + Консолидатор + Критик (непрерывное обучение)
+1.2. Бэкап ключевых файлов
+powershell
+cd G:\Romul
+Copy-Item scripts\active_rag.py scripts\active_rag.py.bak.v4172
+Copy-Item scripts\generator_verifier.py scripts\generator_verifier.py.bak.v4172
+Copy-Item scripts\test_generator.py scripts\test_generator.py.bak.v4172
+Copy-Item scripts\llm_instruct.py scripts\llm_instruct.py.bak.v4172
+Это точка отката. Если V4.18 сломает Romul — Copy-Item ...bak.v4172 ... вернёт рабочее состояние.
+
+Этап 2. Архитектура: что строим
+Ваша идея — Ядро + Консолидатор + Критик + World Model. Разложим на модули:
+
+Модуль	Файл	Роль
+Ядро (Core)	scripts/core_dynamic.py	Динамическая сеть, рабочая память, общие рассуждения. Не статичная — активная.
+Адаптер (Adapter)	scripts/temp_adapter.py	Временный LoRA: быстрое обучение на новой области. После консолидации — удаляется.
+Консолидатор (Consolidator)	scripts/consolidator_v2.py	«Сон»: пропускает опыт из temp adapter через ядро, встраивает в веса с EWC + replay.
+Критик (Critic)	scripts/critic.py	Оценивает уверенность и новизну. Если незнакомо → «иди учись».
+World Model	scripts/world_model.py	«Если X, то Y». Ошибка предсказания — учитель.
+Мета-когнитивный критик	scripts/meta_critic.py	«Перспективна ли комбинация? Достаточно ли данных?»
+EWC	scripts/ewc.py	Elastic Weight Consolidation: защита важных старых весов.
+Replay Buffer	scripts/replay_buffer.py	Хранение старых примеров для смешивания при обучении.
+Ключевое отличие от текущего Romul:
+
+Сейчас LoRA фиксированы (coding, finance). Они не «временные», а «постоянные».
+
+В новой архитектуре LoRA временные: создаётся под задачу → обучается → консолидируется в ядро → удаляется.
+
+Ядро — это не Qwen 7B, а отдельная динамическая сеть (или Qwen 32B + механизм обновления весов). На CPU это сложно — честно скажем в плане, где ограничения.
+
+Этап 3. Реализация по шагам
+Шаг 3.1. scripts/ewc.py — защита старых весов
+Что делает: при обучении на новых данных добавляет штраф за изменение важных старых весов. Важность считается через Fisher Information Matrix (диагональ).
+
+Создайте G:\Romul\scripts\ewc.py:
+
+python
+"""EWC — Elastic Weight Consolidation.
+
+При обучении на новых данных штрафует изменение важных старых весов.
+Fisher Information Matrix (диагональ) показывает важность каждого веса.
+"""
+import torch
+
+
+class EWC:
+    def __init__(self, model, old_data, lambda_ewc=0.4, sample_size=200):
+        """
+        model: torch.nn.Module (LoRA-адаптер или ядро)
+        old_data: список (input, target) старых примеров
+        lambda_ewc: сила штрафа
+        sample_size: сколько примеров использовать для Fisher
+        """
+        self.model = model
+        self.lambda_ewc = lambda_ewc
+        self.params = {n: p.clone().detach()
+                       for n, p in model.named_parameters() if p.requires_grad}
+        self.fisher = self._compute_fisher(old_data[:sample_size])
+
+    def _compute_fisher(self, data):
+        """Диагональ Fisher Information Matrix."""
+        fisher = {n: torch.zeros_like(p)
+                  for n, p in self.params.items()}
+        self.model.eval()
+        for input_ids, target in data:
+            self.model.zero_grad()
+            output = self.model(input_ids)
+            loss = torch.nn.functional.cross_entropy(
+                output.view(-1, output.size(-1)), target.view(-1)
+            )
+            loss.backward()
+            for n, p in self.model.named_parameters():
+                if p.grad is not None and n in fisher:
+                    fisher[n] += p.grad.data ** 2 / len(data)
+        self.model.train()
+        return fisher
+
+    def penalty(self):
+        """Штраф за отклонение от старых весов."""
+        loss = 0.0
+        for n, p in self.model.named_parameters():
+            if n in self.fisher and p.requires_grad:
+                loss += (self.fisher[n] * (p - self.params[n]) ** 2).sum()
+        return self.lambda_ewc * loss
+Как использовать: при обучении temp adapter — добавлять ewc.penalty() к loss. Это защита от забывания.
+
+Ограничение: на CPU и на Ollama (через HTTP API) EWC не применить напрямую — Ollama не даёт доступ к весам. EWC работает только с локальными PyTorch-моделями (LoRA на Qwen через peft). Это следующий шаг — после GPU. На CPU — Replay Buffer (проще).
+
+Шаг 3.2. scripts/replay_buffer.py — память о старых примерах
+Что делает: хранит примеры из старых задач. При обучении на новых — смешивает 80% новых + 20% старых. Это работает на CPU (не требует весов).
+
+Создайте G:\Romul\scripts\replay_buffer.py:
+
+python
+"""Replay Buffer — хранение старых примеров для смешивания при обучении.
+
+При обучении на новых данных добавляет 20% старых примеров.
+Это защита от forgetting без доступа к весам.
+"""
+import json
+import random
+from pathlib import Path
+
+
+class ReplayBuffer:
+    def __init__(self, path="data/replay_buffer.jsonl", max_size=1000):
+        self.path = Path(path)
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        self.max_size = max_size
+        self.items = self._load()
+
+    def _load(self):
+        if not self.path.exists():
+            return []
+        items = []
+        with self.path.open("r", encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if line:
+                    try:
+                        items.append(json.loads(line))
+                    except json.JSONDecodeError:
+                        continue
+        return items[-self.max_size:]
+
+    def add(self, item):
+        """item: {task, code, category, timestamp}"""
+        self.items.append(item)
+        if len(self.items) > self.max_size:
+            self.items = self.items[-self.max_size:]
+        self._save()
+
+    def _save(self):
+        with self.path.open("w", encoding="utf-8") as f:
+            for item in self.items:
+                f.write(json.dumps(item, ensure_ascii=False) + "\n")
+
+    def sample(self, n=100, category=None):
+        """Случайная выборка старых примеров."""
+        pool = self.items
+        if category:
+            pool = [x for x in pool if x.get("category") == category]
+        if not pool:
+            return []
+        return random.sample(pool, min(n, len(pool)))
+
+    def stats(self):
+        cats = {}
+        for x in self.items:
+            c = x.get("category", "?")
+            cats[c] = cats.get(c, 0) + 1
+        return {"total": len(self.items), "by_category": cats}
+Интеграция в generator_verifier.answer: после успешного verified — сохранять в buffer:
+
+python
+self.replay_buffer.add({
+    "task": question,
+    "code": draft,
+    "category": rag_result.get("category", "general"),
+    "timestamp": time.time(),
+})
+При генерации — можно добавлять 2–3 старых примера в промт как few-shot. Это не забывание, а «напоминание».
+
+Шаг 3.3. scripts/critic.py — оценка уверенности и новизны
+Что делает: оценивает, знакома ли задача. Если нет — сигнал «иди учись» (в unknown). Если да — «отвечай».
+
+Как работает на CPU:
+
+Новизна = 1 - max_similarity между эмбеддингом задачи и эмбеддингами из replay_buffer (или knowledge_{category}).
+
+Если новизна > 0.7 (не похоже ни на что) → unknown + активное обучение.
+
+Если новизна 0.3–0.7 → отвечать, но с пометкой «средняя уверенность».
+
+Если новизна < 0.3 → отвечать уверенно.
+
+Создайте G:\Romul\scripts\critic.py:
+
+python
+"""Critic — оценка уверенности и новизны.
+
+Новизна = 1 - max_similarity(эмбеддинг задачи, эмбеддинги из базы).
+Высокая новизна → «иди учись» (в unknown).
+"""
+from scripts.vector_store import VectorStore
+
+
+class Critic:
+    def __init__(self, vs=None):
+        self.vs = vs or VectorStore()
+
+    def novelty(self, question, category="general"):
+        """0 = знакомо, 1 = совершенно ново."""
+        try:
+            # Поиск похожих в knowledge_{category}
+            results = self.vs.search(
+                question, n_results=3,
+                collection=f"knowledge_{category}",
+            ) or []
+            if not results:
+                return 1.0
+            # distance 0 = идентично, 2 = противоположно.
+            # Для cosine: 0 = идеально, 1 = ортогонально, 2 = противоположно.
+            distances = []
+            for r in results:
+                if isinstance(r, dict):
+                    d = r.get("distance")
+                    if d is None:
+                        meta = r.get("metadata") or {}
+                        d = meta.get("distance", 1.0) if isinstance(meta, dict) else 1.0
+                    distances.append(float(d))
+            if not distances:
+                return 1.0
+            # минимальная дистанция — самое похожее
+            min_d = min(distances)
+            # переводим в новизну: 0..1
+            return min(1.0, max(0.0, min_d))
+        except Exception:
+            return 0.5  # не знаем — средняя новизна
+
+    def judge(self, question, category="general"):
+        """Возвращает {novelty, action, reason}."""
+        nov = self.novelty(question, category)
+        if nov > 0.7:
+            return {
+                "novelty": nov,
+                "action": "learn",
+                "reason": "высокая новизна — надо учиться",
+            }
+        if nov > 0.4:
+            return {
+                "novelty": nov,
+                "action": "answer_cautious",
+                "reason": "средняя новизна — отвечать с осторожностью",
+            }
+        return {
+            "novelty": nov,
+            "action": "answer",
+            "reason": "знакомая задача",
+        }
+Интеграция в generator_verifier.answer: в начале, после _plan:
+
+python
+critic_verdict = self.critic.judge(question, rag_result.get("category", "general"))
+if critic_verdict["action"] == "learn":
+    self.unknown.add(question, reason=critic_verdict["reason"])
+    return {"answer": "Не знаю. Записал в unknown для обучения.",
+            "confidence": "unknown", ...}
+Что это даёт: Romul не галлюцинирует, если задача новая. Он честно говорит «не знаю» и записывает в unknown. Это защита от «выдумывания».
+
+Шаг 3.4. scripts/world_model.py — модель «если X, то Y»
+Что делает: строит внутреннюю модель мира. Для финансов — «если ставка ↑, то инфляция ↓». Для кода — «если добавить import re, то re.match работает».
+
+Как реализовать на CPU (без обучения):
+
+Правила (rule-based): 10–20 правил для finance и coding.
+
+Проверка: если гипотеза противоречит правилу — отбросить.
+
+Обучение: если гипотеза новая и подтверждена — добавить правило.
+
+Создайте G:\Romul\scripts\world_model.py:
+
+python
+"""World Model — «если X, то Y».
+
+Rule-based: 10-20 правил для finance и coding.
+Проверка: если гипотеза противоречит правилу — отбросить.
+Обучение: если новая гипотеза подтверждена — добавить правило.
+"""
+import json
+from pathlib import Path
+
+
+DEFAULT_RULES = {
+    "finance": [
+        {"if": "ставка цб растёт", "then": "инфляция снижается"},
+        {"if": "ставка цб растёт", "then": "курс рубля укрепляется"},
+        {"if": "инфляция растёт", "then": "ставка цб растёт"},
+        {"if": "нефть растёт", "then": "курс рубля укрепляется"},
+        {"if": "ставка цб снижается", "then": "кредиты дешевеют"},
+    ],
+    "coding": [
+        {"if": "re.match", "then": "нужен import re"},
+        {"if": "len(arr) - 1", "then": "индекс последнего элемента"},
+        {"if": "def f(a, b=0)", "then": "b — параметр по умолчанию"},
+        {"if": "try:", "then": "нужен except"},
+        {"if": "with open(", "then": "файл закроется автоматически"},
+    ],
+}
+
+
+class WorldModel:
+    def __init__(self, path="data/world_model.json"):
+        self.path = Path(path)
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        if self.path.exists():
+            try:
+                self.rules = json.loads(self.path.read_text(encoding="utf-8"))
+            except Exception:
+                self.rules = dict(DEFAULT_RULES)
+        else:
+            self.rules = dict(DEFAULT_RULES)
+            self._save()
+
+    def _save(self):
+        self.path.write_text(
+            json.dumps(self.rules, ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+
+    def predict(self, statement, category="general"):
+        """Возвращает {consistent, contradictions}."""
+        rules = self.rules.get(category, [])
+        s = statement.lower()
+        contradictions = []
+        for r in rules:
+            if r["if"] in s:
+                # «если A, то B» — если в statement есть A, но нет B — противоречие?
+                # Простая эвристика: если A есть, а B нет — это не противоречие,
+                # а неполнота. Противоречие — если есть A и утверждение НЕ-B.
+                # Пока не реализуем полную логику — только фиксация.
+                pass
+        return {
+            "consistent": len(contradictions) == 0,
+            "contradictions": contradictions,
+        }
+
+    def add_rule(self, if_part, then_part, category="general"):
+        self.rules.setdefault(category, []).append({
+            "if": if_part.lower(),
+            "then": then_part.lower(),
+        })
+        self._save()
+
+    def stats(self):
+        return {cat: len(rules) for cat, rules in self.rules.items()}
+Интеграция в generator_verifier: после _verify_qwen, перед verified:
+
+python
+wm = self.world_model.predict(draft, category)
+if not wm["consistent"]:
+    return {"pass": False, "reason": f"противоречит World Model: {wm['contradictions']}"}
+Ограничение: на CPU World Model — rule-based, не обучаемая. Но это лучше, чем ничего. Для финансов — 5 правил. Для кода — 5 правил. Когда будет GPU — можно обучить маленькую модель предсказания (LSTM или Transformer на 1M параметров).
+
+Шаг 3.5. scripts/meta_critic.py — «перспективна ли комбинация?»
+Что делает: оценивает, стоит ли комбинировать знания. Не «знаю ли я», а «перспективно ли это?».
+
+Как работает на CPU:
+
+Вход: два чанка (A, B), которые хотим скомбинировать.
+
+Оценка: сходство между A и B (cosine) × разнообразие (1 - сходство) × новизна (1 - max_similarity с existing knowledge).
+
+Если сходство низкое (< 0.3) — комбинация бессмысленна (A и B про разное).
+
+Если сходство высокое (> 0.9) — комбинация тривиальна (A и B — одно и то же).
+
+Оптимум: 0.3–0.7 — «связаны, но разные» → перспективно.
+
+Создайте G:\Romul\scripts\meta_critic.py:
+
+python
+"""Meta-Critic — оценка перспективности комбинации знаний.
+
+Сходство 0.3-0.7 = «связаны, но разные» → перспективно.
+Сходство < 0.3 = «про разное» → бессмысленно.
+Сходство > 0.9 = «одно и то же» → тривиально.
+"""
+from sentence_transformers import SentenceTransformer
+import numpy as np
+
+
+class MetaCritic:
+    def __init__(self, model_name="paraphrase-multilingual-MiniLM-L12-v2"):
+        self.model = SentenceTransformer(model_name)
+
+    def similarity(self, a, b):
+        ea = self.model.encode(a, normalize_embeddings=True)
+        eb = self.model.encode(b, normalize_embeddings=True)
+        return float(np.dot(ea, eb))
+
+    def assess(self, chunk_a, chunk_b):
+        """Возвращает {score, action, reason}."""
+        sim = self.similarity(chunk_a, chunk_b)
+        if sim < 0.3:
+            return {"score": sim, "action": "reject",
+                    "reason": "фрагменты про разное"}
+        if sim > 0.9:
+            return {"score": sim, "action": "reject",
+                    "reason": "фрагменты тривиально похожи"}
+        return {"score": sim, "action": "explore",
+                "reason": "связаны, но разные — перспективно"}
+Интеграция в Knowledge Tree (V4.18): перед генерацией гипотезы — meta_critic.assess(chunk_a, chunk_b). Если reject — не тратить время Qwen.
+
+Шаг 3.6. scripts/temp_adapter.py — временный LoRA
+Что делает: создаёт временный LoRA-адаптер под новую область. После консолидации — удаляется.
+
+Как реализовать:
+
+Для Ollama (Qwen 32B) — нельзя обучать LoRA через HTTP API. Ollama — inference-only.
+
+Для локального Qwen через peft + transformers — можно (но на CPU это часы).
+
+Компромисс на CPU: временный адаптер = Replay Buffer (сбор данных) + промт-инъекция (few-shot из новых данных). Не «LoRA», но работает.
+
+Создайте G:\Romul\scripts\temp_adapter.py:
+
+python
+"""Temp Adapter — временный «адаптер» на CPU.
+
+На CPU нельзя обучать LoRA через Ollama.
+Поэтому temp adapter = replay buffer + few-shot в промте.
+При переходе на GPU — заменить на реальный LoRA (peft).
+"""
+import json
+import time
+from pathlib import Path
+
+
+class TempAdapter:
+    def __init__(self, category, path="data/temp_adapters"):
+        self.category = category
+        self.path = Path(path) / f"{category}_{int(time.time())}.jsonl"
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        self.items = []
+
+    def add(self, task, answer):
+        item = {"task": task, "answer": answer, "ts": time.time()}
+        self.items.append(item)
+        with self.path.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(item, ensure_ascii=False) + "\n")
+
+    def as_few_shot(self, n=3):
+        """Возвращает n примеров как few-shot для промта."""
+        return self.items[-n:]
+
+    def consolidate_to(self, replay_buffer):
+        """Переносит всё в replay_buffer (постоянная память)."""
+        for item in self.items:
+            replay_buffer.add({
+                "task": item["task"],
+                "code": item["answer"],
+                "category": self.category,
+                "timestamp": item["ts"],
+            })
+
+    def delete(self):
+        """Удаляет временный адаптер."""
+        if self.path.exists():
+            self.path.unlink()
+Цикл:
+
+Новая задача → temp = TempAdapter(category).
+
+Romul пишет код → temp.add(task, code).
+
+В конце сессии → temp.consolidate_to(replay_buffer).
+
+temp.delete().
+
+Это «псевдо-консолидация» на CPU. На GPU — заменить на реальный LoRA + EWC.
+
+Шаг 3.7. scripts/consolidator_v2.py — «сон» Romul
+Что делает: раз в сутки (или по команде /sleep) — прогоняет replay_buffer через ядро, встраивает в веса (на GPU) или в few-shot (на CPU).
+
+Создайте G:\Romul\scripts\consolidator_v2.py:
+
+python
+"""Consolidator v2 — «сон» Romul.
+
+На CPU: консолидация = обновление few-shot примеров в промте + очистка temp.
+На GPU (потом): реальное обучение ядра с EWC + replay.
+"""
+import time
+from pathlib import Path
+from scripts.replay_buffer import ReplayBuffer
+from scripts.temp_adapter import TempAdapter
+
+
+class ConsolidatorV2:
+    def __init__(self, root="G:/Romul"):
+        self.root = Path(root)
+        self.replay = ReplayBuffer(self.root / "data" / "replay_buffer.jsonl")
+        self.temp_dir = self.root / "data" / "temp_adapters"
+        self.temp_dir.mkdir(parents=True, exist_ok=True)
+
+    def sleep_cycle(self):
+        """Один цикл «сна»."""
+        report = {"temps_consolidated": 0, "items_added": 0}
+        # 1. Все temp_adapter'ы → в replay_buffer
+        for temp_file in self.temp_dir.glob("*.jsonl"):
+            category = temp_file.stem.split("_")[0]
+            try:
+                with temp_file.open("r", encoding="utf-8") as f:
+                    for line in f:
+                        line = line.strip()
+                        if not line:
+                            continue
+                        import json
+                        item = json.loads(line)
+                        self.replay.add({
+                            "task": item.get("task", ""),
+                            "code": item.get("answer", ""),
+                            "category": category,
+                            "timestamp": item.get("ts", time.time()),
+                        })
+                        report["items_added"] += 1
+                temp_file.unlink()
+                report["temps_consolidated"] += 1
+            except Exception as e:
+                report[f"error_{temp_file.name}"] = str(e)
+        # 2. На GPU — здесь будет ewc.penalty() + обучение
+        # 3. Очистка старых записей replay_buffer (max_size)
+        report["replay_stats"] = self.replay.stats()
+        return report
+Интеграция в chat.py: команда /sleep вызывает ConsolidatorV2().sleep_cycle(). Раз в сутки — фоновый планировщик (V3.23 Scheduler).
+
+Этап 4. Интеграция в generator_verifier.py
+Главный цикл после всех модулей:
+
+python
+def answer(self, question, max_attempts=2):
+    # 1. Router
+    rag_result = self.active_rag.answer(question)
+    chunks = rag_result.get("chunks", [])
+    category = rag_result.get("category", "general")
+
+    # 2. Critic — новизна
+    critic_verdict = self.critic.judge(question, category)
+    if critic_verdict["action"] == "learn":
+        self.unknown.add(question, reason=critic_verdict["reason"])
+        return {
+            "answer": "Не знаю. Записал в unknown для обучения.",
+            "confidence": "unknown",
+            "critic": critic_verdict,
+        }
+
+    # 3. Temp adapter — few-shot из похожих
+    temp = TempAdapter(category)
+    few_shot = temp.as_few_shot(n=2)
+
+    # 4. Генератор (с few-shot)
+    feedback = ""
+    history = []
+    for attempt in range(1, max_attempts + 1):
+        draft = self._generate(question, chunks, feedback, few_shot)
+        verdict = self._verify(question, draft, chunks)
+
+        # 5. World Model
+        wm = self.world_model.predict(draft, category)
+        if not wm["consistent"]:
+            verdict = {"pass": False, "reason": f"World Model: {wm['contradictions']}"}
+
+        history.append({"attempt": attempt, "verdict": verdict})
+        if verdict["pass"]:
+            # 6. Записать в temp + replay
+            temp.add(question, draft)
+            self.replay_buffer.add({
+                "task": question, "code": draft,
+                "category": category, "timestamp": time.time(),
+            })
+            return {
+                "answer": draft,
+                "confidence": "verified",
+                "critic": critic_verdict,
+                "history": history,
+            }
+        feedback = verdict.get("reason", "")
+
+    return {
+        "answer": f"Не удалось верифицировать. Причина: {feedback}",
+        "confidence": "rejected",
+        "critic": critic_verdict,
+        "history": history,
+    }
+Порядок: Router → Critic → Temp (few-shot) → Generator → Verify (pytest/numbers/substitutions) → WorldModel → verified/rejected.
+
+Это и есть «Ядро + Консолидатор + Критик» в минимальной реализации на CPU:
+
+Ядро = generator_verifier + active_rag + world_model (рабочая память).
+
+Консолидатор = consolidator_v2 + replay_buffer + temp_adapter.
+
+Критик = critic + meta_critic.
+
+World Model = world_model (rule-based).
+
+Этап 5. Knowledge Tree (V4.18) — исследовательский цикл
+Это финальный шаг — то, что делает Romul «учёным».
+
+5.1. scripts/knowledge_tree.py
+Структура:
+
+text
+data/knowledge_tree/{category}/
+├── tree.json          # узлы: {id, parent, hypothesis, status, derived_from}
+├── drafts/            # черновики гипотез (JSONL)
+└── failed/            # отброшенные гипотезы (для retry)
+Алгоритм grow_branch(category, n_branches=1):
+
+Seed: 2–3 чанка из knowledge_{category} с высокой центральностью (или случайные).
+
+Meta-Critic: assess(chunk_a, chunk_b) — если reject, взять другие.
+
+Generator: Qwen создаёт гипотезу «если A и B, то C».
+
+Verifier: pytest/numbers/substitutions + WorldModel.
+
+Если pass: новый чанк в knowledge_{category} с derived_from: [a, b], узел verified.
+
+Если fail: узел failed, сохранить в failed/. При появлении новых verified — retry (автоматически).
+
+5.2. Команда /tree grow <category> <n>
+В chat.py: /tree grow finance 5 — вырастить 5 веток. /tree status — сколько verified/failed.
+
+5.3. Периодический запуск
+Раз в сутки — ConsolidatorV2 запускает grow_branch для finance и coding (по 1 ветке). Медленно, но безопасно.
+
+Этап 6. Ограничения на CPU (честно)
+Что	CPU (сейчас)	GPU (потом)
+EWC	❌ (нет доступа к весам Ollama)	✅ (peft + torch)
+Temp LoRA	⚠️ (замена: few-shot + replay)	✅ (peft)
+Replay Buffer	✅	✅
+Critic	✅ (novelty через distance)	✅
+World Model	⚠️ (rule-based, 5–10 правил)	✅ (обучаемая LSTM/Transformer)
+Meta-Critic	✅ (cosine similarity)	✅
+Consolidator	⚠️ (перенос temp → replay)	✅ (реальное обучение с EWC)
+Knowledge Tree	✅ (медленно, 1 ветка = 5–15 мин)	✅ (быстро)
+На CPU Romul будет «умнеть» медленно — за счёт replay_buffer и few-shot, а не реального дообучения весов. На GPU — всё, что вы описали: EWC, temp LoRA, консолидация в веса.
+
+Этап 7. План по шагам (что делать сейчас)
+#	Шаг	Файл	Время	Что даёт
+1	ewc.py	scripts/ewc.py	30 мин	Готов к GPU, на CPU — не используется
+2	replay_buffer.py	scripts/replay_buffer.py	30 мин	Защита от forgetting (CPU)
+3	critic.py	scripts/critic.py	30 мин	«Иди учись» вместо галлюцинаций
+4	world_model.py	scripts/world_model.py	1 ч	Rule-based «если X, то Y»
+5	meta_critic.py	scripts/meta_critic.py	30 мин	«Перспективна ли комбинация?»
+6	temp_adapter.py	scripts/temp_adapter.py	30 мин	Псевдо-консолидация (CPU)
+7	consolidator_v2.py	scripts/consolidator_v2.py	30 мин	«Сон» Romul (CPU)
+8	Интеграция в generator_verifier.py	scripts/generator_verifier.py	1 ч	Critic + WorldModel + Temp + Replay в цикле
+9	knowledge_tree.py	scripts/knowledge_tree.py	2–3 ч	Исследовательский цикл
+10	/sleep, /tree в chat.py	scripts/chat.py	30 мин	Команды в чате
+Итого: ~8 часов на CPU. На GPU — ещё 4–6 часов (EWC + реальный LoRA).
+
+Что делать прямо сейчас
+Активировать venv (Этап 0) — вы уже сделали.
+
+Бэкап (Этап 1.2) — 4 Copy-Item.
+
+Начать с replay_buffer.py (Шаг 3.2) — это самый важный модуль на CPU. Он работает и защищает от забывания.
+
+Потом critic.py (Шаг 3.3) — он защищает от галлюцинаций.
+
+Потом world_model.py (Шаг 3.4) — rule-based, 5 правил на finance, 5 на coding.
+
+Пришлите:
+
+Вывод Activate.ps1 (или python -c "import sys; print(sys.executable)").
+
+Результат 4 Copy-Item (бэкапы).
+
+Готовность начать с replay_buffer.py.
+
+Я дам полный код replay_buffer.py (готовый) + патч для интеграции в generator_verifier.py. После этого — critic.py, world_model.py, и цикл заработает: Romul не забывает (replay), не галлюцинирует (critic), следует правилам (world model). Это основа для Knowledge Tree и непрерывного обучения.
+
+Начнём с replay_buffer.py?

@@ -1,0 +1,13 @@
+{
+  "id": "block_mirovaya_ekonomika_uchebnoe_po_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: mirovaya_ekonomika_uchebnoe_posobie",
+  "source": "mirovaya_ekonomika_uchebnoe_posobie.pdf",
+  "topic": "finance",
+  "chunks": 1283,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_practical_machine_learning_for_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Practical machine learning for computer vision _ end-to-end -- Valliappa Lakshmanan, Martin Görner, Ryan Gillard -- 1st ed, Sebastopol, CA, 2021 -- isbn13 9781098102333 -- 0b43f7df6216970c71c8f9e038996c34 -- Anna’s",
+  "source": "Practical machine learning for computer vision _ end-to-end -- Valliappa Lakshmanan, Martin Görner, Ryan Gillard -- 1st ed, Sebastopol, CA, 2021 -- isbn13 9781098102333 -- 0b43f7df6216970c71c8f9e038996c34 -- Anna’s.pdf",
+  "topic": "coding",
+  "chunks": 1155,
+  "importance": 0.7,
+  "links": []
+}

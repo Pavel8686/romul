@@ -1,0 +1,13 @@
+{
+  "id": "block_business_partner_a1_coursebook_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-11-30",
+  "version": "v1.1",
+  "description": "Знания из источника: business_partner_a1_coursebook",
+  "source": "business_partner_a1_coursebook.pdf",
+  "topic": "finance",
+  "chunks": 478,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,12 @@
+{
+  "links": [
+    {
+      "source": "block_pytorch_v1",
+      "target": "block_numpy_nn_v1",
+      "type": "excitatory",
+      "weight": 0.75,
+      "last_used": "2026-10-14",
+      "reason": "PyTorch делает то же, что NumPy-реализация, но через autograd"
+    }
+  ]
+}

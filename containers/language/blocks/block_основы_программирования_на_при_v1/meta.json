@@ -1,0 +1,13 @@
+{
+  "id": "block_основы_программирования_на_при_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Основы программирования на примере языка PythonОсновы -- Федоров Дмитрий Юрьевич -- 2016 -- Самиздат -- 03720c0d3e6a2cf838ff268190acebc2 -- Anna’s Archive",
+  "source": "Основы программирования на примере языка PythonОсновы -- Федоров Дмитрий Юрьевич -- 2016 -- Самиздат -- 03720c0d3e6a2cf838ff268190acebc2 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 280,
+  "importance": 0.7,
+  "links": []
+}

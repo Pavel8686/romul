@@ -1,0 +1,13 @@
+{
+  "id": "block_python_для_всех_чарльз_р__севе_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python для всех -- Чарльз Р_ Северанс -- 2022 -- ДМК Пресс -- isbn13 9785937001047 -- 6b669a06590744fc0196b6799fbaa32e -- Anna’s Archive",
+  "source": "Python для всех -- Чарльз Р_ Северанс -- 2022 -- ДМК Пресс -- isbn13 9785937001047 -- 6b669a06590744fc0196b6799fbaa32e -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 707,
+  "importance": 0.7,
+  "links": []
+}

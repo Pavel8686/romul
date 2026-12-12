@@ -1,0 +1,13 @@
+{
+  "id": "block_itskhak_adizes___idealny_rukov_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Itskhak_Adizes_-_Idealny_rukovoditel_Pochemu_im_nelzya_stat_i_chto_iz_etogo_sleduet_Metodologia_Adizesa_-_2007",
+  "source": "Itskhak_Adizes_-_Idealny_rukovoditel_Pochemu_im_nelzya_stat_i_chto_iz_etogo_sleduet_Metodologia_Adizesa_-_2007.pdf",
+  "topic": "finance",
+  "chunks": 836,
+  "importance": 0.7,
+  "links": []
+}

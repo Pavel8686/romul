@@ -1,0 +1,13 @@
+{
+  "id": "block_elibrary_47817053_53758218_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: elibrary_47817053_53758218",
+  "source": "elibrary_47817053_53758218.pdf",
+  "topic": "finance",
+  "chunks": 30,
+  "importance": 0.7,
+  "links": []
+}

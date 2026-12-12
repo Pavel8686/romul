@@ -1,0 +1,13 @@
+{
+  "id": "block_financial_and_macroeconomic_co_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Financial and Macroeconomic Connectedness _ A Network -- Francis X_ Diebold, Kamil Yilmaz -- 1, FR, 2015 -- Oxford University Press, Incorporated -- isbn13 9780199338290 -- e3c4b8ed31bf5ac91a79bce9b39e5dc9 -- Anna’",
+  "source": "Financial and Macroeconomic Connectedness _ A Network -- Francis X_ Diebold, Kamil Yilmaz -- 1, FR, 2015 -- Oxford University Press, Incorporated -- isbn13 9780199338290 -- e3c4b8ed31bf5ac91a79bce9b39e5dc9 -- Anna’.pdf",
+  "topic": "finance",
+  "chunks": 900,
+  "importance": 0.7,
+  "links": []
+}

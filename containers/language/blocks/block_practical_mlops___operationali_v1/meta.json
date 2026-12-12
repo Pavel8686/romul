@@ -1,0 +1,13 @@
+{
+  "id": "block_practical_mlops___operationali_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Practical MLOps _ operationalizing machine learning models -- Noah Gift; Alfredo Deza; Safari, an O'Reilly Media Company -- 1st edition, 2021 -- isbn13 9781098102944 -- 8c48dd7871ceca0d8c54f4505690341b -- Anna’s Ar",
+  "source": "Practical MLOps _ operationalizing machine learning models -- Noah Gift; Alfredo Deza; Safari, an O'Reilly Media Company -- 1st edition, 2021 -- isbn13 9781098102944 -- 8c48dd7871ceca0d8c54f4505690341b -- Anna’s Ar.pdf",
+  "topic": "coding",
+  "chunks": 1074,
+  "importance": 0.7,
+  "links": []
+}

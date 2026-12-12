@@ -1,0 +1,13 @@
+{
+  "id": "block_макроэкономика_курс_лекций_кун_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Макроэкономика. Курс лекций_Кунцман",
+  "source": "Макроэкономика. Курс лекций_Кунцман.pdf",
+  "topic": "finance",
+  "chunks": 261,
+  "importance": 0.7,
+  "links": []
+}

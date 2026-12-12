@@ -1,0 +1,13 @@
+{
+  "id": "block_легкий_способ_выучить_python_з_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Легкий способ выучить Python -- Зед А_ Шоу; [пер_ с англ_ М_ А_ Райтмана] -- Мировой компьютерный бестселлер, 3-е изд_, Москва, Russia, -- isbn13 9785699982516 -- 85ca6916bdc7fb807dc6cdab84ee5ecf -- Anna’s Archive",
+  "source": "Легкий способ выучить Python -- Зед А_ Шоу; [пер_ с англ_ М_ А_ Райтмана] -- Мировой компьютерный бестселлер, 3-е изд_, Москва, Russia, -- isbn13 9785699982516 -- 85ca6916bdc7fb807dc6cdab84ee5ecf -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 666,
+  "importance": 0.7,
+  "links": []
+}

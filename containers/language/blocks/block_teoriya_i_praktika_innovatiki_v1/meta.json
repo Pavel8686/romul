@@ -1,0 +1,13 @@
+{
+  "id": "block_teoriya_i_praktika_innovatiki_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: teoriya_i_praktika_innovatiki",
+  "source": "teoriya_i_praktika_innovatiki.pdf",
+  "topic": "finance",
+  "chunks": 1040,
+  "importance": 0.7,
+  "links": []
+}

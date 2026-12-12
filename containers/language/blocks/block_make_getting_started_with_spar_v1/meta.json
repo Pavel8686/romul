@@ -1,0 +1,13 @@
+{
+  "id": "block_make_getting_started_with_spar_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Make  Getting Started with Spark Core and Photon  Connecting -- Simon Monk; foreword by Zach Supalla -- Maker Media, Inc (O'Reilly), San Francisco, -- isbn13 9781457186998 -- 1910113acf6eac3c47dcbf1a6a6bdb95 -- Ann",
+  "source": "Make  Getting Started with Spark Core and Photon  Connecting -- Simon Monk; foreword by Zach Supalla -- Maker Media, Inc (O'Reilly), San Francisco, -- isbn13 9781457186998 -- 1910113acf6eac3c47dcbf1a6a6bdb95 -- Ann.pdf",
+  "topic": "coding",
+  "chunks": 313,
+  "importance": 0.7,
+  "links": []
+}

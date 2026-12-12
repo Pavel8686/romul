@@ -1,0 +1,13 @@
+{
+  "id": "block_в_довгань_опыт_предпринимателя_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: В. Довгань - Опыт предпринимателя - 2002",
+  "source": "В. Довгань - Опыт предпринимателя - 2002.pdf",
+  "topic": "finance",
+  "chunks": 1082,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_а_с_нешитой_инвестиции_2007_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: А. С. Нешитой - Инвестиции - 2007",
+  "source": "А. С. Нешитой - Инвестиции - 2007.pdf",
+  "topic": "finance",
+  "chunks": 553,
+  "importance": 0.7,
+  "links": []
+}

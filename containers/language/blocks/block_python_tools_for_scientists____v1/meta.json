@@ -1,0 +1,13 @@
+{
+  "id": "block_python_tools_for_scientists____v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python Tools for Scientists _ An Introduction to Using -- Lee Vaughan -- converted, 2022 -- No Starch Press, Incorporated; No Starch Press -- isbn13 9781718502666 -- e92e1e0ed0fce5fb2f880d790d8e9b32 -- Anna’s Archi",
+  "source": "Python Tools for Scientists _ An Introduction to Using -- Lee Vaughan -- converted, 2022 -- No Starch Press, Incorporated; No Starch Press -- isbn13 9781718502666 -- e92e1e0ed0fce5fb2f880d790d8e9b32 -- Anna’s Archi.pdf",
+  "topic": "coding",
+  "chunks": 1668,
+  "importance": 0.7,
+  "links": []
+}

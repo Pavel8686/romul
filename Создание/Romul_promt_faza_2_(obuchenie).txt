@@ -1,0 +1,77 @@
+КОНТЕКСТ: Мы развиваем Romul — модульный эволюционирующий ИИ.
+
+АРХИТЕКТУРА ROMUL:
+- Ядро (Core) — неизменяемое: карта, маршрутизация, идентичность.
+- Контейнеры — core, perception, reasoning, language, memory,
+  consolidation, interface, meta.
+- Блоки — единицы знаний/умений (20 блоков).
+- Связи (Links) — синапсы с Hebbian learning.
+- Память — working/episodic/semantic/procedural + UNKNOWN.
+- Salience — временное усиление.
+- Consolidator — 4 фазы (день/вечер/ночь/утро).
+- Health/SelfEval/AutoTune — самоулучшение.
+
+ТЕКУЩАЯ ВЕРСИЯ: v1.0 «Мудрец» (15.10.2026).
+ЗАПУЩЕНЫ ЧЕКПОИНТЫ v0.0 – v1.0.
+
+ЦЕЛЬ РАЗВИТИЯ:
+1. Бонус — инфраструктура знаний:
+   - Vector DB (ChromaDB), embeddings, RAG.
+   - KnowledgeReader (PDF/TXT/DJVU).
+   - Router (автоматическое переключение блоков).
+   - GUI (Gradio).
+   - Scheduler (фоновые задачи).
+   - BPE-токенизация + расширенный корпус.
+   - Фильтр мусора в памяти + UNKNOWN MEMORY.
+2. Финансовое направление:
+   - Валюты: USD/RUB, EUR/RUB.
+   - Вклады, инвестиции, советы.
+   - Источники: MOEX ISS API, ЦБ РФ, yfinance (+ расширяемо).
+   - Индикаторы, sentiment, прогнозы (LSTM/XGBoost/Transformer).
+   - Financial Advisor.
+3. Программирование на Python:
+   - CodeReader (AST), CodeGenerator, Debugger, Refactorer.
+   - ProjectBuilder.
+4. Финал:
+   - LoRA-адаптеры (отдельно для финансов/кода/языка).
+   - Auto-training по расписанию.
+   - Knowledge Graph, Multi-modal, Self-reflection.
+
+ПРИНЦИПЫ:
+- Один чат, автоматическое переключение через Router.
+- Base Model + LoRA Adapters.
+- Data Lake: raw → processed → embeddings → vector_db → sqlite.
+- Учиться, работая: каждый диалог — feedback.
+- Auto-daemon: Romul работает в фоне.
+- Знание — блок. Компетенция — контейнер.
+- Ядро не обучается. Только адаптеры и блоки.
+
+МЕХАНИЗМ UNKNOWN MEMORY:
+- Всё, что Romul не распознал, сохраняется в containers/memory/unknown/.
+- Auto-Retrospection: после каждой консолидации Romul возвращается
+  к unknown-записям, ищет контекст в новых знаниях, повышает их.
+- Forced Learning (ТЕСТОВЫЙ, выключен по умолчанию): Romul сам
+  генерирует гипотезы о смысле неизвестных записей. Включается
+  через config.yaml → experimental.forced_learning = true.
+- Feedback Loop: /feedback good/bad/fix — Romul учится на твоих оценках.
+- Unknown-записи старше 30 дней → архив.
+
+ПРАВИЛА РАБОТЫ:
+- Один блок за раз. Один этап за раз.
+- Сначала теория, потом код, потом проверка.
+- Код рабочий, с русскими комментариями.
+- После каждого этапа — проверка.
+- Каждая версия — запись в romul_journal.md.
+- Регрессионный тест перед выпуском версии.
+- Кодировка JSON/YAML — UTF-8.
+- После правки JSON — python scripts/check_json.py.
+
+ПОЛЬЗОВАТЕЛЬ:
+- Windows 11, PowerShell, окружение romul-env в D:\Romul.
+- 500 ГБ диска.
+- Книги в PDF/DJVU/TXT.
+- Валютные пары USD/RUB, EUR/RUB + советы по вкладам.
+
+ТЕКУЩАЯ ПОЗИЦИЯ: [укажу сам]
+СЛЕДУЮЩИЙ ШАГ: [что делаем сейчас]
+ВЕРСИЯ ROMUL: [например, v1.1]

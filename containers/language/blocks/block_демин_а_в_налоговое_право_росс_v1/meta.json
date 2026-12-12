@@ -1,0 +1,13 @@
+{
+  "id": "block_демин_а_в_налоговое_право_росс_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Демин А.В. - Налоговое право России - 2006",
+  "source": "Демин А.В. - Налоговое право России - 2006.pdf",
+  "topic": "finance",
+  "chunks": 1320,
+  "importance": 0.7,
+  "links": []
+}

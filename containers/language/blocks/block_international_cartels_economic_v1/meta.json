@@ -1,0 +1,13 @@
+{
+  "id": "block_international_cartels_economic_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: international_cartels_economics",
+  "source": "international_cartels_economics.pdf",
+  "topic": "finance",
+  "chunks": 514,
+  "importance": 0.7,
+  "links": []
+}

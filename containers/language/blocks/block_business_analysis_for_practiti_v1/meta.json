@@ -1,0 +1,13 @@
+{
+  "id": "block_business_analysis_for_practiti_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Business_Analysis_for_Practitioners_A_Practice_Guide_provides_a",
+  "source": "Business_Analysis_for_Practitioners_A_Practice_Guide_provides_a.pdf",
+  "topic": "finance",
+  "chunks": 887,
+  "importance": 0.7,
+  "links": []
+}

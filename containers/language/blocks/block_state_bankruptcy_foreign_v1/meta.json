@@ -1,0 +1,13 @@
+{
+  "id": "block_state_bankruptcy_foreign_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: state_bankruptcy_foreign",
+  "source": "state_bankruptcy_foreign.pdf",
+  "topic": "finance",
+  "chunks": 92,
+  "importance": 0.7,
+  "links": []
+}

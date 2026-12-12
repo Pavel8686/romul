@@ -1,0 +1,13 @@
+{
+  "id": "block_raspberry_pi_3_cookbook_for_py_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Raspberry Pi 3 Cookbook for Python Programmers_ Unleash the -- Tim Cox, Dr_ Steven Lawrence Fernandes -- Third edition, Birmingham, U_K, 2018 -- Packt -- isbn13 9781788626989 -- 4ba791f0b95f072862b93666b957a8ec -- ",
+  "source": "Raspberry Pi 3 Cookbook for Python Programmers_ Unleash the -- Tim Cox, Dr_ Steven Lawrence Fernandes -- Third edition, Birmingham, U_K, 2018 -- Packt -- isbn13 9781788626989 -- 4ba791f0b95f072862b93666b957a8ec -- .pdf",
+  "topic": "coding",
+  "chunks": 919,
+  "importance": 0.7,
+  "links": []
+}

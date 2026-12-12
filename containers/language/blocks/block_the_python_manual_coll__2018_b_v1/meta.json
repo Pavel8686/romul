@@ -1,0 +1,13 @@
+{
+  "id": "block_the_python_manual_coll__2018_b_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: The Python Manual -- coll_ -- 2018 -- BDM Publ_ -- isbn13 9781907306884 -- 0f4bd7817c2346a456fde8b200854be3 -- Anna’s Archive",
+  "source": "The Python Manual -- coll_ -- 2018 -- BDM Publ_ -- isbn13 9781907306884 -- 0f4bd7817c2346a456fde8b200854be3 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 498,
+  "importance": 0.7,
+  "links": []
+}

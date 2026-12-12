@@ -1,0 +1,13 @@
+{
+  "id": "block_курс_лекции_по_макроэкономике__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Курс лекции по макроэкономике -- 2006 -- 084d8ea6bc43024284612afc5ebd9c20 -- Anna’s Archive",
+  "source": "Курс лекции по макроэкономике -- 2006 -- 084d8ea6bc43024284612afc5ebd9c20 -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 621,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_bayesovskiy_analiz_na_python_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-20",
+  "version": "v1.1",
+  "description": "Знания из источника: bayesovskiy-analiz-na-python",
+  "source": "bayesovskiy-analiz-na-python.pdf",
+  "topic": "coding",
+  "chunks": 973,
+  "importance": 0.7,
+  "links": []
+}

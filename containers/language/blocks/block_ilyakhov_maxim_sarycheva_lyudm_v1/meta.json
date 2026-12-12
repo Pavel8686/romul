@@ -1,0 +1,13 @@
+{
+  "id": "block_ilyakhov_maxim_sarycheva_lyudm_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Ilyakhov_Maxim_Sarycheva_Lyudmila_-_Pishi_sokraschay_Kak_sozdavat_silny_text_4-e_izd_-_2024",
+  "source": "Ilyakhov_Maxim_Sarycheva_Lyudmila_-_Pishi_sokraschay_Kak_sozdavat_silny_text_4-e_izd_-_2024.pdf",
+  "topic": "finance",
+  "chunks": 790,
+  "importance": 0.7,
+  "links": []
+}

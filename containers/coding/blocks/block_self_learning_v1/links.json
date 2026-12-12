@@ -1,0 +1,36 @@
+{
+  "links": [
+    {
+      "source": "block_self_learning_v1",
+      "target": "block_task_generator_v1",
+      "type": "excitatory",
+      "weight": 0.95,
+      "last_used": "2026-10-19",
+      "reason": "использует задачи"
+    },
+    {
+      "source": "block_self_learning_v1",
+      "target": "block_code_generator_v1",
+      "type": "excitatory",
+      "weight": 0.95,
+      "last_used": "2026-10-19",
+      "reason": "генерирует код"
+    },
+    {
+      "source": "block_self_learning_v1",
+      "target": "block_debugger_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-19",
+      "reason": "тестирует код"
+    },
+    {
+      "source": "block_self_learning_v1",
+      "target": "block_vector_store_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-19",
+      "reason": "сохраняет успехи"
+    }
+  ]
+}

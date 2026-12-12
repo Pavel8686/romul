@@ -1,0 +1,13 @@
+{
+  "id": "block_cobra_effect_how_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: cobra_effect_how",
+  "source": "cobra_effect_how.pdf",
+  "topic": "finance",
+  "chunks": 2884,
+  "importance": 0.7,
+  "links": []
+}

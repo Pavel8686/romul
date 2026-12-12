@@ -1,0 +1,13 @@
+{
+  "id": "block_buhuchet_lytneva_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: buhuchet_lytneva",
+  "source": "buhuchet_lytneva.pdf",
+  "topic": "finance",
+  "chunks": 1318,
+  "importance": 0.7,
+  "links": []
+}

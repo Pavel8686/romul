@@ -1,0 +1,13 @@
+{
+  "id": "block_learning_opencv_4_computer_vis_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Learning OpenCV 4 Computer Vision with Python 3 _ Get to -- Joseph Howse, Joe Minichino -- 3rd Edition, US, 2020 -- Packt Publishing, Limited -- isbn13 9781789530643 -- 9208fa33e5c1f93918e128f8e0781bec -- Anna’s Ar",
+  "source": "Learning OpenCV 4 Computer Vision with Python 3 _ Get to -- Joseph Howse, Joe Minichino -- 3rd Edition, US, 2020 -- Packt Publishing, Limited -- isbn13 9781789530643 -- 9208fa33e5c1f93918e128f8e0781bec -- Anna’s Ar.pdf",
+  "topic": "coding",
+  "chunks": 848,
+  "importance": 0.7,
+  "links": []
+}

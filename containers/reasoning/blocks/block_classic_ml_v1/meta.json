@@ -1,0 +1,28 @@
+{
+  "id": "block_classic_ml_v1",
+  "type": "skill_block",
+  "container": "reasoning",
+  "created": "2026-10-14",
+  "version": "v0.2",
+  "description": "Классическое ML: 3 модели на ирисах, выбор лучшей",
+  "source": "scripts/romul_v0_2.py",
+  "artifacts": [
+    "logs/day/romul_v0_2_models.png",
+    "logs/day/romul_v0_2_report.json"
+  ],
+  "models_tested": [
+    "LogisticRegression",
+    "DecisionTree",
+    "KNN_k5"
+  ],
+  "best_model": "LogisticRegression",
+  "metrics": {
+    "val_acc": 1.0,
+    "test_acc": 0.913
+  },
+  "notes": "DecisionTree переобучилась (train 100%, test 87%). KNN дала тот же результат, что LR. Val-набор мал (23 примера), поэтому val=100% не гарантирует идеальность.",
+  "importance": 0.6,
+  "links": [
+    {"to": "block_data_loader_v1", "reason": "использует подготовленные данные"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "block_code_fixer_v1",
+  "type": "skill_block",
+  "container": "coding",
+  "created": "2026-10-20",
+  "version": "v3.16",
+  "description": "Исправление ошибок в Python-коде",
+  "source": "scripts/code_fixer.py",
+  "api": ["fix", "_fix_syntax", "_try_fix", "_save_fix"],
+  "error_types": ["NameError", "ZeroDivisionError", "IndexError", "SyntaxError"],
+  "max_iterations": 3,
+  "success_rate": 0.75,
+  "importance": 0.95,
+  "links": [
+    {"to": "block_debugger_v1", "reason": "использует отладчик"},
+    {"to": "block_vector_store_v1", "reason": "сохраняет исправления"}
+  ]
+}

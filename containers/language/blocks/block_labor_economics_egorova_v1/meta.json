@@ -1,0 +1,13 @@
+{
+  "id": "block_labor_economics_egorova_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: labor_economics_egorova",
+  "source": "labor_economics_egorova.pdf",
+  "topic": "finance",
+  "chunks": 242,
+  "importance": 0.7,
+  "links": []
+}

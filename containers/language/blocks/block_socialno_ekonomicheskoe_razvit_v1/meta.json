@@ -1,0 +1,13 @@
+{
+  "id": "block_socialno_ekonomicheskoe_razvit_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: socialno_ekonomicheskoe_razvitie_regiona",
+  "source": "socialno_ekonomicheskoe_razvitie_regiona.pdf",
+  "topic": "finance",
+  "chunks": 790,
+  "importance": 0.7,
+  "links": []
+}

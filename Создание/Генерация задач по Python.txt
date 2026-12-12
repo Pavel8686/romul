@@ -1,0 +1,33 @@
+Как запустить бесконечную генерацию
+powershell
+cd D:\Romul
+python scripts\chat.py
+В чате:
+
+text
+/learn start
+Ожидаемо: Romul бесконечно генерирует задачи (TaskGeneratorV2 — 8 уровней, basic → quantum) и решает их. Остановка — Ctrl+C в консоли или /learn stop (если чат отвечает).
+
+Если хочешь с уровнем:
+
+text
+/learn start easy
+— только easy (basic), бесконечно.
+
+Если с лимитом (для теста):
+
+text
+/learn start easy 50
+
+После накопления unknown — переобучение LoRA
+powershell
+cd D:\Romul
+python scripts\chat.py
+text
+/learn retry-unknown
+/adapters train coding
+/quit
+
+Калибровка, которую мы добавили, — правильный первый шаг, но она только фильтрует, а не создаёт новые задачи. 
+Чтобы самообучение реально двигало Romul вперёд, нужно три вещи: новые источники задач, 
+оценка «зоны роста» (не просто «решается/не решается»), и отказ от шаблонного генератора в пользу LLM или эволюции.

@@ -1,0 +1,13 @@
+{
+  "id": "block_prospects_creation_interna_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: prospects_creation_interna",
+  "source": "prospects_creation_interna.pdf",
+  "topic": "finance",
+  "chunks": 312,
+  "importance": 0.7,
+  "links": []
+}

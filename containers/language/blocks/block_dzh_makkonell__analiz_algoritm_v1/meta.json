@@ -1,0 +1,13 @@
+{
+  "id": "block_dzh_makkonell__analiz_algoritm_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: Dzh_Makkonell__Analiz_algoritmov_Vvodny_kurs_2-e_dopolnennoe_izdanie",
+  "source": "Dzh_Makkonell__Analiz_algoritmov_Vvodny_kurs_2-e_dopolnennoe_izdanie.pdf",
+  "topic": "coding",
+  "chunks": 911,
+  "importance": 0.7,
+  "links": []
+}

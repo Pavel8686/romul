@@ -1,0 +1,42 @@
+"""Meta-Critic — оценка перспективности комбинации знаний.
+
+Сходство 0.3-0.7 = «связаны, но разные» → перспективно.
+Сходство < 0.3 = «про разное» → бессмысленно.
+Сходство > 0.9 = «одно и то же» → тривиально.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent.parent))
+
+import numpy as np
+from sentence_transformers import SentenceTransformer
+
+
+class MetaCritic:
+    def __init__(self, model_name="paraphrase-multilingual-MiniLM-L12-v2"):
+        self.model = SentenceTransformer(model_name)
+
+    def similarity(self, a, b):
+        ea = self.model.encode(a, normalize_embeddings=True)
+        eb = self.model.encode(b, normalize_embeddings=True)
+        return float(np.dot(ea, eb))
+
+    def assess(self, chunk_a, chunk_b):
+        sim = self.similarity(chunk_a, chunk_b)
+        if sim < 0.3:
+            return {"score": sim, "action": "reject",
+                    "reason": "фрагменты про разное"}
+        if sim > 0.9:
+            return {"score": sim, "action": "reject",
+                    "reason": "фрагменты тривиально похожи"}
+        return {"score": sim, "action": "explore",
+                "reason": "связаны, но разные — перспективно"}
+
+
+if __name__ == "__main__":
+    mc = MetaCritic()
+    a = "Бинарный поиск делит массив пополам"
+    b = "Сортировка слиянием рекурсивно делит массив"
+    c = "Рецепт борща: свекла, капуста, мясо"
+    print("a-b:", mc.assess(a, b))
+    print("a-c:", mc.assess(a, c))

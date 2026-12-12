@@ -1,0 +1,13 @@
+{
+  "id": "block_профессиональная_разработка_на_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Профессиональная разработка на Python_ использование -- Мэттью Уилкс; пер_ с англ_ А_ А_ Слинкина -- Москва, Russia, 2021 -- ДМК Пресс -- isbn13 9781484257920 -- 27947d9b70f7abcdc05adcf46fd7a5b6 -- Anna’s Archive",
+  "source": "Профессиональная разработка на Python_ использование -- Мэттью Уилкс; пер_ с англ_ А_ А_ Слинкина -- Москва, Russia, 2021 -- ДМК Пресс -- isbn13 9781484257920 -- 27947d9b70f7abcdc05adcf46fd7a5b6 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1568,
+  "importance": 0.7,
+  "links": []
+}

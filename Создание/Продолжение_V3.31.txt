@@ -1,0 +1,208 @@
+📋 ПРОМТ ДЛЯ ПРОДОЛЖЕНИЯ РАЗРАБОТКИ ROMUL — v3.30 (закрыт) → v3.31+
+🔑 БЛОК 1: ГДЕ МЫ НАХОДИМСЯ (контекст для нового чата)
+Дата: 2026-10-24
+Версия проекта: v3.30 (закрыт)
+Журнал: romul_journal.md
+Регрессия: tests/regression_v3.28.py — 36/36 passed
+Чекпоинт: models/v3.30/ — 20 файлов
+
+Что сделано в v3.30 (все шаги закрыты)
+Шаг	Что	Файлы	Результат
+A	/unknown discard + retry_unknown без Task:	chat.py, self_learning.py	pending 0, resolved 18, discard 18
+B	Лемматизация BM25 (pymorphy3)	rag.py	ставка=ставки=ставку → ['ставка'] → ar_2011 (score 5.682)
+Router	Keyword по корню, порог 0.5	router.py	8/8 запросов: ставк* → finance/keyword, python → coding/keyword
+C	MACD из книги ТА (1476 чанков)	rag.py, chat.py	MACD → tehnicheskiy-analiz..., dist=0.0, conf=0.739
+C2c-fix4	Hybrid: BM25 whitelist (macd, rsi, atr, bollinger...)	rag.py	регрессия 36/36, xyz123 → _no_answer
+D	5 PDF → finance/coding (+4064 чанка)	chat.py (inbox)	forex 658, psihologiya 385, 117639 1574, 31702914 1109, 5c7f 338
+Данные после v3.30
+Компонент	Значение
+knowledge_finance	44 332 чанков (было 41 816, +1476 ТА, +1043 D)
+knowledge_coding	23 764 чанков (в source новые книги: 117639 1574, 31702914 1109, 5c7f 338; count() — кэш ChromaDB, не критично)
+unknown	0 pending, 18 resolved, 18 discard
+LoRA	finance loss 6.9892, coding loss 7.9499
+prices	514 (508 moex + 6 cbr)
+EventsDB	4 события
+Известные проблемы (в v3.31)
+Router: форекс → general (не в FINANCE_KEYWORDS). Нужно добавить: форекс, forex, bollinger, atr, ema, sma, adx, cci, obv, трейдинг.
+
+OCR для скана Автоматизация...pdf (573 стр, 0 чанков) — если pytesseract + pdf2image установлены.
+
+Books P0 finance (Bodie — Инвестиции, Financial_markets, RL 3 книги) — скачать (5–10 ч).
+
+> /ask — не распознаётся (нужен .lstrip("> ") в handle_command).
+
+_process_file — пишет в processed до ingest (баг транзакционности).
+
+bm25_only whitelist — расширить (bollinger, atr, stochastic уже есть? — проверить).
+
+_diag_coding count — баг ChromaDB (не критично).
+
+🎯 БЛОК 2: КАК ЗАПУСТИТЬ ГЕНЕРАЦИЮ ЗАДАЧ ДЛЯ ROMUL (бесконечный Self-Learning)
+Цель: Romul сам генерирует задачи по Python и решает их, пока не остановишь. Неизвестные (нерешённые) задачи → unknown (mem). После — переобучение LoRA из памяти.
+
+Что уже есть в коде
+В scripts/chat.py есть команда:
+
+text
+/learn start [difficulty] [n]
+difficulty — easy / medium / hard / quantum (8 уровней в TaskGeneratorV2)
+
+n — max_iterations (если не указать — бесконечно, пока не /learn stop)
+
+В self_learning.py — SelfLearningLoop.start(difficulty, max_iterations=None):
+
+max_iterations=None → бесконечный цикл (while self.running)
+
+Каждая итерация: TaskGeneratorV2.generate() → CodeGenerator.generate() → run_sandbox() → успех: _save_success() в knowledge_coding; ошибка: unknown.add().
+
+Триггер LoRA: unknown_count >= 20 → пропускается на CPU (для демо).
+
+Как запустить бесконечную генерацию
+powershell
+cd D:\Romul
+python scripts\chat.py
+В чате:
+
+text
+/learn start
+Ожидаемо: Romul бесконечно генерирует задачи (TaskGeneratorV2 — 8 уровней, basic → quantum) и решает их. Остановка — Ctrl+C в консоли или /learn stop (если чат отвечает).
+
+Если хочешь с уровнем:
+
+text
+/learn start easy
+— только easy (basic), бесконечно.
+
+Если с лимитом (для теста):
+
+text
+/learn start easy 50
+— 50 итераций, потом стоп.
+
+Что происходит с неизвестными
+Успех: _save_success() → knowledge_coding (добавляется документ self_learn_...).
+
+Ошибка: unknown.add(content=f"Task: {task}\nError: ...") → containers/memory/unknown/level_1/.
+
+/unknown — покажет pending (нерешённые).
+
+/learn retry-unknown — попробует решить pending через CodeGenerator (v3.30 A2b — без Task: тоже).
+
+После накопления unknown — переобучение LoRA
+powershell
+cd D:\Romul
+python scripts\chat.py
+text
+/learn retry-unknown
+/adapters train coding
+/quit
+/learn retry-unknown — CodeGenerator попробует решить pending (шаблоны). /adapters train coding — LoRA на knowledge_coding (включая self_learn_* успехи). CPU: 30+ мин.
+
+Или автоматически: при /learn start (бесконечно) — каждые 10 успехов → consolidator.full_cycle(), при unknown >= 20 → триггер LoRA (но на CPU пропускается — см. self_learning.py, строки с print("(CPU: пропущено для демо)")).
+
+Важно
+/learn start без n — бесконечно (по коду max_iterations=None).
+
+Остановка — Ctrl+C (KeyboardInterrupt) или /learn stop (если чат ещё принимает команды).
+
+На CPU — медленно (каждая итерация — код + sandbox + сохранение). На GPU — быстрее, но v3.30 — student CPU.
+
+📚 БЛОК 3: ЧТО ДАЛЬШЕ (v3.31+)
+Приоритет 1 (Router — 15 мин)
+Файл: scripts/router.py, FINANCE_KEYWORDS.
+
+Добавить:
+
+python
+"форекс", "forex", "bollinger", "atr", "ema", "sma", "adx", "cci", "obv", "трейдинг", "дивиденд", "волатильн"
+Проверка: /route-test форекс → finance/keyword.
+
+Приоритет 2 (OCR — 1–2 ч)
+Проверить:
+
+powershell
+D:\Romul\romul-env\Scripts\python.exe -c "import pytesseract; print('OK')"
+D:\Romul\romul-env\Scripts\python.exe -c "import pdf2image; print('OK')"
+tesseract --version
+Если есть — _ocr_ingest.py (573 стр → ~1000 чанков в knowledge_coding). Если нет — pip install pytesseract pdf2image + tesseract (внешний).
+
+Приоритет 3 (Books P0 — 5–10 ч)
+Скачать: Bodie «Инвестиции», «Финансовые рынки», RL (3 книги — Sutton & Barto, Deep RL, RL Python). Положить в data/inbox/books/finance/ → /inbox scan.
+
+Приоритет 4 (RL-помощник — 1–2 дня)
+Файлы (новые): trading_env.py, rl_agent.py (DQN/PPO на PyTorch).
+
+Данные: prices (514) + EventsDB (4). Расширить до 3–5 лет (MOEX API).
+
+Интеграция: FinancialAdvisor (в chat.py) — RL-агент вместо правил.
+
+Приоритет 5 (мелкие баги — 1 ч)
+> /ask — .lstrip("> ") в handle_command.
+
+_process_file — транзакционность (не писать в processed до ingest).
+
+bm25_only whitelist — проверить/расширить.
+
+✅ ИТОГ
+v3.30 закрыт. Регрессия 36/36, чекпоинт 20 файлов, журнал — дописать D.
+
+Бесконечная генерация: /learn start (без n). Остановка: Ctrl+C / /learn stop. Неизвестные → unknown. После — /learn retry-unknown + /adapters train coding.
+
+Дальше: v3.31 — Router (15 мин) → OCR (1–2 ч) → Books P0 (5–10 ч) → RL (1–2 дня) → мелкие баги (1 ч).
+
+Начнём с Router? 🚀
+
+Обновлённый ПРОМТ (v3.30 → v3.31)
+В БЛОК 3 («Что дальше») — добавить:
+
+markdown
+### Приоритет 1.5 (Macro-команды — 3 ч)
+
+**Цель:** `/macro forecast`, `/macro var`, `/macro scenario` — прямой расчёт VAR.
+
+**Архитектура:**
+- `scripts/macro_model.py`: MacroModel (VAR на statsmodels, поля: rate, inflation, gdp, usd_rub, лаги 4).
+- `scripts/macro_forecast.py`: MacroForecaster (обёртка: forecast_report, var_report, scenario_report).
+- `scripts/prices_loader.py`: MOEX API 3–5 лет → prices (1500–2500 записей).
+- `scripts/chat.py`: /macro forecast|var|scenario|status.
+
+**Данные:**
+- prices: 514 (1 год) → 1500–2500 (3–5 лет, MOEX API).
+- EventsDB: 4 события (rate_hike, sanctions, oil_shock).
+
+**Команды:**
+- /macro forecast rate [horizon] — прогноз ставки.
+- /macro var rate inflation gdp — VAR-модель (R², AIC, Granger).
+- /macro scenario rate +2 — сценарий (ставка +2%).
+- /macro status — состояние модели.
+
+**Ограничения:**
+- 1 год данных — мало для VAR (нужно 3–5 лет).
+- R² 0.89 — на синтетике (реальные данные — проверить).
+- events — 4 (мало для каузальности).
+
+**Файлы (v3.31):**
+- macro_model.py (создать/расширить).
+- macro_forecast.py (создать).
+- prices_loader.py (создать).
+- chat.py (добавить /macro).
+И в БЛОК 4 («Команды») — добавить:
+
+markdown
+### Макроэкономика (v3.31)
+/macro forecast <field> [horizon]   — прогноз (VAR)
+/macro var <f1> <f2> ...            — VAR-модель (R², AIC, Granger)
+/macro scenario <field> <shock>     — сценарий (шок поля)
+/macro status                       — состояние модели
+/macro explain <field> <from> <to>  — каузальный отчёт (v3.30)
+Что делаем сейчас
+Вариант A: Проверить macro_model.py (есть/нет):
+
+powershell
+cd D:\Romul
+Select-String -Path scripts\*.py -Pattern "class MacroModel|def forecast|VAR" -List | Select-Object Path
+Вариант B: Сразу — создать macro_model.py + macro_forecast.py + prices_loader.py + патч chat.py (3 ч).
+
+Рекомендация: A (5 мин) → B (3 ч). Сначала — Router фикс (15 мин, форекс → finance), потом — макро-команды.
+
+Хочешь — начнём с проверки macro_model.py? Пришли вывод — по нему точный план.

@@ -1,0 +1,13 @@
+{
+  "id": "block_machine_learning_guide_for_oil_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Machine learning guide for oil and gas using Python _ ǂa -- Hoss Belyadi , Alireza Haghighat -- Elsevier Ltd_, Cambridge, MA, 2021 -- Elsevier Science -- isbn13 9780128219294 -- 911e7ab57739f2192a2a98b9d3f23871 -- ",
+  "source": "Machine learning guide for oil and gas using Python _ ǂa -- Hoss Belyadi , Alireza Haghighat -- Elsevier Ltd_, Cambridge, MA, 2021 -- Elsevier Science -- isbn13 9780128219294 -- 911e7ab57739f2192a2a98b9d3f23871 -- .pdf",
+  "topic": "coding",
+  "chunks": 1035,
+  "importance": 0.7,
+  "links": []
+}

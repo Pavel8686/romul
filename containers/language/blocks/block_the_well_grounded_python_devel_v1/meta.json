@@ -1,0 +1,13 @@
+{
+  "id": "block_the_well_grounded_python_devel_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: The Well-Grounded Python Developer (MEAP v9) -- Doug Farrel -- 2023 -- Manning Publications -- dedde572d82f6ce422979593027cac1d -- Anna’s Archive",
+  "source": "The Well-Grounded Python Developer (MEAP v9) -- Doug Farrel -- 2023 -- Manning Publications -- dedde572d82f6ce422979593027cac1d -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 793,
+  "importance": 0.7,
+  "links": []
+}

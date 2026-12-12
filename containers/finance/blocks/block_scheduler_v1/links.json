@@ -1,0 +1,20 @@
+{
+  "links": [
+    {
+      "source": "block_scheduler_v1",
+      "target": "block_market_data_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-18",
+      "reason": "обновляет котировки по расписанию"
+    },
+    {
+      "source": "block_scheduler_v1",
+      "target": "block_consolidator_v1",
+      "type": "excitatory",
+      "weight": 0.7,
+      "last_used": "2026-10-18",
+      "reason": "запускает консолидацию по расписанию"
+    }
+  ]
+}

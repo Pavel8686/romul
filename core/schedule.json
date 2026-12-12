@@ -1,0 +1,36 @@
+{
+  "phases": {
+    "day": {
+      "start": "08:00",
+      "end": "18:00",
+      "description": "Сбор знаний, работа Romul, диалоги",
+      "active": true
+    },
+    "evening": {
+      "start": "18:00",
+      "end": "22:00",
+      "description": "Проверка новых знаний на противоречия",
+      "active": true
+    },
+    "night": {
+      "start": "22:00",
+      "end": "06:00",
+      "description": "Консолидация: дообучение адаптеров смесью новых и старых знаний",
+      "active": true
+    },
+    "morning": {
+      "start": "06:00",
+      "end": "08:00",
+      "description": "Очистка: удаление дубликатов, архивация слабых блоков",
+      "active": true
+    }
+  },
+  "rules": {
+    "new_knowledge_ratio": 0.3,
+    "old_knowledge_ratio": 0.7,
+    "importance_threshold_archive": 0.2,
+    "weak_link_threshold": 0.1,
+    "link_decay_per_day": 0.99,
+    "link_strengthen_alpha": 0.01
+  }
+}

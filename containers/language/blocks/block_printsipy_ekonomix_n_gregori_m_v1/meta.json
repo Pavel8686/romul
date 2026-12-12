@@ -1,0 +1,13 @@
+{
+  "id": "block_printsipy_ekonomix_n_gregori_m_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-25",
+  "version": "v1.1",
+  "description": "Знания из источника: Printsipy_Ekonomix_N_Gregori_Menkyu",
+  "source": "Printsipy_Ekonomix_N_Gregori_Menkyu.pdf",
+  "topic": "finance",
+  "chunks": 3132,
+  "importance": 0.7,
+  "links": []
+}

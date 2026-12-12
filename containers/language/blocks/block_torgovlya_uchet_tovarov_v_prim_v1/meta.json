@@ -1,0 +1,13 @@
+{
+  "id": "block_torgovlya_uchet_tovarov_v_prim_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: torgovlya_uchet_tovarov_v_primerah",
+  "source": "torgovlya_uchet_tovarov_v_primerah.pdf",
+  "topic": "finance",
+  "chunks": 598,
+  "importance": 0.7,
+  "links": []
+}

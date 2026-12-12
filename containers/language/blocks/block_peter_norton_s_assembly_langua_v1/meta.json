@@ -1,0 +1,13 @@
+{
+  "id": "block_peter_norton_s_assembly_langua_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Peter Norton’s Assembly Language Book for the IBM PC -- Peter Norton and John Socha -- A Brady book, New York, Unknown, 1986 -- BradyGAMES -- isbn13 9780136619017 -- 1775394591d826136194eeb48bb12bee -- Anna’s Archi",
+  "source": "Peter Norton’s Assembly Language Book for the IBM PC -- Peter Norton and John Socha -- A Brady book, New York, Unknown, 1986 -- BradyGAMES -- isbn13 9780136619017 -- 1775394591d826136194eeb48bb12bee -- Anna’s Archi.pdf",
+  "topic": "coding",
+  "chunks": 815,
+  "importance": 0.7,
+  "links": []
+}

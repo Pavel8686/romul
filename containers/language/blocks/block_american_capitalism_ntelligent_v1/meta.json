@@ -1,0 +1,13 @@
+{
+  "id": "block_american_capitalism_ntelligent_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: american_capitalism_ntelligents",
+  "source": "american_capitalism_ntelligents.pdf",
+  "topic": "finance",
+  "chunks": 1151,
+  "importance": 0.7,
+  "links": []
+}

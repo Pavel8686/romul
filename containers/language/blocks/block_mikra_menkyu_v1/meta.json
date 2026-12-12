@@ -1,0 +1,13 @@
+{
+  "id": "block_mikra_menkyu_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Mikra_Menkyu",
+  "source": "Mikra_Menkyu.pdf",
+  "topic": "finance",
+  "chunks": 1,
+  "importance": 0.7,
+  "links": []
+}

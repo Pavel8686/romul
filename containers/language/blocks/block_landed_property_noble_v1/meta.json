@@ -1,0 +1,13 @@
+{
+  "id": "block_landed_property_noble_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: landed_property_noble",
+  "source": "landed_property_noble.pdf",
+  "topic": "finance",
+  "chunks": 652,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_python_for_everyone_cay_s__hor_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Python for Everyone -- Cay S_ Horstmann, Rance D_ Necaise -- 1, 2013-03-11 -- Wiley & Sons, Incorporated, John -- isbn13 9781118626139 -- caf923579b1eb1acfb24abe9ac3322b9 -- Anna’s Archive",
+  "source": "Python for Everyone -- Cay S_ Horstmann, Rance D_ Necaise -- 1, 2013-03-11 -- Wiley & Sons, Incorporated, John -- isbn13 9781118626139 -- caf923579b1eb1acfb24abe9ac3322b9 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 2665,
+  "importance": 0.7,
+  "links": []
+}

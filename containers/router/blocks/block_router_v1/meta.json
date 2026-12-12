@@ -1,0 +1,19 @@
+{
+  "id": "block_router_v1",
+  "type": "skill_block",
+  "container": "router",
+  "created": "2026-10-17",
+  "version": "v1.6",
+  "description": "Router: автоматическое определение темы запроса (гибрид: keyword + embedding)",
+  "source": "scripts/router.py",
+  "api": ["classify", "explain"],
+  "categories": ["finance", "coding", "general", "command", "unknown"],
+  "threshold": 0.4,
+  "methods": ["keyword", "embedding", "fallback"],
+  "importance": 0.95,
+  "links": [
+    {"to": "block_embedder_v1", "reason": "использует embedder для классификации"},
+    {"to": "block_rag_v1", "reason": "маршрутизирует запросы к RAG"},
+    {"to": "block_core_v1", "reason": "расширение маршрутизации ядра"}
+  ]
+}

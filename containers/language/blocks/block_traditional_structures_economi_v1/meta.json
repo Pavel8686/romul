@@ -1,0 +1,13 @@
+{
+  "id": "block_traditional_structures_economi_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: traditional_structures_economic",
+  "source": "traditional_structures_economic.pdf",
+  "topic": "finance",
+  "chunks": 991,
+  "importance": 0.7,
+  "links": []
+}

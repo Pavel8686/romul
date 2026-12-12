@@ -1,0 +1,13 @@
+{
+  "id": "block_afro_aziatskie_strany_i_novye__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: afro_aziatskie_strany_i_novye_tekhn_2019",
+  "source": "afro_aziatskie_strany_i_novye_tekhn_2019.pdf",
+  "topic": "finance",
+  "chunks": 795,
+  "importance": 0.7,
+  "links": []
+}

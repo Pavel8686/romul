@@ -1,0 +1,13 @@
+{
+  "id": "block_певзнер_я_а_государство_в_экон_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Певзнер Я.А. Государство в экономике Японии",
+  "source": "Певзнер Я.А. Государство в экономике Японии.pdf",
+  "topic": "finance",
+  "chunks": 1083,
+  "importance": 0.7,
+  "links": []
+}

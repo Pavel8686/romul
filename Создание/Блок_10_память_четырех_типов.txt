@@ -1,0 +1,37 @@
+БЛОК 10. ПАМЯТЬ ЧЕТЫРЁХ ТИПОВ ⭐
+КОНТЕЙНЕР: memory
+ВЕРСИЯ: v0.10 «помнит»
+АРТЕФАКТ: containers/memory/memory.py
+
+ТИПЫ ПАМЯТИ:
+- working — рабочая (минуты, текущий диалог)
+- episodic — эпизодическая (дни–недели, события)
+- semantic — семантическая (месяцы–годы, факты)
+- procedural — процедурная (навыки, постоянно)
+
+ЭТАПЫ:
+1. Класс MemoryType (enum).
+2. Класс MemoryBlock — блок памяти с полями:
+   content, type, importance, created, last_used, source.
+3. Класс MemoryManager:
+   - add(content, type) — запись.
+   - search(query, type) — поиск.
+   - promote(block_id) — переход working → episodic → semantic.
+   - archive(block_id) — в архив.
+4. Правила перехода между типами.
+5. Хранение: containers/memory/<type>/*.json или SQLite.
+6. Тесты: запись, поиск, promotion, archive.
+
+ПРОВЕРКА:
+- Записать 10 фактов в working.
+- Найти по запросу.
+- Promotion: working → episodic работает.
+- Архивация: важность < 0.2 → архив.
+
+АРТЕФАКТЫ:
+- containers/memory/memory.py
+- containers/memory/schema.json
+- tests/test_memory.py
+- Запись v0.10
+
+СЛЕДУЮЩИЙ БЛОК: 11 — Связи и важность (core). ⭐

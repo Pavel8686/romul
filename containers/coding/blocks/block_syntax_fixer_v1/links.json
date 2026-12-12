@@ -1,0 +1,5 @@
+{
+  "links": [
+    {"source": "block_syntax_fixer_v1", "target": "block_code_fixer_v1", "type": "excitatory", "weight": 0.95, "last_used": "2026-10-20", "reason": "используется CodeFixer"}
+  ]
+}

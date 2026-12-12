@@ -1,0 +1,13 @@
+{
+  "id": "block_nevidimye_vojny_xx_veka_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: nevidimye_vojny_xx_veka",
+  "source": "nevidimye_vojny_xx_veka.pdf",
+  "topic": "finance",
+  "chunks": 614,
+  "importance": 0.7,
+  "links": []
+}

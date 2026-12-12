@@ -1,0 +1,13 @@
+{
+  "id": "block_abyteofpythonrussian_2_01_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: AByteofPythonRussian-2.01",
+  "source": "AByteofPythonRussian-2.01.pdf",
+  "topic": "coding",
+  "chunks": 342,
+  "importance": 0.7,
+  "links": []
+}

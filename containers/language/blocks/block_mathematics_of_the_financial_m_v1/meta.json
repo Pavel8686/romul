@@ -1,0 +1,13 @@
+{
+  "id": "block_mathematics_of_the_financial_m_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Mathematics_of_the_Financial_Markets_Financial_Instruments_and_Derivatives",
+  "source": "Mathematics_of_the_Financial_Markets_Financial_Instruments_and_Derivatives.pdf",
+  "topic": "finance",
+  "chunks": 900,
+  "importance": 0.7,
+  "links": []
+}

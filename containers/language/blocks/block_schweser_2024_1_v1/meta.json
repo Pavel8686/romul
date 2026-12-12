@@ -1,0 +1,13 @@
+{
+  "id": "block_schweser_2024_1_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Schweser.2024.1",
+  "source": "Schweser.2024.1.pdf",
+  "topic": "finance",
+  "chunks": 525,
+  "importance": 0.7,
+  "links": []
+}

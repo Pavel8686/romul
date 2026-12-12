@@ -1,0 +1,26 @@
+{
+  "id": "block_numpy_nn_v1",
+  "type": "skill_block",
+  "container": "reasoning",
+  "created": "2026-10-14",
+  "version": "v0.3",
+  "description": "Нейросеть с нуля на NumPy. Решение XOR вручную: forward, backprop, gradient descent.",
+  "source": "scripts/romul_v0_3_numpy.py",
+  "artifacts": [
+    "logs/day/romul_v0_3_xor.png",
+    "logs/day/romul_v0_3_report.json"
+  ],
+  "architecture": "2 -> 4 (sigmoid) -> 1 (sigmoid)",
+  "task": "XOR",
+  "metrics": {
+    "final_loss": 0.000697,
+    "accuracy": 1.0,
+    "epochs": 5000,
+    "learning_rate": 1.0
+  },
+  "notes": "Ключевое понимание: без нелинейности XOR не решается. NumPy-реализация показывает, что делает PyTorch внутри.",
+  "importance": 0.8,
+  "links": [
+    {"to": "block_classic_ml_v1", "reason": "продолжение reasoning: от готовых моделей к ручной"}
+  ]
+}

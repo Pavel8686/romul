@@ -1,0 +1,13 @@
+{
+  "id": "block_teach_yourself_visually_python_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Teach Yourself VISUALLY Python (Teach Yourself VISUALLY -- Hart-Davis, Ted;Hart-Davis, Guy;; Ted Hart-Davis -- John Wiley & Sons, Inc_ (trade), -- isbn13 9781119860259 -- dedbf0121442e8ac255aad040319f159 -- Anna’s ",
+  "source": "Teach Yourself VISUALLY Python (Teach Yourself VISUALLY -- Hart-Davis, Ted;Hart-Davis, Guy;; Ted Hart-Davis -- John Wiley & Sons, Inc_ (trade), -- isbn13 9781119860259 -- dedbf0121442e8ac255aad040319f159 -- Anna’s .pdf",
+  "topic": "coding",
+  "chunks": 657,
+  "importance": 0.7,
+  "links": []
+}

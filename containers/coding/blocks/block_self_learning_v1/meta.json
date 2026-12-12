@@ -1,0 +1,19 @@
+{
+  "id": "block_self_learning_v1",
+  "type": "skill_block",
+  "container": "coding",
+  "created": "2026-10-19",
+  "version": "v3.4",
+  "description": "Бесконечный цикл самообучения: задача → код → тест → сохранение",
+  "source": "scripts/self_learning.py",
+  "api": ["start", "stop", "status"],
+  "components": ["TaskGenerator", "CodeGenerator", "TestGenerator", "Debugger"],
+  "success_rate": 1.0,
+  "importance": 1.0,
+  "links": [
+    {"to": "block_task_generator_v1", "reason": "использует задачи"},
+    {"to": "block_code_generator_v1", "reason": "генерирует код"},
+    {"to": "block_debugger_v1", "reason": "тестирует код"},
+    {"to": "block_vector_store_v1", "reason": "сохраняет успехи"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_robotics_at_home_with_raspberr_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: ROBOTICS AT HOME WITH RASPBERRY PI PICO _ build autonomous -- Danny Staple -- Mar 17, 2023 -- Packt Publishing Limited -- isbn13 9781803230412 -- 990f8a88145e860bbcdef9dcc5e8c3eb -- Anna’s Archive",
+  "source": "ROBOTICS AT HOME WITH RASPBERRY PI PICO _ build autonomous -- Danny Staple -- Mar 17, 2023 -- Packt Publishing Limited -- isbn13 9781803230412 -- 990f8a88145e860bbcdef9dcc5e8c3eb -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 788,
+  "importance": 0.7,
+  "links": []
+}

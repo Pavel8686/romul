@@ -1,0 +1,13 @@
+{
+  "id": "block_моисеев_с_р_денежно_кредитная__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Моисеев С.Р., Денежно-кредитная политика",
+  "source": "Моисеев С.Р., Денежно-кредитная политика.pdf",
+  "topic": "finance",
+  "chunks": 2609,
+  "importance": 0.7,
+  "links": []
+}

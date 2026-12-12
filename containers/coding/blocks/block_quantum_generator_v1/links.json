@@ -1,0 +1,6 @@
+{
+  "links": [
+    {"source": "block_quantum_generator_v1", "target": "block_code_generator_v1", "type": "excitatory", "weight": 0.9, "last_used": "2026-10-20", "reason": "расширение генератора"},
+    {"source": "block_quantum_generator_v1", "target": "block_task_generator_v2", "type": "excitatory", "weight": 0.95, "last_used": "2026-10-20", "reason": "уровень 8 — quantum"}
+  ]
+}

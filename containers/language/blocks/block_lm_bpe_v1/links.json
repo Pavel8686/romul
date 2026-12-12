@@ -1,0 +1,20 @@
+{
+  "links": [
+    {
+      "source": "block_lm_bpe_v1",
+      "target": "block_bpe_tokenizer_v1",
+      "type": "excitatory",
+      "weight": 0.95,
+      "last_used": "2026-10-17",
+      "reason": "использует BPE-токенизатор"
+    },
+    {
+      "source": "block_lm_bpe_v1",
+      "target": "block_lm_v1",
+      "type": "excitatory",
+      "weight": 0.8,
+      "last_used": "2026-10-17",
+      "reason": "развитие посимвольной модели v0.7"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_машинное_обучение_с_использова_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Машинное обучение с использованием Python_ Сборник рецептов_ -- Элбон, Крис -- 2019 -- БХВ-Петербург -- isbn13 9781491989388 -- 7222ee34c2b6439e7ffae5e563a0fb94 -- Anna’s Archive",
+  "source": "Машинное обучение с использованием Python_ Сборник рецептов_ -- Элбон, Крис -- 2019 -- БХВ-Петербург -- isbn13 9781491989388 -- 7222ee34c2b6439e7ffae5e563a0fb94 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 864,
+  "importance": 0.7,
+  "links": []
+}

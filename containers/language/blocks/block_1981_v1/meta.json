@@ -1,0 +1,13 @@
+{
+  "id": "block_1981_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: 1981",
+  "source": "1981.pdf",
+  "topic": "finance",
+  "chunks": 413,
+  "importance": 0.7,
+  "links": []
+}

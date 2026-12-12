@@ -1,0 +1,13 @@
+{
+  "id": "block_новый_взгляд_на_экономическую__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Новый взгляд на экономическую географию",
+  "source": "Новый взгляд на экономическую географию.pdf",
+  "topic": "finance",
+  "chunks": 2667,
+  "importance": 0.7,
+  "links": []
+}

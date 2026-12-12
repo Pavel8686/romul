@@ -1,0 +1,13 @@
+{
+  "id": "block_ekonomika_organizatsii_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ekonomika_organizatsii",
+  "source": "ekonomika_organizatsii.pdf",
+  "topic": "finance",
+  "chunks": 1176,
+  "importance": 0.7,
+  "links": []
+}

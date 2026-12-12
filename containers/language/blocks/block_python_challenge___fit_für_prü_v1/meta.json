@@ -1,0 +1,13 @@
+{
+  "id": "block_python_challenge___fit_für_prü_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Python Challenge _ Fit für Prüfung, Job-Interview und Praxis -- Michael Inden -- 1_ Auflage, Heidelberg, 2021 -- _dpunkt_verlag GmbH_ -- isbn13 9783864908095 -- 68087e60e2dc2dd8f0238c4474d61ea1 -- Anna’s Archive",
+  "source": "Python Challenge _ Fit für Prüfung, Job-Interview und Praxis -- Michael Inden -- 1_ Auflage, Heidelberg, 2021 -- _dpunkt_verlag GmbH_ -- isbn13 9783864908095 -- 68087e60e2dc2dd8f0238c4474d61ea1 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1151,
+  "importance": 0.7,
+  "links": []
+}

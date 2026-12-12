@@ -1,0 +1,13 @@
+{
+  "id": "block_mikroekonomika_tretiy_uroven_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: mikroekonomika_tretiy_uroven",
+  "source": "mikroekonomika_tretiy_uroven.pdf",
+  "topic": "finance",
+  "chunks": 2189,
+  "importance": 0.7,
+  "links": []
+}

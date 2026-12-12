@@ -1,0 +1,13 @@
+{
+  "id": "block_бухгалтерский_учет_от_истоков__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Бухгалтерский учет от истоков до наших дней",
+  "source": "Бухгалтерский учет от истоков до наших дней.pdf",
+  "topic": "finance",
+  "chunks": 2555,
+  "importance": 0.7,
+  "links": []
+}

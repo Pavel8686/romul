@@ -1,0 +1,13 @@
+{
+  "id": "block_python_machine_learning___mach_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Python Machine Learning _ Machine Learning and Deep Learning -- Raschka, Sebastian, Mirjalili, Vahid -- 3rd ed, Birmingham, 2019 -- Packt Publishing - -- isbn13 9780145682101 -- c2ff5355cf41fa2a82bdfb0ed900c49c -- ",
+  "source": "Python Machine Learning _ Machine Learning and Deep Learning -- Raschka, Sebastian, Mirjalili, Vahid -- 3rd ed, Birmingham, 2019 -- Packt Publishing - -- isbn13 9780145682101 -- c2ff5355cf41fa2a82bdfb0ed900c49c -- .pdf",
+  "topic": "coding",
+  "chunks": 1790,
+  "importance": 0.7,
+  "links": []
+}

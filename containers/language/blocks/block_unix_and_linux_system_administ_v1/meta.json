@@ -1,0 +1,13 @@
+{
+  "id": "block_unix_and_linux_system_administ_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Unix and Linux System Administration Handbook Fifth Edition -- Evi Nemeth; Garth Snyder; Trent R_ Hein; Ben Whaley; Dan -- 5th Edition, August 8, 2017 -- isbn13 9780134277554 -- e8545fe59b8b9a085479d1a1c046300a -- ",
+  "source": "Unix and Linux System Administration Handbook Fifth Edition -- Evi Nemeth; Garth Snyder; Trent R_ Hein; Ben Whaley; Dan -- 5th Edition, August 8, 2017 -- isbn13 9780134277554 -- e8545fe59b8b9a085479d1a1c046300a -- .pdf",
+  "topic": "coding",
+  "chunks": 4384,
+  "importance": 0.7,
+  "links": []
+}

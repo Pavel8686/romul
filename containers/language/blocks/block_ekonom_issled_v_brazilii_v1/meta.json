@@ -1,0 +1,13 @@
+{
+  "id": "block_ekonom_issled_v_brazilii_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ekonom_issled_v_brazilii",
+  "source": "ekonom_issled_v_brazilii.pdf",
+  "topic": "finance",
+  "chunks": 589,
+  "importance": 0.7,
+  "links": []
+}

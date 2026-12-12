@@ -1,0 +1,13 @@
+{
+  "id": "block_sudby_kapitalizma_v_rossii_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: sudby_kapitalizma_v_rossii",
+  "source": "sudby_kapitalizma_v_rossii.pdf",
+  "topic": "finance",
+  "chunks": 241,
+  "importance": 0.7,
+  "links": []
+}

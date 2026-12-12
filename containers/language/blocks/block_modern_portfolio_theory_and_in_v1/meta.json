@@ -1,0 +1,13 @@
+{
+  "id": "block_modern_portfolio_theory_and_in_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Modern_Portfolio_Theory_and_Investment_Analysis_by_Edwin_J_Elton",
+  "source": "Modern_Portfolio_Theory_and_Investment_Analysis_by_Edwin_J_Elton.pdf",
+  "topic": "finance",
+  "chunks": 3063,
+  "importance": 0.7,
+  "links": []
+}

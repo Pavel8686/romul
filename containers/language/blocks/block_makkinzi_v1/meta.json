@@ -1,0 +1,13 @@
+{
+  "id": "block_makkinzi_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Makkinzi",
+  "source": "Makkinzi.pdf",
+  "topic": "finance",
+  "chunks": 978,
+  "importance": 0.7,
+  "links": []
+}

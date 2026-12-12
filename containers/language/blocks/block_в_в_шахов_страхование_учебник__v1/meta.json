@@ -1,0 +1,13 @@
+{
+  "id": "block_в_в_шахов_страхование_учебник__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: В. В. Шахов - Страхование. Учебник для вузов - 2003",
+  "source": "В. В. Шахов - Страхование. Учебник для вузов - 2003.pdf",
+  "topic": "finance",
+  "chunks": 962,
+  "importance": 0.7,
+  "links": []
+}

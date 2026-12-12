@@ -1,0 +1,13 @@
+{
+  "id": "block_ekonomicheskaya_otstalost_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ekonomicheskaya_otstalost",
+  "source": "ekonomicheskaya_otstalost.pdf",
+  "topic": "finance",
+  "chunks": 1698,
+  "importance": 0.7,
+  "links": []
+}

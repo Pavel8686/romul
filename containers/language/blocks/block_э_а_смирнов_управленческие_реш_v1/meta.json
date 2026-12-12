@@ -1,0 +1,13 @@
+{
+  "id": "block_э_а_смирнов_управленческие_реш_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Э. А. Смирнов - Управленческие решения - 2001",
+  "source": "Э. А. Смирнов - Управленческие решения - 2001.pdf",
+  "topic": "finance",
+  "chunks": 684,
+  "importance": 0.7,
+  "links": []
+}

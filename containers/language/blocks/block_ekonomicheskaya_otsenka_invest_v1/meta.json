@@ -1,0 +1,13 @@
+{
+  "id": "block_ekonomicheskaya_otsenka_invest_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ekonomicheskaya_otsenka_investitsiy",
+  "source": "ekonomicheskaya_otsenka_investitsiy.pdf",
+  "topic": "finance",
+  "chunks": 306,
+  "importance": 0.7,
+  "links": []
+}

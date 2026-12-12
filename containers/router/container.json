@@ -1,0 +1,8 @@
+{
+  "name": "router",
+  "description": "Автоматическое определение темы запроса и переключение блоков",
+  "created": "2026-10-17",
+  "registered_in_core": true,
+  "blocks": ["block_router_v1"],
+  "categories": ["finance", "coding", "general", "command", "unknown"]
+}

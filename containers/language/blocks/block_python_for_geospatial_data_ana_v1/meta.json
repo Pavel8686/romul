@@ -1,0 +1,13 @@
+{
+  "id": "block_python_for_geospatial_data_ana_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Python for geospatial data analysis _ theory, tools, and -- Bonny P_ McClain -- O'Reilly Media, Sebastopol, CA, 2022 -- O'Reilly Media, Incorporated -- isbn13 9781098104726 -- bb2ffd02ab0c74785e50c9e41a66bbc8 -- An",
+  "source": "Python for geospatial data analysis _ theory, tools, and -- Bonny P_ McClain -- O'Reilly Media, Sebastopol, CA, 2022 -- O'Reilly Media, Incorporated -- isbn13 9781098104726 -- bb2ffd02ab0c74785e50c9e41a66bbc8 -- An.pdf",
+  "topic": "coding",
+  "chunks": 568,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_математика_на_python_криволапо_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Математика на Python -- Криволапов, Сергей Яковлевич -- 2022 -- КНОРУС -- isbn13 9785406066065 -- 43ebda69e73ccb0faea238b6e8b91014 -- Anna’s Archive",
+  "source": "Математика на Python -- Криволапов, Сергей Яковлевич -- 2022 -- КНОРУС -- isbn13 9785406066065 -- 43ebda69e73ccb0faea238b6e8b91014 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 660,
+  "importance": 0.7,
+  "links": []
+}

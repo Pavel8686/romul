@@ -1,0 +1,13 @@
+{
+  "id": "block_modelirovaniye_ekonom_protsess_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: modelirovaniye_ekonom_protsessov",
+  "source": "modelirovaniye_ekonom_protsessov.pdf",
+  "topic": "finance",
+  "chunks": 1055,
+  "importance": 0.7,
+  "links": []
+}

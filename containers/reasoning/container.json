@@ -1,0 +1,14 @@
+{
+  "name": "reasoning",
+  "description": "Мышление, логика, классификация",
+  "created": "2026-10-14",
+  "registered_in_core": true,
+  "blocks": [
+    "block_classic_ml_v1",
+    "block_numpy_nn_v1",
+    "block_pytorch_v1",
+    "block_training_v1",
+    "block_cnn_v1",
+    "block_lstm_v1"
+  ]
+}

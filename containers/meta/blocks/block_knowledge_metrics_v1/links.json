@@ -1,0 +1,6 @@
+{
+  "links": [
+    {"source": "block_knowledge_metrics_v1", "target": "block_vector_store_v1", "type": "excitatory", "weight": 0.9, "last_used": "2026-10-19", "reason": "считает chunks"},
+    {"source": "block_knowledge_metrics_v1", "target": "block_market_data_v1", "type": "excitatory", "weight": 0.85, "last_used": "2026-10-19", "reason": "считает новости и макро"}
+  ]
+}

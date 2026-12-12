@@ -1,0 +1,13 @@
+{
+  "id": "block_python_для_excel_феликс_зумште_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Python для Excel -- Феликс Зумштейн -- 2023 -- БХВ-Петербург -- isbn13 9781492081005 -- 751fbae7fb9ab26c7d33f4ee40909086 -- Anna’s Archive",
+  "source": "Python для Excel -- Феликс Зумштейн -- 2023 -- БХВ-Петербург -- isbn13 9781492081005 -- 751fbae7fb9ab26c7d33f4ee40909086 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 918,
+  "importance": 0.7,
+  "links": []
+}

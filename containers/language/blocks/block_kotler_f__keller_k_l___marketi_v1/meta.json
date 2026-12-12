@@ -1,0 +1,13 @@
+{
+  "id": "block_kotler_f__keller_k_l___marketi_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Kotler_F__Keller_K_L_-_Marketing_menedzhment_Klassicheskiy_zarubezhny_uchebnik",
+  "source": "Kotler_F__Keller_K_L_-_Marketing_menedzhment_Klassicheskiy_zarubezhny_uchebnik.pdf",
+  "topic": "finance",
+  "chunks": 4781,
+  "importance": 0.7,
+  "links": []
+}

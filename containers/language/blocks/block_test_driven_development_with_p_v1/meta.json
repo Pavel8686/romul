@@ -1,0 +1,13 @@
+{
+  "id": "block_test_driven_development_with_p_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: Test-Driven_Development_with_Python_Obey_the_Testing_Goat_Using_Django_Selenium_and_JavaScript_2nd_Edition",
+  "source": "Test-Driven_Development_with_Python_Obey_the_Testing_Goat_Using_Django_Selenium_and_JavaScript_2nd_Edition.pdf",
+  "topic": "coding",
+  "chunks": 1248,
+  "importance": 0.7,
+  "links": []
+}

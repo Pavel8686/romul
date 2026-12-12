@@ -1,0 +1,13 @@
+{
+  "id": "block_макроэкономическая_региональна_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-31",
+  "version": "v1.1",
+  "description": "Знания из источника: Макроэкономическая региональная статистика_ учебное пособие -- Герасимов Б_И_, Гурова Л_Г_, и др_ -- Тамбов, Russia, 2004 -- Изд-во ТГТУ -- isbn13 9785826502891 -- 5811a8acffc48daec2ff98decdac5db7 -- Anna’s Archive",
+  "source": "Макроэкономическая региональная статистика_ учебное пособие -- Герасимов Б_И_, Гурова Л_Г_, и др_ -- Тамбов, Russia, 2004 -- Изд-во ТГТУ -- isbn13 9785826502891 -- 5811a8acffc48daec2ff98decdac5db7 -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 252,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_buhuchet_bankoperacy_bank_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: buhuchet_bankoperacy_bank",
+  "source": "buhuchet_bankoperacy_bank.pdf",
+  "topic": "finance",
+  "chunks": 988,
+  "importance": 0.7,
+  "links": []
+}

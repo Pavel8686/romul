@@ -1,0 +1,13 @@
+{
+  "id": "block_zhile_rynok_i_razdacha_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: zhile_rynok_i_razdacha",
+  "source": "zhile_rynok_i_razdacha.pdf",
+  "topic": "finance",
+  "chunks": 486,
+  "importance": 0.7,
+  "links": []
+}

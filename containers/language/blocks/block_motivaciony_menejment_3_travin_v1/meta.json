@@ -1,0 +1,13 @@
+{
+  "id": "block_motivaciony_menejment_3_travin_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: motivaciony_menejment_3_travin",
+  "source": "motivaciony_menejment_3_travin.pdf",
+  "topic": "finance",
+  "chunks": 222,
+  "importance": 0.7,
+  "links": []
+}

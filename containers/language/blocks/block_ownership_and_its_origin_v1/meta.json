@@ -1,0 +1,13 @@
+{
+  "id": "block_ownership_and_its_origin_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ownership_and_its_origin",
+  "source": "ownership_and_its_origin.pdf",
+  "topic": "finance",
+  "chunks": 502,
+  "importance": 0.7,
+  "links": []
+}

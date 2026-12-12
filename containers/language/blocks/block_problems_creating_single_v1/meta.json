@@ -1,0 +1,13 @@
+{
+  "id": "block_problems_creating_single_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: problems_creating_single",
+  "source": "problems_creating_single.pdf",
+  "topic": "finance",
+  "chunks": 281,
+  "importance": 0.7,
+  "links": []
+}

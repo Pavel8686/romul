@@ -1,0 +1,13 @@
+{
+  "id": "block_lizing_shabashev_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: lizing_shabashev",
+  "source": "lizing_shabashev.pdf",
+  "topic": "finance",
+  "chunks": 506,
+  "importance": 0.7,
+  "links": []
+}

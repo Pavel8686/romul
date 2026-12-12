@@ -1,0 +1,13 @@
+{
+  "id": "block_sotsialisticheskaya_sistema_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: sotsialisticheskaya_sistema",
+  "source": "sotsialisticheskaya_sistema.pdf",
+  "topic": "finance",
+  "chunks": 2597,
+  "importance": 0.7,
+  "links": []
+}

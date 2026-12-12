@@ -1,0 +1,13 @@
+{
+  "id": "block_м_и_яндиев_финансы_регионов_20_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: М. И. Яндиев - Финансы регионов - 2004 - 2006",
+  "source": "М. И. Яндиев - Финансы регионов - 2004 - 2006.pdf",
+  "topic": "finance",
+  "chunks": 529,
+  "importance": 0.7,
+  "links": []
+}

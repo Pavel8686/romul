@@ -1,0 +1,13 @@
+{
+  "id": "block_the_economics_of_russian_trans_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: The Economics of Russian Transition -- Yegor Gaidar (Editor) -- 1st edition, August 15, 2002 -- The MIT Press; MIT Press (MA) -- isbn13 9780262072199 -- d1303b4d66026d71490f256134c5ddae -- Anna’s Archive",
+  "source": "The Economics of Russian Transition -- Yegor Gaidar (Editor) -- 1st edition, August 15, 2002 -- The MIT Press; MIT Press (MA) -- isbn13 9780262072199 -- d1303b4d66026d71490f256134c5ddae -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 3145,
+  "importance": 0.7,
+  "links": []
+}

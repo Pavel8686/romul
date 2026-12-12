@@ -1,0 +1,13 @@
+{
+  "id": "block_makroekonomika_matveeva_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-11-04",
+  "version": "v1.1",
+  "description": "Знания из источника: Makroekonomika_Matveeva",
+  "source": "Makroekonomika_Matveeva.djvu",
+  "topic": "finance",
+  "chunks": 1270,
+  "importance": 0.7,
+  "links": []
+}

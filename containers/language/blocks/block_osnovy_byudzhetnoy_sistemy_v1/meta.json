@@ -1,0 +1,13 @@
+{
+  "id": "block_osnovy_byudzhetnoy_sistemy_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: osnovy_byudzhetnoy_sistemy",
+  "source": "osnovy_byudzhetnoy_sistemy.pdf",
+  "topic": "finance",
+  "chunks": 574,
+  "importance": 0.7,
+  "links": []
+}

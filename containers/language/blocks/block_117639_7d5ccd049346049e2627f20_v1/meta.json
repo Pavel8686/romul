@@ -1,0 +1,13 @@
+{
+  "id": "block_117639_7d5ccd049346049e2627f20_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-24",
+  "version": "v1.1",
+  "description": "Знания из источника: 117639_7d5ccd049346049e2627f20f6b30785f",
+  "source": "117639_7d5ccd049346049e2627f20f6b30785f.pdf",
+  "topic": "coding",
+  "chunks": 1574,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_economy_organization_amirhanov_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: economy_organization_amirhanova",
+  "source": "economy_organization_amirhanova.pdf",
+  "topic": "finance",
+  "chunks": 496,
+  "importance": 0.7,
+  "links": []
+}

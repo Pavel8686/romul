@@ -1,0 +1,13 @@
+{
+  "id": "block_vvedenie_v_statisticheskoe_obu_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: vvedenie-v-statisticheskoe-obuchenie-s-primerami-na-yazyke-python",
+  "source": "vvedenie-v-statisticheskoe-obuchenie-s-primerami-na-yazyke-python.pdf",
+  "topic": "coding",
+  "chunks": 2227,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_fluent_python_clear_concise_an_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: Fluent Python - Clear, Concise and Effective Programming - 2th Edition - Luciano Ramalho - O'Reilly Media (2021)",
+  "source": "Fluent Python - Clear, Concise and Effective Programming - 2th Edition - Luciano Ramalho - O'Reilly Media (2021).pdf",
+  "topic": "coding",
+  "chunks": 2440,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_methods_evaluating_effectivene_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: methods_evaluating_effectiveness",
+  "source": "methods_evaluating_effectiveness.pdf",
+  "topic": "finance",
+  "chunks": 231,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_probl_izmer_zatrat_i_rezult_pr_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: probl_izmer_zatrat_i_rezult_pri_opt_plan",
+  "source": "probl_izmer_zatrat_i_rezult_pri_opt_plan.pdf",
+  "topic": "finance",
+  "chunks": 1406,
+  "importance": 0.7,
+  "links": []
+}

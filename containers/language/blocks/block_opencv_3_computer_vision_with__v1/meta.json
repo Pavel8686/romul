@@ -1,0 +1,13 @@
+{
+  "id": "block_opencv_3_computer_vision_with__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: OpenCV 3 Computer Vision with Python Cookbook _ Leverage the -- Aleksei Spizhevoi, Aleksandr Rybnikov -- 1, 2018 -- Packt Publishing Limited -- isbn13 9781788474443 -- 39f8d352e567104407e0da2f0023631b -- Anna’s Arc",
+  "source": "OpenCV 3 Computer Vision with Python Cookbook _ Leverage the -- Aleksei Spizhevoi, Aleksandr Rybnikov -- 1, 2018 -- Packt Publishing Limited -- isbn13 9781788474443 -- 39f8d352e567104407e0da2f0023631b -- Anna’s Arc.pdf",
+  "topic": "coding",
+  "chunks": 507,
+  "importance": 0.7,
+  "links": []
+}

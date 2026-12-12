@@ -1,0 +1,13 @@
+{
+  "id": "block_the_montadison_case_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: the_montadison_case",
+  "source": "the_montadison_case.pdf",
+  "topic": "finance",
+  "chunks": 560,
+  "importance": 0.7,
+  "links": []
+}

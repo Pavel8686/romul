@@ -1,0 +1,13 @@
+{
+  "id": "block_financial_economics_and_econom_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Financial_Economics_and_Econometrics_Laopodis_Nikiforos_T",
+  "source": "Financial_Economics_and_Econometrics_Laopodis_Nikiforos_T.pdf",
+  "topic": "finance",
+  "chunks": 2949,
+  "importance": 0.7,
+  "links": []
+}

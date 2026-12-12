@@ -1,0 +1,36 @@
+{
+  "links": [
+    {
+      "source": "block_consolidator_v1",
+      "target": "block_memory_v1",
+      "type": "excitatory",
+      "weight": 0.95,
+      "last_used": "2026-10-15",
+      "reason": "читает и promotes память"
+    },
+    {
+      "source": "block_consolidator_v1",
+      "target": "block_links_manager_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-15",
+      "reason": "применяет затухание и prune связей"
+    },
+    {
+      "source": "block_consolidator_v1",
+      "target": "block_salience_v1",
+      "type": "excitatory",
+      "weight": 0.7,
+      "last_used": "2026-10-15",
+      "reason": "сбрасывает salience в фазе утро"
+    },
+    {
+      "source": "block_consolidator_v1",
+      "target": "block_core_v1",
+      "type": "inhibitory",
+      "weight": 0.95,
+      "last_used": "2026-10-15",
+      "reason": "ЯДРО НЕ ОБУЧАЕТСЯ. Consolidator не касается ядра."
+    }
+  ]
+}

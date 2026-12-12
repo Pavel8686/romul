@@ -1,0 +1,13 @@
+{
+  "id": "block_transnational_corporations_agg_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: transnational_corporations_aggra",
+  "source": "transnational_corporations_aggra.pdf",
+  "topic": "finance",
+  "chunks": 744,
+  "importance": 0.7,
+  "links": []
+}

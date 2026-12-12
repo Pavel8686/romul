@@ -1,0 +1,13 @@
+{
+  "id": "block_strategiya_vyhoda_na_rynok_mek_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: strategiya_vyhoda_na_rynok_meksiki",
+  "source": "strategiya_vyhoda_na_rynok_meksiki.pdf",
+  "topic": "finance",
+  "chunks": 532,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_time_series_analysis_with_pyth_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Time Series Analysis with Python Cookbook _ Practical -- Tarek A_ Atwan -- Packt Publishing, [S_l_], 2022 -- PACKT PUBLISHING LIMITED -- isbn13 9781801071260 -- d8c02452e316de3b01b679c5f93e0afb -- Anna’s Archive",
+  "source": "Time Series Analysis with Python Cookbook _ Practical -- Tarek A_ Atwan -- Packt Publishing, [S_l_], 2022 -- PACKT PUBLISHING LIMITED -- isbn13 9781801071260 -- d8c02452e316de3b01b679c5f93e0afb -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1222,
+  "importance": 0.7,
+  "links": []
+}

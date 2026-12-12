@@ -1,0 +1,13 @@
+{
+  "id": "block_iskusstvo_ma_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Iskusstvo_MA",
+  "source": "Iskusstvo_MA.pdf",
+  "topic": "finance",
+  "chunks": 3804,
+  "importance": 0.7,
+  "links": []
+}

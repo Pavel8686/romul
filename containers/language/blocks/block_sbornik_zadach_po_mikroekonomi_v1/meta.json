@@ -1,0 +1,13 @@
+{
+  "id": "block_sbornik_zadach_po_mikroekonomi_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: sbornik_zadach_po_mikroekonomike",
+  "source": "sbornik_zadach_po_mikroekonomike.pdf",
+  "topic": "finance",
+  "chunks": 1009,
+  "importance": 0.7,
+  "links": []
+}

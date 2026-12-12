@@ -1,0 +1,13 @@
+{
+  "id": "block_model_ekonom_processov_vlasov_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: model_ekonom_processov_vlasov",
+  "source": "model_ekonom_processov_vlasov.pdf",
+  "topic": "finance",
+  "chunks": 1055,
+  "importance": 0.7,
+  "links": []
+}

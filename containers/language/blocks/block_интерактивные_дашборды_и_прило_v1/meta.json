@@ -1,0 +1,13 @@
+{
+  "id": "block_интерактивные_дашборды_и_прило_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Интерактивные дашборды и приложения с Plotly и Dash_ -- Элиас Даббас -- 1, 2022 -- ДМК Пресс -- isbn13 9785970609880 -- d8c731825e1cd00f2d36d6ddb6fca8ac -- Anna’s Archive",
+  "source": "Интерактивные дашборды и приложения с Plotly и Dash_ -- Элиас Даббас -- 1, 2022 -- ДМК Пресс -- isbn13 9785970609880 -- d8c731825e1cd00f2d36d6ddb6fca8ac -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 774,
+  "importance": 0.7,
+  "links": []
+}

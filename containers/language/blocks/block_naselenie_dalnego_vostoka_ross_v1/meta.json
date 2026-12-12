@@ -1,0 +1,13 @@
+{
+  "id": "block_naselenie_dalnego_vostoka_ross_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: naselenie_dalnego_vostoka_rossii_problem",
+  "source": "naselenie_dalnego_vostoka_rossii_problem.pdf",
+  "topic": "finance",
+  "chunks": 233,
+  "importance": 0.7,
+  "links": []
+}

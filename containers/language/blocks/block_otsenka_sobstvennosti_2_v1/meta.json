@@ -1,0 +1,13 @@
+{
+  "id": "block_otsenka_sobstvennosti_2_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: otsenka_sobstvennosti_2",
+  "source": "otsenka_sobstvennosti_2.pdf",
+  "topic": "finance",
+  "chunks": 281,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,24 @@
+{
+  "id": "block_financial_advisor_v1",
+  "type": "skill_block",
+  "container": "finance",
+  "created": "2026-10-18",
+  "version": "v2.4",
+  "description": "Финансовый советник: анализ + рекомендация + советы по вкладам и инвестициям",
+  "source": "scripts/financial_advisor.py",
+  "api": ["analyze", "format_report", "advice_deposits", "advice_investments"],
+  "components": [
+    "market_data",
+    "technical_analysis",
+    "news_analysis",
+    "forecast"
+  ],
+  "disclaimer": "Не финансовая рекомендация. Только аналитика.",
+  "importance": 1.0,
+  "links": [
+    {"to": "block_market_data_v1", "reason": "котировки"},
+    {"to": "block_technical_analysis_v1", "reason": "индикаторы"},
+    {"to": "block_news_analysis_v1", "reason": "новости"},
+    {"to": "block_forecast_v1", "reason": "прогноз"}
+  ]
+}

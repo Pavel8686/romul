@@ -1,0 +1,13 @@
+{
+  "id": "block_machine_learning_algorithms_in_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Machine Learning Algorithms in Depth (MEAP V09) -- Vadim Smolyakov -- All 11 chapters, 2023 -- Manning Publications Co_ LLC -- isbn13 9781633439214 -- e3c806a323af2d8e83688d6c61e317d7 -- Anna’s Archive",
+  "source": "Machine Learning Algorithms in Depth (MEAP V09) -- Vadim Smolyakov -- All 11 chapters, 2023 -- Manning Publications Co_ LLC -- isbn13 9781633439214 -- e3c806a323af2d8e83688d6c61e317d7 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 620,
+  "importance": 0.7,
+  "links": []
+}

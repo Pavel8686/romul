@@ -1,0 +1,13 @@
+{
+  "id": "block_zadachi_optim_uprav_prom_bezop_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: zadachi_optim_uprav_prom_bezopasnostyu",
+  "source": "zadachi_optim_uprav_prom_bezopasnostyu.pdf",
+  "topic": "finance",
+  "chunks": 103,
+  "importance": 0.7,
+  "links": []
+}

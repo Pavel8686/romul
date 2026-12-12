@@ -1,0 +1,13 @@
+{
+  "id": "block_practical_simulations_for_mach_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Practical Simulations for Machine Learning_ Using Synthetic -- Paris Buttfield-Addison, Mars Buttfield-Addison, Tim Nugent, -- 1, PS, 2022 -- O'Reilly -- isbn13 9781492089926 -- b7c3af6d8379c6c89930b69556f028a4 -- ",
+  "source": "Practical Simulations for Machine Learning_ Using Synthetic -- Paris Buttfield-Addison, Mars Buttfield-Addison, Tim Nugent, -- 1, PS, 2022 -- O'Reilly -- isbn13 9781492089926 -- b7c3af6d8379c6c89930b69556f028a4 -- .pdf",
+  "topic": "coding",
+  "chunks": 591,
+  "importance": 0.7,
+  "links": []
+}

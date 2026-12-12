@@ -1,0 +1,13 @@
+{
+  "id": "block_ocenka_investicii_buzova_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ocenka_investicii_buzova",
+  "source": "ocenka_investicii_buzova.pdf",
+  "topic": "finance",
+  "chunks": 1116,
+  "importance": 0.7,
+  "links": []
+}

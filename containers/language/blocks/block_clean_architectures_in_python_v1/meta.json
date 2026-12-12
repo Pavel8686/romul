@@ -1,0 +1,13 @@
+{
+  "id": "block_clean_architectures_in_python_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: clean-architectures-in-python",
+  "source": "clean-architectures-in-python.pdf",
+  "topic": "coding",
+  "chunks": 394,
+  "importance": 0.7,
+  "links": []
+}

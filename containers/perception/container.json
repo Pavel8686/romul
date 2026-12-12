@@ -1,0 +1,7 @@
+{
+  "name": "perception",
+  "description": "Приём и подготовка данных",
+  "created": "2026-10-14",
+  "registered_in_core": true,
+  "blocks": ["block_data_loader_v1"]
+}

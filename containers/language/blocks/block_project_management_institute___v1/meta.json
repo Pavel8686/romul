@@ -1,0 +1,13 @@
+{
+  "id": "block_project_management_institute___v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Project_Management_Institute_-_Agile_Practice_Guide_Russian_Project_Management_Institute_Inc",
+  "source": "Project_Management_Institute_-_Agile_Practice_Guide_Russian_Project_Management_Institute_Inc.pdf",
+  "topic": "finance",
+  "chunks": 778,
+  "importance": 0.7,
+  "links": []
+}

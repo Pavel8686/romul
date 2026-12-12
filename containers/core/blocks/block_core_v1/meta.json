@@ -1,0 +1,21 @@
+{
+  "id": "block_core_v1",
+  "type": "core_block",
+  "container": "core",
+  "created": "2026-10-15",
+  "version": "v0.8",
+  "description": "Ядро Romul: класс Core. Загрузка, регистрация, маршрутизация, сохранение.",
+  "source": "scripts/core.py",
+  "artifacts": [],
+  "api": [
+    "load", "save",
+    "list_containers", "list_blocks", "get_block",
+    "get_links",
+    "register_container", "register_block", "add_link",
+    "route", "stats"
+  ],
+  "immutable": true,
+  "notes": "Ядро не обучается. Только хранит структуру и маршрутизирует сигналы.",
+  "importance": 1.0,
+  "links": []
+}

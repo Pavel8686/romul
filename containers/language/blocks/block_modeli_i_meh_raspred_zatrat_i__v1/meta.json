@@ -1,0 +1,13 @@
+{
+  "id": "block_modeli_i_meh_raspred_zatrat_i__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: modeli_i_meh_raspred_zatrat_i_dohodov0",
+  "source": "modeli_i_meh_raspred_zatrat_i_dohodov0.pdf",
+  "topic": "finance",
+  "chunks": 100,
+  "importance": 0.7,
+  "links": []
+}

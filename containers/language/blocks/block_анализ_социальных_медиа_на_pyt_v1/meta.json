@@ -1,0 +1,13 @@
+{
+  "id": "block_анализ_социальных_медиа_на_pyt_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Анализ социальных медиа на Python_ Извлекайте и анализируйте -- Бонцанини, Марко -- Packt Publishing, Birmingham, UK, 2016 -- Лань -- isbn13 9781783552016 -- a63fc8c6b67ace25d7deb4a70bcf7bd1 -- Anna’s Archive",
+  "source": "Анализ социальных медиа на Python_ Извлекайте и анализируйте -- Бонцанини, Марко -- Packt Publishing, Birmingham, UK, 2016 -- Лань -- isbn13 9781783552016 -- a63fc8c6b67ace25d7deb4a70bcf7bd1 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1,
+  "importance": 0.7,
+  "links": []
+}

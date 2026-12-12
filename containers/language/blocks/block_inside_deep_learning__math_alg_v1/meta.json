@@ -1,0 +1,13 @@
+{
+  "id": "block_inside_deep_learning__math_alg_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Inside Deep Learning_ Math, Algorithms, Models (Final -- Edward Raff -- 1, 2022 -- Manning Publications Co_ LLC -- isbn13 9781617298639 -- 9ca457d6a4671574ed84b897a4ad0620 -- Anna’s Archive",
+  "source": "Inside Deep Learning_ Math, Algorithms, Models (Final -- Edward Raff -- 1, 2022 -- Manning Publications Co_ LLC -- isbn13 9781617298639 -- 9ca457d6a4671574ed84b897a4ad0620 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1498,
+  "importance": 0.7,
+  "links": []
+}

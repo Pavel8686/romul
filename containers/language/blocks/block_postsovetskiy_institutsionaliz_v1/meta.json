@@ -1,0 +1,13 @@
+{
+  "id": "block_postsovetskiy_institutsionaliz_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: postsovetskiy_institutsionalizm_2012",
+  "source": "postsovetskiy_institutsionalizm_2012.pdf",
+  "topic": "finance",
+  "chunks": 821,
+  "importance": 0.7,
+  "links": []
+}

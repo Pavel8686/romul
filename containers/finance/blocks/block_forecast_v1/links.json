@@ -1,0 +1,28 @@
+{
+  "links": [
+    {
+      "source": "block_forecast_v1",
+      "target": "block_market_data_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-18",
+      "reason": "использует котировки"
+    },
+    {
+      "source": "block_forecast_v1",
+      "target": "block_technical_analysis_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-18",
+      "reason": "использует индикаторы"
+    },
+    {
+      "source": "block_forecast_v1",
+      "target": "block_news_analysis_v1",
+      "type": "excitatory",
+      "weight": 0.7,
+      "last_used": "2026-10-18",
+      "reason": "учитывает sentiment новостей"
+    }
+  ]
+}

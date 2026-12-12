@@ -1,0 +1,307 @@
+Промт для нового чата: Romul v3.32 → v4.0
+Скопируй всё, что ниже, в новый чат. Это даст полный контекст: что такое Romul, что сделано, что сломано, что делать дальше.
+
+КТО ТАКОЙ ROMUL
+Romul — модульный эволюционирующий ИИ на Python, вдохновлённый мозгом. Строится с v0.0 (эмбрион) до v3.32 (RL-помощник). Цель — создать локального ассистента, который:
+
+отвечает по знаниям (RAG по 98 259 chunks из 84 книг);
+
+маршрутизирует запросы (finance/coding/general);
+
+считает макроэкономику (VAR на statsmodels);
+
+даёт финансовые советы (rule-based + DQN);
+
+учится сам (LoRA, self-learning, consolidation);
+
+работает на CPU (31.8 GB RAM, без GPU).
+
+Архитектура: Ядро (Core) → 12 контейнеров → 65 блоков → 131 связь. Версия в core/identity.json = 3.32. Регрессия: python tests/regression_v3.28.py → 36/36 PASSED.
+
+ЧТО СДЕЛАНО (v3.30 → v3.32)
+V3.30 (закрыт)
+Unknown 0, BM25-лемматизация (pymorphy3), Router по корням, MACD из книги ТА, Hybrid BM25+cosine, 5 PDF в knowledge_finance/coding (+4064 chunks), Sutton & Barto RL (+2259 chunks).
+
+V3.31 (закрыт полностью)
+V3.31.1 Router фикс: FINANCE_KEYWORDS += форекс, forex, bollinger, atr, ema, sma, adx, cci, obv, трейдинг, дивиденд, волатильн. SHORT_ABBR (rsi, macd, ema, sma, atr, adx, cci, obv, capm, apt) матчатся как целый токен (version → general).
+
+V3.31.1-hotfix CAPM + RAG synonyms: QUERY_SYNONYMS (16 аббревиатур), _expand_abbr() в rag.py. «объясни CAPM» → finance, источники Bodie Essentials 12th, conf=0.669.
+
+V3.31.2 Unknown 350 → 0 (discard --all).
+
+V3.31.3 Macro VAR: scripts/macro_var.py (statsmodels, 4 vars, lags=4, obs=1461, AIC=-10.93, Granger rate→usd_rub p_min=0.001), scripts/macro_forecast.py, scripts/prices_loader.py (MOEX + ЦБ → data/prices/macro.csv). Команды /macro forecast|var|scenario|status в chat.py. Старый /macro explain не сломан.
+
+V3.31.4 OCR: Tesseract 5.4.0 + rus.traineddata + Poppler 25.07.0. scripts/_ocr_ingest.py. «Автоматизация Python» (573 стр.) → knowledge_coding +1432 chunks. Sullivan/Sheffrin (609 стр.) → knowledge_finance +2428 chunks.
+
+V3.31.5 6 книг finance: Mankiw Micro (+3141), Bodie Essentials 12th (+3942), Mishkin (+3238), Mankiw Principles (+3132), McConnell (+7383), Sullivan (OCR +2428). knowledge_finance: 46 591 → 69 855.
+
+V3.31.6 batch size ≤ 5000 в vector_store.add_documents (McConnell 7383 → 2 порции), > /ask lstrip, \quit→/quit в chat.py.
+
+V3.31.7 Чекпоинт models/v3.31/.
+
+V3.32 (закрыт)
+V3.32.1 scripts/trading_env.py: gymnasium.Env, 3 действия (BUY/SELL/HOLD), состояние 7 фич [price_norm, rsi, macd, macd_signal, sma20, ema20, position], данные data/finance.db prices USD/RUB (254 дневных close, moex). Baselines: HOLD 0.0%, BUY&HOLD +1.17%, RSI -3.94%.
+
+V3.32.2 scripts/rl_agent.py: QNetwork (7→128→128→3, dropout 0.2), ReplayBuffer(20000), DQNAgent. 300 эпизодов, epsilon 1.0→0.222, best ep 291: eq 1428.77, ret +42.9%, sharpe +3.98. Model: models/v3.32/dqn_usd_rub.pt (296 665 bytes). Honest test (70/30 split): DQN 0.0% (HOLD only), B&H +0.94% — overfit на 177 днях train.
+
+V3.32.3 scripts/financial_advisor_rl.py: rule-based (RSI/MACD/SMA20) + DQN second opinion. /advise: rule SELL (score=-2), DQN SELL [согласны].
+
+V3.32.4 chat.py: /advise [ticker], /rl train [N], /rl backtest [N], /rl status. /help обновлён. scripts/rl_backtest.py (train/test split 70/30). Чекпоинт models/v3.32/ (18 файлов).
+
+Текущее состояние
+98 259 chunks, 84 книги, 12 контейнеров, 65 блоков, 131 связь
+
+knowledge_finance: 69 855, knowledge_coding: 28 398
+
+Unknown: 0 pending, 1 resolved
+
+Регрессия: 36/36
+
+Версия: core/identity.json = 3.32
+
+ЧТО СЛОМАНО / НЕ РАБОТАЕТ
+Saiga-7B GGUF не скачан. TheBloke/Saiga-7B-GGUF → 404. Нужен mradermacher/saiga-7b-GGUF или tensorblock/saiga-7b-GGUF. llama-cpp-python 0.3.36 установлен, huggingface_hub установлен.
+
+DQN overfit на 177 днях train: honest test 0.0% vs B&H +0.94%. Для честного RL нужно 1000+ дней daily close.
+
+LoRA finance/coding — loss 7.0/7.9, обучены на 200 текстах (CPU, мало данных).
+
+rugpt3small (125M) — слабая генерация, не instruct.
+
+Нет GPU — torch 2.14.1+cpu.
+
+ЧТО ДЕЛАТЬ ДАЛЬШЕ (v4.0)
+Приоритет 1: Saiga-7B GGUF (V4.0.2-lite)
+Цель: заменить rugpt3small на Saiga-7B (Q4_K_M, ~4.4 GB), работать на CPU (31.8 GB RAM хватает).
+
+Шаги:
+
+Скачать GGUF:
+
+powershell
+python -c "from huggingface_hub import hf_hub_download; p=hf_hub_download(repo_id='mradermacher/saiga-7b-GGUF', filename='saiga-7b.Q4_K_M.gguf', local_dir='models/v4.0/'); print('saved:', p)"
+Если 404 — tensorblock/saiga-7b-GGUF, файл saiga-7b-Q4_K_M.gguf. Если и там 404 — TheBloke/saiga_mistral_7b-GGUF, файл saiga_mistral_7b.Q4_K_M.gguf.
+
+Создать scripts/llm_instruct.py:
+
+python
+from llama_cpp import Llama
+llm = Llama(model_path="models/v4.0/saiga-7b.Q4_K_M.gguf", n_ctx=2048, n_threads=8, n_gpu_layers=0, verbose=False)
+
+def generate(prompt, max_tokens=256, temperature=0.7, top_p=0.9):
+    out = llm.create_chat_completion(
+        messages=[{"role": "user", "content": prompt}],
+        max_tokens=max_tokens, temperature=temperature, top_p=top_p,
+    )
+    return out["choices"][0]["message"]["content"]
+Патч chat.py: /generate-instruct <prompt> → generate(), /ask --llm <вопрос> → RAG-контекст + Saiga для пересказа.
+
+Ожидание: 3–5 сек на 100 токенов на CPU (Q4_K_M).
+
+Приоритет 2: Честный RL (V3.33)
+DQN overfit из-за 254 дней. Нужно 1000+ дней daily close. Источники:
+
+data/prices/macro.csv содержит 1461 строк, но там rate, inflation, gdp, usd_rub (не daily close).
+
+Расширить prices через MOEX API 3–5 лет (тикер USD/RUB, daily close) → data/finance.db.
+
+Переобучить DQN на 1000+ днях, honest test 70/30, сравнить с B&H.
+
+Приоритет 3: Дообучение LoRA на Saiga (если GGUF работает)
+Собрать 1000+ текстов finance/coding из knowledge_finance/knowledge_coding.
+
+LoRA на Saiga-7B (rank 8–16, target c_attn).
+
+Это даст instruct-модель, знающую финансы и код, а не просто Saiga.
+
+КАК СДЕЛАТЬ ROMUL УМНЕЕ: СКРИПТ ДЛЯ СКАЧИВАНИЯ КНИГ
+Скрипт scripts/auto_ingest_books.py (скачивание + ингест)
+python
+"""
+V4.0: авто-скачивание книг с Anna's Archive + ингест в knowledge_*.
+Требует: playwright, rich. Аккаунт Anna's Archive (для fast download) или slow download.
+"""
+import subprocess, sys
+from pathlib import Path
+
+BOOKS = [
+    # (title, author, category, lang)
+    ("Investments", "Bodie Kane Marcus", "finance", "en"),
+    ("Economics of Money Banking and Financial Markets", "Mishkin", "finance", "en"),
+    ("Principles of Economics", "Mankiw", "finance", "en"),
+    ("Macroeconomics", "Mankiw", "finance", "en"),
+    ("Python for Data Analysis", "Wes McKinney", "coding", "en"),
+    ("Fluent Python", "Luciano Ramalho", "coding", "en"),
+    ("Designing Data-Intensive Applications", "Martin Kleppmann", "coding", "en"),
+]
+
+def download_anna(query, out_dir, lang="en", fmt="pdf"):
+    """Скачать через anna CLI (PyPI: annas-archive-cli)."""
+    cmd = ["anna", "search", query, "--lang", lang, "--ext", fmt, "--limit", "1"]
+    result = subprocess.run(cmd, capture_output=True, text=True)
+    print(result.stdout)
+    # парсинг MD5 из вывода, затем:
+    # anna download <MD5> --source 2 -o <out_dir>/<title>.pdf
+
+# Альтернатива: aget (Playwright, slow download)
+# pip install playwright click rich; playwright install chromium
+# ./aget "title" --lang en --format pdf --output data/inbox/books/finance/
+
+if __name__ == "__main__":
+    for title, author, cat, lang in BOOKS:
+        out = Path(f"data/inbox/books/{cat}")
+        out.mkdir(parents=True, exist_ok=True)
+        print(f"=== {title} ({author}) → {cat} ===")
+        # download_anna(title, out, lang)
+После скачивания:
+
+powershell
+python scripts\chat.py
+/inbox scan
+/adapters train finance
+Легальные источники (без Anna's Archive):
+
+НГУ электронная библиотека — макроэкономика, свободный доступ
+
+Финансовый университет — учебники по макроэкономической политике, pdf 6.5 MB
+
+Ограничение: Anna's Archive требует аккаунт для fast download; slow download — медленно, но работает. annas-archive-cli (PyPI) умеет search + download .
+
+КАК НАУЧИТЬ ROMUL ПИСАТЬ ГРАМОТНО
+Проблема
+Сейчас /ask в extract-режиме — возвращает цитаты из книг, а не связный ответ. rugpt3small (125M) — не instruct, генерирует бред.
+
+Решение: Saiga-7B + RAG-пересказ
+Пайплайн:
+
+RAG находит 5 chunks по вопросу (BM25 + cosine).
+
+Saiga-7B получает prompt:
+
+text
+Ты — финансовый ассистент Romul. Ответь на вопрос, используя ТОЛЬКО фрагменты ниже.
+Пиши связно, 3–5 предложений, без воды.
+
+Вопрос: {question}
+
+Фрагменты:
+{chunk1}
+{chunk2}
+...
+
+Ответ:
+Saiga генерирует связный ответ (не цитаты).
+
+Confidence = RAG base_confidence (не Saiga).
+
+Ожидание: Saiga-7B Q4_K_M на CPU — 3–5 сек на 100 токенов, ответ читается как текст, а не набор слов.
+
+Альтернатива (если Saiga не скачивается): mistral-7b-instruct-v0.2.Q4_K_M.gguf (TheBloke/Mistral-7B-Instruct-v0.2-GGUF).
+
+КОМАНДЫ ДЛЯ МАКРОЭКОНОМИЧЕСКОЙ МОДЕЛИ
+VAR (statsmodels)
+text
+/macro var
+Показывает: AIC=-10.93, BIC=-10.68, HQIC=-10.83, R² по rate/inflation/gdp/usd_rub, Granger p_min.
+
+Прогноз
+text
+/macro forecast rate 6
+Прогноз rate на 6 шагов вперёд.
+
+Сценарий (шок)
+text
+/macro scenario rate +2 6
+Шок rate +2%, прогноз на 6 шагов.
+
+Статус
+text
+/macro status
+MacroVAR + MacroModel v3.3.
+
+Старый explain (не сломан)
+text
+/macro explain rate 2026-01-01 2026-10-25
+События из EventsDB.
+
+Прямой расчёт (Python)
+python
+from scripts.macro_var import MacroVAR
+m = MacroVAR().load()
+print(m.var_report())
+print(m.forecast("rate", 6))
+print(m.scenario("rate", 2.0, 6))
+ЧТО ДАСТ V4.0 ДЛЯ ROMUL
+V4.0.2-lite (Saiga-7B GGUF на CPU) — сейчас
+До (rugpt3small 125M)	После (Saiga-7B)
+Бред, не instruct	Связный русский ответ
+Не следует инструкциям	Понимает «объясни», «сравни», «суммируй»
+Нельзя использовать в RAG	RAG-пересказ работает
+0.1 сек на ответ	3–5 сек на 100 токенов (CPU, Q4_K_M)
+Влияние: /ask и /generate-instruct дают читаемый текст, а не цитаты. Это качественный скачок для ассистента.
+
+V4.0.1 (AMP, GPU) — недоступно
+У тебя CPU. AMP только для CUDA. Пропускаем.
+
+V4.0.2 (Instruct-LLM) — сейчас (Saiga)
+См. выше.
+
+V4.0.3 (Multi-modal: Whisper/CLIP/TTS) — потом
+Whisper: голос → текст (CPU, 1–2 сек на 10 сек аудио).
+
+TTS: текст → голос (CPU, 1–2 сек).
+
+CLIP: картинки → текст (CPU, медленно).
+
+Влияние: Romul сможет говорить и слушать, но на CPU это медленно. Отложить до GPU.
+
+V4.0.2 (Fine-tune Saiga на finance/coding) — после GGUF
+LoRA на Saiga-7B (rank 16, 1000+ текстов) → instruct-модель, знающая финансы и код. Это финальный апгрейд: Romul отвечает не только по chunks, но и своими словами, обученными на книгах.
+
+СТРУКТУРА ФАЙЛОВ (ключевые)
+text
+D:\Romul\
+├── scripts\
+│   ├── chat.py              # CLI, /ask /advise /rl /macro /inbox /adapters
+│   ├── router.py            # finance/coding/general
+│   ├── rag.py               # BM25+cosine, QUERY_SYNONYMS, _expand_abbr
+│   ├── vector_store.py      # ChromaDB, batch ≤ 5000
+│   ├── macro_var.py         # statsmodels VAR
+│   ├── macro_forecast.py    # обёртка /macro
+│   ├── prices_loader.py     # MOEX + ЦБ → macro.csv
+│   ├── _ocr_ingest.py       # Tesseract + Poppler
+│   ├── trading_env.py       # gymnasium.Env
+│   ├── rl_agent.py          # DQNAgent
+│   ├── financial_advisor_rl.py  # rule + DQN
+│   └── rl_backtest.py       # train/test split
+├── core\
+│   ├── identity.json        # version=3.32
+│   ├── links.json           # 131 связей
+│   └── core_map.json        # 12 containers, 65 blocks
+├── data\
+│   ├── finance.db           # prices (USD/RUB, 254), events, news, macro
+│   ├── prices\macro.csv     # 1461 строк
+│   └── vector_db\           # ChromaDB (98 259 chunks)
+├── models\
+│   ├── v3.31\               # чекпоинт
+│   ├── v3.32\               # чекпоинт + dqn_usd_rub.pt
+│   └── v4.0\                # saiga-7b.Q4_K_M.gguf (нужно скачать)
+└── tests\
+    └── regression_v3.28.py  # 36/36
+ЧТО ПРИСЛАТЬ В НОВЫЙ ЧАТ
+python scripts/chat.py → /version (должно быть 3.32).
+
+python tests/regression_v3.28.py → 36/36.
+
+python -c "import llama_cpp; print(llama_cpp.__version__)" → 0.3.36?
+
+Get-Item .\models\v4.0\*.gguf → есть ли GGUF?
+
+Вывод попытки скачать Saiga (из Приоритета 1).
+
+С этого начнём. Если GGUF скачан — дам llm_instruct.py + патч chat.py. Если нет — поможем скачать. Если Saiga не качается — переключимся на mistral-7b-instruct-v0.2.Q4_K_M.gguf (TheBloke/Mistral-7B-Instruct-v0.2-GGUF).
+
+ОДНОЙ СТРОКОЙ
+Romul v3.32: 98 259 chunks, 84 книги, 12/65/131, VAR (AIC=-10.93), DQN (+42.9% train, 0.0% honest test), 36/36 регрессия. Дальше: Saiga-7B GGUF на CPU (читаемый текст), честный RL (1000+ дней), LoRA на Saiga (finance/coding). Скачать GGUF: mradermacher/saiga-7b-GGUF → saiga-7b.Q4_K_M.gguf.
+
+Этот ответ сгенерирован AI, только для справки.

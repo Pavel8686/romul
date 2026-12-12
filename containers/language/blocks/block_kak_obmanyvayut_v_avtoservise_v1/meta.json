@@ -1,0 +1,13 @@
+{
+  "id": "block_kak_obmanyvayut_v_avtoservise_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: kak_obmanyvayut_v_avtoservise",
+  "source": "kak_obmanyvayut_v_avtoservise.pdf",
+  "topic": "finance",
+  "chunks": 209,
+  "importance": 0.7,
+  "links": []
+}

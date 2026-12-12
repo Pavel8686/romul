@@ -1,0 +1,13 @@
+{
+  "id": "block_business_partner_a1_teachers_r_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-11-30",
+  "version": "v1.1",
+  "description": "Знания из источника: business_partner_a1_teachers_resource_book",
+  "source": "business_partner_a1_teachers_resource_book.pdf",
+  "topic": "finance",
+  "chunks": 863,
+  "importance": 0.7,
+  "links": []
+}

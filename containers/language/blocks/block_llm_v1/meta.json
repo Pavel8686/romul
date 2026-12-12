@@ -1,0 +1,19 @@
+{
+  "id": "block_llm_v1",
+  "type": "skill_block",
+  "container": "language",
+  "created": "2026-10-18",
+  "version": "v1.9",
+  "description": "LLM rugpt3small: генерация связного текста (не для RAG)",
+  "source": "scripts/llm_generate.py",
+  "model": "ai-forever/rugpt3small_based_on_gpt2",
+  "params": "125M",
+  "api": ["generate"],
+  "usage": "только для /generate-llm (чистая генерация)",
+  "limitation": "не instruct-модель: не следует инструкциям, не подходит для RAG",
+  "importance": 0.75,
+  "links": [
+    {"to": "block_lm_bpe_v1", "reason": "альтернативная генерация текста"},
+    {"to": "block_rag_v1", "reason": "НЕ используется в RAG (не instruct)"}
+  ]
+}

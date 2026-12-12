@@ -1,0 +1,18 @@
+romul/
+└── promts/
+    ├── block_00_foundation.md
+    ├── block_01_data.md
+    ├── block_02_classic_ml.md
+    ├── block_03_numpy_nn.md
+    ├── block_04_pytorch.md
+    ├── block_05_training.md
+    ├── block_06_architectures.md
+    ├── block_07_nlp.md
+    ├── block_08_core_links.md
+    ├── block_09_blocks_containers.md
+    ├── block_10_memory.md
+    ├── block_11_importance.md
+    ├── block_12_consolidation.md
+    ├── block_13_interface.md
+    ├── block_14_self_improvement.md
+    └── master_promt.md

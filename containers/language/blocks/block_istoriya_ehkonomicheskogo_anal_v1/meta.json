@@ -1,0 +1,13 @@
+{
+  "id": "block_istoriya_ehkonomicheskogo_anal_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: istoriya_ehkonomicheskogo_analiza",
+  "source": "istoriya_ehkonomicheskogo_analiza.pdf",
+  "topic": "finance",
+  "chunks": 353,
+  "importance": 0.7,
+  "links": []
+}

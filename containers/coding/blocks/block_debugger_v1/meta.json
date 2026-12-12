@@ -1,0 +1,16 @@
+{
+  "id": "block_debugger_v1",
+  "type": "skill_block",
+  "container": "coding",
+  "created": "2026-10-18",
+  "version": "v2.7",
+  "description": "Отладчик Python-кода: sandbox, анализ ошибок, предложения",
+  "source": "scripts/code_debugger.py",
+  "api": ["run_sandbox", "analyze_error"],
+  "error_types": ["SyntaxError", "NameError", "TypeError", "ZeroDivisionError", "IndexError", "KeyError", "IndentationError"],
+  "limitations": "Импорты заблокированы в sandbox",
+  "importance": 0.9,
+  "links": [
+    {"to": "block_code_generator_v1", "reason": "проверяет сгенерированный код"}
+  ]
+}

@@ -1,0 +1,233 @@
+﻿
+  scripts\chat.py:6:Команды + свободный ввод → маршрутизация.
+  scripts\chat.py:7:Непонятное идёт в unknown.
+> scripts\chat.py:8:RAG-ответы через /ask.
+  scripts\chat.py:9:V3.20: история диалога (deque maxlen=6) + автосохранение сессии.
+  scripts\chat.py:10:"""
+  scripts\chat.py:11:
+  scripts\chat.py:12:import sys
+  scripts\chat.py:13:import json
+  scripts\chat.py:14:from pathlib import Path
+  scripts\chat.py:15:from collections import deque
+  scripts\chat.py:16:from datetime import datetime
+  scripts\chat.py:17:
+  scripts\chat.py:18:sys.path.insert(0, str(Path(__file__).resolve().parent))
+  scripts\chat.py:19:
+  scripts\chat.py:20:from core import Core
+  scripts\chat.py:21:from memory import Memory
+  scripts\chat.py:22:from links_manager import LinksManager
+  scripts\chat.py:23:from salience import Salience
+  scripts\chat.py:24:from consolidator import Consolidator
+  scripts\chat.py:25:from retrospection import Retrospection
+  scripts\chat.py:26:from unknown_memory import UnknownMemory
+  scripts\chat.py:27:from forced_learning import ForcedLearning
+  scripts\chat.py:28:from feedback import FeedbackLoop
+  scripts\chat.py:29:from rag import RAG
+  scripts\chat.py:30:from self_learning import SelfLearningLoop
+  scripts\chat.py:31:from scientific_discovery import ScientificDiscovery
+  scripts\chat.py:32:from knowledge_graph import KnowledgeGraph
+  scripts\chat.py:33:from self_reflection import SelfReflection
+  scripts\chat.py:142:        print(f"  Unknown: {u['pending']} pending, {u['resolved']} resolved")
+  scripts\chat.py:143:        print("=" * 60)
+> scripts\chat.py:144:        print("  /help — список команд")
+  scripts\chat.py:145:        print("  /quit — выход")
+  scripts\chat.py:146:        print("=" * 60)
+  scripts\chat.py:147:        print()
+  scripts\chat.py:148:
+  scripts\chat.py:149:    # =========================================================
+  scripts\chat.py:150:    # Основной цикл
+  scripts\chat.py:151:    # =========================================================
+  scripts\chat.py:152:
+  scripts\chat.py:153:    def run(self):
+  scripts\chat.py:154:        self.welcome()
+  scripts\chat.py:155:        try:
+  scripts\chat.py:156:            while self.running:
+  scripts\chat.py:157:                try:
+  scripts\chat.py:158:                    user_input = input("> ").strip().lstrip(">").strip()
+  scripts\chat.py:159:                except (EOFError, KeyboardInterrupt):
+  scripts\chat.py:160:                    print("\nВыход.")
+  scripts\chat.py:161:                    break
+  scripts\chat.py:162:
+  scripts\chat.py:163:                if not user_input:
+  scripts\chat.py:164:                    continue
+  scripts\chat.py:165:
+> scripts\chat.py:166:                # v3.31.6: нормализуем "\quit" -> "/quit", "> /ask" -> "/ask"
+  scripts\chat.py:167:                _norm = user_input.replace("\\", "/").lstrip(">").strip()
+  scripts\chat.py:168:                if _norm.startswith("/"):
+  scripts\chat.py:169:                    self.handle_command(_norm)
+  scripts\chat.py:170:                else:
+  scripts\chat.py:171:                    self.handle_free_text(user_input)
+  scripts\chat.py:172:        finally:
+  scripts\chat.py:173:            # V3.20: автосохранение истории при любом выходе
+  scripts\chat.py:174:            self._save_history()
+  scripts\chat.py:175:
+  scripts\chat.py:176:    # =========================================================
+  scripts\chat.py:177:    # Команды
+  scripts\chat.py:178:    # =========================================================
+  scripts\chat.py:179:
+  scripts\chat.py:180:    def handle_command(self, line):
+  scripts\chat.py:181:        parts = line.split()
+  scripts\chat.py:182:        cmd = parts[0].lower()
+  scripts\chat.py:183:        args = parts[1:] if len(parts) > 1 else []
+  scripts\chat.py:184:
+  scripts\chat.py:185:        if cmd in ("/quit", "/exit"):
+  scripts\chat.py:186:            print("Romul засыпает. До встречи.")
+  scripts\chat.py:187:            self.running = False
+  scripts\chat.py:188:
+> scripts\chat.py:189:        elif cmd == "/help":
+  scripts\chat.py:190:            self.cmd_help()
+  scripts\chat.py:191:
+  scripts\chat.py:192:        elif cmd == "/version":
+  scripts\chat.py:193:            s = self.core.stats()
+  scripts\chat.py:194:            print(f"Romul v{s['version']} ({s['stage']})")
+  scripts\chat.py:195:
+  scripts\chat.py:196:        elif cmd == "/stats":
+  scripts\chat.py:197:            self.cmd_stats()
+  scripts\chat.py:198:
+  scripts\chat.py:199:        elif cmd == "/containers":
+  scripts\chat.py:200:            for c in self.core.list_containers():
+  scripts\chat.py:201:                n = len(self.core.list_blocks(c))
+  scripts\chat.py:202:                print(f"  {c}: {n} блоков")
+  scripts\chat.py:203:
+  scripts\chat.py:204:        elif cmd == "/blocks":
+  scripts\chat.py:205:            if not args:
+  scripts\chat.py:206:                print("Использование: /blocks <container>")
+  scripts\chat.py:207:                return
+  scripts\chat.py:208:            container = args[0]
+  scripts\chat.py:209:            blocks = self.core.list_blocks(container)
+  scripts\chat.py:210:            if not blocks:
+  scripts\chat.py:211:                print(f"Контейнер '{container}' не найден или пуст.")
+  scripts\chat.py:212:            else:
+  scripts\chat.py:213:                for b in blocks:
+  scripts\chat.py:214:                    print(f"  - {b}")
+  scripts\chat.py:275:            print(f"  {text}")
+  scripts\chat.py:276:
+> scripts\chat.py:277:        elif cmd == "/generate-llm":
+  scripts\chat.py:278:            if not args:
+> scripts\chat.py:279:                print("Использование: /generate-llm <старт>")
+  scripts\chat.py:280:                return
+  scripts\chat.py:281:            prompt = " ".join(args)
+  scripts\chat.py:282:            print(f"  [LLM rugpt3small, генерация...]")
+  scripts\chat.py:283:            text = generate_llm(prompt, max_length=200, temperature=0.8)
+  scripts\chat.py:284:            print(f"  {text}")
+  scripts\chat.py:285:
+  scripts\chat.py:286:        elif cmd == "/unknown":
+  scripts\chat.py:287:            # v3.30-A1b: discard обрабатываем ВНУТРИ этой ветки
+  scripts\chat.py:288:            if args and args[0] == "discard":
+  scripts\chat.py:289:                self._cmd_unknown_discard(args[1:])
+  scripts\chat.py:290:            else:
+  scripts\chat.py:291:                records = self.unknown.list_all()
+  scripts\chat.py:292:                if not records:
+  scripts\chat.py:293:                    print("Unknown пуст.")
+  scripts\chat.py:294:                else:
+  scripts\chat.py:295:                    for r in records:
+  scripts\chat.py:296:                        print(f"  [{r['status']}] {r['id']}: retries={r['retries']}, "
+  scripts\chat.py:297:                              f"force={r['force_attempts']}, '{r['content'][:50]}'")
+  scripts\chat.py:298:
+  scripts\chat.py:299:        elif cmd == "/force-learn":
+  scripts\chat.py:300:            print("Forced Learning (dry run)...")
+  scripts\chat.py:301:            self.forced.analyze_all(dry_run=True)
+  scripts\chat.py:302:
+  scripts\chat.py:303:        elif cmd == "/feedback":
+  scripts\chat.py:304:            if not args:
+  scripts\chat.py:322:                print(f"Неизвестный тип: {sub}")
+  scripts\chat.py:323:
+> scripts\chat.py:324:        elif cmd == "/ask":
+  scripts\chat.py:325:            if not args:
+> scripts\chat.py:326:                print("Использование: /ask <вопрос>")
+  scripts\chat.py:327:                return
+  scripts\chat.py:328:            query = " ".join(args)
+  scripts\chat.py:329:            # Router определяет коллекции
+  scripts\chat.py:330:            route = self.router.classify(query)
+  scripts\chat.py:331:            print(f"  [Router: {route['category']} "
+  scripts\chat.py:332:                  f"(conf={route['confidence']}, {route['method']})]")
+  scripts\chat.py:333:            collections = route["collections"] or None
+  scripts\chat.py:334:            # V3.20: передаём историю в RAG
+  scripts\chat.py:335:            result = self.rag.answer(query, collections=collections, history=list(self.history))
+  scripts\chat.py:336:            self.rag.format_answer(result)
+> scripts\chat.py:337:            # V3.20: записываем в историю (только этот запрос — команда /ask)
+  scripts\chat.py:338:            self.history.append({"role": "user", "text": query})
+  scripts\chat.py:339:            # V3.20: запомнили успешную коллекцию для fallback
+  scripts\chat.py:340:            if route["collections"]:
+  scripts\chat.py:341:                self._last_collections = route["collections"]
+  scripts\chat.py:342:            answer_text = result.get("answer") or result.get("text") or ""
+  scripts\chat.py:343:            if answer_text:
+  scripts\chat.py:344:                self.history.append({"role": "assistant", "text": answer_text})
+  scripts\chat.py:345:
+  scripts\chat.py:346:        elif cmd == "/route-test":
+  scripts\chat.py:347:            if not args:
+  scripts\chat.py:348:                print("Использование: /route-test <текст>")
+  scripts\chat.py:349:                return
+  scripts\chat.py:350:            text = " ".join(args)
+  scripts\chat.py:351:            self.router.explain(text)
+  scripts\chat.py:352:
+  scripts\chat.py:353:        # === V3.20: история диалога ===
+  scripts\chat.py:354:        elif cmd == "/history":
+  scripts\chat.py:355:            self.cmd_history()
+  scripts\chat.py:356:
+  scripts\chat.py:357:        elif cmd == "/history-clear":
+  scripts\chat.py:358:            self.cmd_history_clear()
+  scripts\chat.py:359:        elif cmd == "/bm25-rebuild":
+  scripts\chat.py:360:            coll = args[0] if args else None
+  scripts\chat.py:361:            print(f"  {self.rag._bm25_rebuild(coll)}")
+  scripts\chat.py:362:
+  scripts\chat.py:949:    def cmd_help(self):
+  scripts\chat.py:950:        print("""
+> scripts\chat.py:951:  /help                        — этот список
+  scripts\chat.py:952:  /version                     — версия Romul
+  scripts\chat.py:953:  /stats                       — сводка
+  scripts\chat.py:954:  /containers                  — список контейнеров
+  scripts\chat.py:955:  /blocks <container>          — блоки контейнера
+  scripts\chat.py:956:  /memory                      — статистика памяти
+  scripts\chat.py:957:  /memory add <текст>          — добавить в working
+  scripts\chat.py:958:  /memory search <текст>       — поиск
+  scripts\chat.py:959:  /consolidate                 — цикл консолидации
+  scripts\chat.py:960:  /salience                    — топ salience
+  scripts\chat.py:961:  /route <тип>                 — куда маршрутизируется сигнал
+  scripts\chat.py:962:  /generate <старт>            — сгенерировать текст (посимвольный, v0.7)
+  scripts\chat.py:963:  /generate-bpe <старт>        — сгенерировать текст (BPE, v1.8)
+  scripts\chat.py:964:  /retrospect                  — переосмыслить unknown
+  scripts\chat.py:965:  /unknown                     — показать unknown-записи
+  scripts\chat.py:966:  /unknown discard [--all|--id mem_XXXX] [--dry-run]  — очистка мусора (v3.30)
+  scripts\chat.py:967:  /force-learn                 — Forced Learning (тест)
+  scripts\chat.py:968:  /feedback good|bad|fix <т>   — обратная связь
+> scripts\chat.py:969:  /ask <вопрос>                — ответ с опорой на знания
+  scripts\chat.py:970:  /improve start|stop [n]      — Self-Improvement Loop
+  scripts\chat.py:971:  /learn start|stop [diff] [n] — Self-Learning
+  scripts\chat.py:972:  /discover <тема>             — Scientific Discovery
+  scripts\chat.py:973:  /graph [path|neighbors] ...  — Knowledge Graph
+  scripts\chat.py:974:  /reflect <вопрос>            — оценка ответа
+  scripts\chat.py:975:  /reflection stats            — статистика рефлексий
+  scripts\chat.py:976:  /temporal timeline|compare   — временная ось
+  scripts\chat.py:977:  /events list|explain|stats|summary — хронология событий (V3.21)
+  scripts\chat.py:978:  /inbox scan|stats            — обработка inbox (+ scan --retrain) (V3.22)
+  scripts\chat.py:979:  /knowledge stats|details     — метрики знаний
+  scripts\chat.py:980:  /route-test <текст>          — проверить Router
+> scripts\chat.py:981:  /generate-llm <старт>        — сгенерировать текст (rugpt3small)
+  scripts\chat.py:982:  /advise [ticker]             — RL-советник: rule-based + DQN (V3.32)
+  scripts\chat.py:983:  /rl train|backtest|status    — DQN: обучение/бэктест/статус (V3.32)
+  scripts\chat.py:984:  /adapters train|check|stats  — LoRA-адаптеры (+ check --dry-run) (V3.22)
+  scripts\chat.py:985:  /history                     — история текущей сессии (V3.20)
+  scripts\chat.py:986:  /history-clear               — очистить историю (V3.20)
+  scripts\chat.py:987:  /quit                        — выход
+  scripts\chat.py:988:""")
+  scripts\chat.py:989:
+  scripts\chat.py:990:    def cmd_stats(self):
+  scripts\chat.py:991:        s = self.core.stats()
+  scripts\chat.py:992:        print(f"  Имя:          {s['name']}")
+  scripts\chat.py:993:        print(f"  Версия:       {s['version']}")
+  scripts\chat.py:994:        print(f"  Стадия:       {s['stage']}")
+  scripts\chat.py:995:        print(f"  Контейнеров:  {s['containers']}")
+  scripts\chat.py:996:        print(f"  Блоков:       {s['blocks']}")
+  scripts\chat.py:997:        print(f"  Связей:       {s['links']}")
+  scripts\chat.py:998:        print(f"  Capabilities: {s['capabilities']}")
+  scripts\chat.py:999:        print(f"  История:      {len(self.history)} реплик (V3.20)")
+  scripts\chat.py:1000:
+  scripts\chat.py:1001:    def cmd_memory_stats(self):
+  scripts\chat.py:1002:        stats = self.memory.stats()
+  scripts\chat.py:1003:        for t in ("working", "episodic", "semantic", "procedural"):
+  scripts\chat.py:1004:            c = stats.get(t, {}).get("count", 0)
+  scripts\chat.py:1005:            avg = stats.get(t, {}).get("avg_importance", 0.0)
+  scripts\chat.py:1006:            print(f"  {t:12s}: {c} записей, avg importance = {avg}")
+
+

@@ -1,0 +1,13 @@
+{
+  "id": "block_обработка_данных_на_python__da_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Обработка данных на Python_ Data Wrangling и Data Quality -- Макгрегор Сьюзен -- 2024 -- БХВ-Петербург -- isbn13 9785977518468 -- 0af2c25c034fa7e280a2961c287ea164 -- Anna’s Archive",
+  "source": "Обработка данных на Python_ Data Wrangling и Data Quality -- Макгрегор Сьюзен -- 2024 -- БХВ-Петербург -- isbn13 9785977518468 -- 0af2c25c034fa7e280a2961c287ea164 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1385,
+  "importance": 0.7,
+  "links": []
+}

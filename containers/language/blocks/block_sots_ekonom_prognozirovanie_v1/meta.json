@@ -1,0 +1,13 @@
+{
+  "id": "block_sots_ekonom_prognozirovanie_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: sots_ekonom_prognozirovanie",
+  "source": "sots_ekonom_prognozirovanie.pdf",
+  "topic": "finance",
+  "chunks": 118,
+  "importance": 0.7,
+  "links": []
+}

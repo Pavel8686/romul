@@ -1,0 +1,5242 @@
+{
+  "reflections": [
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы, показывает перекупленность или перепроданность актива. Значения выше 70 — перекупленность, ниже 30 — перепроданность.",
+      "timestamp": "2026-10-19T11:02:24.490518",
+      "confidence": 0.85,
+      "sources": [],
+      "confidence_score": 0.85,
+      "completeness": {
+        "length": 150,
+        "length_score": 0.75,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "overall": 0.3
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.66,
+      "improvements": [
+        "Ответ неполный — расширить"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Ну это что-то про рынок",
+      "timestamp": "2026-10-19T11:02:24.491229",
+      "confidence": 0.3,
+      "sources": [],
+      "confidence_score": 0.3,
+      "completeness": {
+        "length": 23,
+        "length_score": 0.115,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "overall": 0.046
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.338,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что с рублём?",
+      "answer": "Рубль растёт и падает одновременно",
+      "timestamp": "2026-10-19T11:02:24.492102",
+      "confidence": 0.5,
+      "sources": [],
+      "confidence_score": 0.5,
+      "completeness": {
+        "length": 34,
+        "length_score": 0.17,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "overall": 0.068
+      },
+      "consistency": {
+        "contradictions": [
+          "растёт и падает"
+        ],
+        "score": 0.5
+      },
+      "quality_score": 0.327,
+      "improvements": [
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей",
+        "Противоречия: ['растёт и падает']"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "feedback": "bad",
+      "correction": "RSI — индекс относительной силы, осциллятор",
+      "timestamp": "2026-10-19T11:02:24.492720",
+      "action": "added_to_unknown"
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы, показывает перекупленность или перепроданность.",
+      "timestamp": "2026-10-19T12:05:18.852573",
+      "confidence": 0.85,
+      "sources": [],
+      "confidence_score": 0.85,
+      "completeness": {
+        "length": 80,
+        "length_score": 0.4,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "overall": 0.16
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.604,
+      "improvements": [
+        "Ответ неполный — расширить"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы, показывает перекупленность или перепроданность.",
+      "timestamp": "2026-10-19T12:05:19.462414",
+      "confidence": 0.85,
+      "sources": [],
+      "confidence_score": 0.85,
+      "completeness": {
+        "length": 80,
+        "length_score": 0.4,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "overall": 0.16
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.604,
+      "improvements": [
+        "Ответ неполный — расширить"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы, показывает перекупленность или перепроданность.",
+      "timestamp": "2026-10-19T12:21:51.086744",
+      "confidence": 0.85,
+      "sources": [],
+      "confidence_score": 0.85,
+      "completeness": {
+        "length": 80,
+        "length_score": 0.4,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "overall": 0.16
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.604,
+      "improvements": [
+        "Ответ неполный — расширить"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы, показывает перекупленность или перепроданность актива. Рассчитывается на основе средних изменений цены за 14 дней.",
+      "timestamp": "2026-10-22T21:35:31.404758",
+      "confidence": 0.745,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.745,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 1.0,
+        "overall": 0.4
+      },
+      "completeness": {
+        "length": 147,
+        "length_score": 0.735,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "overall": 0.294
+      },
+      "accuracy": {
+        "confidence": 0.745,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.822
+      },
+      "style": {
+        "avg_words": 9.5,
+        "sentence_len_score": 0.95,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.975
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.56,
+      "improvements": [
+        "Ответ неполный — расширить"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-22T21:35:31.406156",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "overall": 0.016
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.19,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "ксвокнабжем 6 3,081422 мяинеледзардопуджемимаметсисимынжеталпимиксвокнабиртун",
+      "timestamp": "2026-10-22T21:35:31.407152",
+      "confidence": 0.2,
+      "sources": [],
+      "confidence_score": 0.2,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 77,
+        "length_score": 0.385,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "overall": 0.154
+      },
+      "accuracy": {
+        "confidence": 0.2,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.34
+      },
+      "style": {
+        "avg_words": 4.0,
+        "sentence_len_score": 0.4,
+        "garbage_score": 1.0,
+        "cap_score": 0.7,
+        "overall": 0.64
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.287,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы, показывает перекупленность или перепроданность актива. Рассчитывается на основе средних изменений цены за 14 дней.",
+      "timestamp": "2026-10-22T21:36:49.781342",
+      "confidence": 0.745,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.745,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 147,
+        "length_score": 0.735,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.921
+      },
+      "accuracy": {
+        "confidence": 0.745,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.822
+      },
+      "style": {
+        "avg_words": 9.5,
+        "sentence_len_score": 0.95,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.975
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.928,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-22T21:36:49.783350",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "ксвокнабжем 6 3,081422 мяинеледзардопуджемимаметсисимынжеталпимиксвокнабиртун",
+      "timestamp": "2026-10-22T21:36:49.784452",
+      "confidence": 0.2,
+      "sources": [],
+      "confidence_score": 0.2,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 77,
+        "length_score": 0.385,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 1.0,
+        "overall": 0.316
+      },
+      "accuracy": {
+        "confidence": 0.2,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.34
+      },
+      "style": {
+        "avg_words": 4.0,
+        "sentence_len_score": 0.4,
+        "garbage_score": 1.0,
+        "cap_score": 0.7,
+        "overall": 0.64
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.336,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы, показывает перекупленность",
+      "timestamp": "2026-10-22T21:38:53.791112",
+      "confidence": 0.745,
+      "sources": [
+        "book_ta_v1",
+        "book_ta_v1",
+        "book_ta_v1",
+        "book_ta_v1",
+        "test"
+      ],
+      "confidence_score": 0.745,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 59,
+        "length_score": 0.295,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 0.5,
+        "overall": 0.689
+      },
+      "accuracy": {
+        "confidence": 0.745,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.822
+      },
+      "style": {
+        "avg_words": 7.0,
+        "sentence_len_score": 0.7,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.85
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.84,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "несуществующий термин xyz123",
+      "answer": "Я не знаю. Слишком мало релевантных фрагментов (0 < 3, distances: [0.4, 0.43, 0.44]).",
+      "timestamp": "2026-10-22T21:39:21.988310",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 85,
+        "length_score": 0.425,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 1.0,
+        "overall": 0.328
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 3.4,
+        "sentence_len_score": 0.34,
+        "garbage_score": 0.824,
+        "cap_score": 0.7,
+        "overall": 0.557
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.277,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-22T23:13:10.645377",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-22T23:13:10.646467",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-22T23:13:10.647432",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-22T23:13:10.648375",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-22T23:19:24.116187",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-22T23:19:24.117418",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-22T23:19:24.118500",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-22T23:19:24.119597",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-22T23:22:53.225713",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-22T23:22:53.227149",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-22T23:22:53.228504",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-22T23:22:53.229851",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-22T23:25:22.090607",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-22T23:25:22.092138",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-22T23:25:22.093529",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-22T23:25:22.094885",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-22T23:27:16.005680",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-22T23:27:16.007365",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-22T23:27:16.008978",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-22T23:27:16.010577",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-24T19:01:14.153838",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-24T19:01:14.155664",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-24T19:01:14.157476",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-24T19:01:14.159236",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-24T19:13:45.134687",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-24T19:13:45.136906",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-24T19:13:45.138963",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-24T19:13:45.141046",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-24T20:12:42.325981",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-24T20:12:42.328126",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-24T20:12:42.330123",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-24T20:12:42.332048",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-24T20:15:07.246356",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-24T20:15:07.248670",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-24T20:15:07.250823",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-24T20:15:07.253096",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-24T20:25:47.609540",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-24T20:25:47.612213",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-24T20:25:47.614463",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-24T20:25:47.616690",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-24T20:50:35.348583",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-24T20:50:35.351541",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-24T20:50:35.354638",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-24T20:50:35.357666",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T08:48:01.606425",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T08:48:01.609743",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T08:48:01.612897",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T08:48:01.615846",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T08:51:44.726647",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T08:51:44.729609",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T08:51:44.732380",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T08:51:44.735129",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T14:23:11.072571",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T14:23:11.076137",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T14:23:11.079539",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T14:23:11.082975",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T14:34:02.622321",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T14:34:02.625880",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T14:34:02.629949",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T14:34:02.633367",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T16:04:03.438558",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T16:04:03.442044",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T16:04:03.445562",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T16:04:03.449092",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T16:21:25.023556",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T16:21:25.027167",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T16:21:25.030573",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T16:21:25.033902",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T16:23:51.166815",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T16:23:51.170515",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T16:23:51.173985",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T16:23:51.177436",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T20:35:54.410062",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T20:35:54.413860",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T20:35:54.417720",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T20:35:54.421305",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T20:57:18.312194",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T20:57:18.316397",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T20:57:18.320217",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T20:57:18.323910",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T21:41:28.838237",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T21:41:28.842507",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T21:41:28.847227",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T21:41:28.851404",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T21:48:37.508889",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T21:48:37.513931",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T21:48:37.518131",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T21:48:37.522274",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T21:57:42.637495",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T21:57:42.642007",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T21:57:42.646700",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T21:57:42.651047",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T22:14:16.609950",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T22:14:16.614816",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T22:14:16.619541",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T22:14:16.624156",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T22:31:44.519111",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-10-25T22:31:44.524116",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T22:31:44.529195",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-10-25T22:31:44.534395",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "что такое RSI?",
+      "answer": "орыв\n\nуровня\n\nпредыдущего\n\nпика\n,\nсоответственно\n,\nговорит\n\nо\n\nвозможном\n\nприближении\n\nрынка\n\nк\n\nоснованию\nДанная книга скачана из библиотеки \"РУСАЛ\"\nпользователем \"AfanasievaTS@enplus-service.ru\" с ip-адреса \"91.194.112.245\".\nИспользование разрешено до \"24.11.2026\" Alpina Digital ©\nпри нисходящей тенденции (рис. 10.10б).\nНаилучшим\n\nобразом\n\nпродемонстрировать\n\nвозможности\n,\nкоторые\nпредоставляет\n...",
+      "timestamp": "2026-10-26T21:30:50.673757",
+      "confidence": 0.76,
+      "sources": [
+        "tehnicheskiy-analiz-f-yuchersnyh-rynkov-teoriya-i-praktika",
+        "tehnicheskiy-analiz-f-yuchersnyh-rynkov-teoriya-i-praktika",
+        "book_ta_v1",
+        "book_ta_v1",
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.76,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 1.0,
+        "overall": 0.4
+      },
+      "completeness": {
+        "length": 403,
+        "length_score": 1.0,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 1.0,
+        "overall": 0.5
+      },
+      "accuracy": {
+        "confidence": 0.76,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.772
+      },
+      "style": {
+        "avg_words": 4.6,
+        "sentence_len_score": 0.464,
+        "garbage_score": 0.975,
+        "cap_score": 0.7,
+        "overall": 0.664
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.563,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-11-14T11:40:28.092664",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "RSI — индекс относительной силы. Рассчитывается за 14 дней. Показывает перекупленность.",
+      "timestamp": "2026-11-14T11:40:28.097987",
+      "confidence": 0.75,
+      "sources": [
+        "book_ta_v1"
+      ],
+      "confidence_score": 0.75,
+      "relevance": {
+        "word_overlap": 1.0,
+        "word_score": 1.0,
+        "source_bonus": 1.0,
+        "overall": 1.0
+      },
+      "completeness": {
+        "length": 87,
+        "length_score": 0.435,
+        "keyword_overlap": 1.0,
+        "keyword_score": 1.0,
+        "detail_score": 1.0,
+        "overall": 0.831
+      },
+      "accuracy": {
+        "confidence": 0.75,
+        "uncertain_markers": 0,
+        "certainty_bonus": 1.0,
+        "overall": 0.825
+      },
+      "style": {
+        "avg_words": 3.7,
+        "sentence_len_score": 0.367,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.683
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.858,
+      "improvements": [
+        "Ответ хороший"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-11-14T11:40:28.103152",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    },
+    {
+      "question": "Что такое RSI?",
+      "answer": "Не знаю.",
+      "timestamp": "2026-11-14T11:40:28.108283",
+      "confidence": 0.0,
+      "sources": [],
+      "confidence_score": 0.0,
+      "relevance": {
+        "word_overlap": 0.0,
+        "word_score": 0.0,
+        "source_bonus": 0.5,
+        "overall": 0.2
+      },
+      "completeness": {
+        "length": 8,
+        "length_score": 0.04,
+        "keyword_overlap": 0.0,
+        "keyword_score": 0.0,
+        "detail_score": 0.5,
+        "overall": 0.112
+      },
+      "accuracy": {
+        "confidence": 0.0,
+        "uncertain_markers": 1,
+        "certainty_bonus": 0.7,
+        "overall": 0.14
+      },
+      "style": {
+        "avg_words": 2.0,
+        "sentence_len_score": 0.2,
+        "garbage_score": 1.0,
+        "cap_score": 1.0,
+        "overall": 0.6
+      },
+      "consistency": {
+        "contradictions": [],
+        "score": 1.0
+      },
+      "quality_score": 0.219,
+      "improvements": [
+        "Низкая уверенность — нужно больше данных",
+        "Ответ неполный — расширить",
+        "Ответ короткий — нужно больше деталей"
+      ]
+    }
+  ]
+}

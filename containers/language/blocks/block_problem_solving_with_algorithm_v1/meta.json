@@ -1,0 +1,13 @@
+{
+  "id": "block_problem_solving_with_algorithm_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: Problem Solving with Algorithms and Data Structures Using Python (Bradley N. Miller, David L. Ranum) (z-library.sk, 1lib.sk, z-lib.sk)",
+  "source": "Problem Solving with Algorithms and Data Structures Using Python (Bradley N. Miller, David L. Ranum) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "topic": "coding",
+  "chunks": 634,
+  "importance": 0.7,
+  "links": []
+}

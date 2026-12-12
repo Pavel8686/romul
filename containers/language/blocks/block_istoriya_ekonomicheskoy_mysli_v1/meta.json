@@ -1,0 +1,13 @@
+{
+  "id": "block_istoriya_ekonomicheskoy_mysli_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: istoriya_ekonomicheskoy_mysli",
+  "source": "istoriya_ekonomicheskoy_mysli.pdf",
+  "topic": "finance",
+  "chunks": 1396,
+  "importance": 0.7,
+  "links": []
+}

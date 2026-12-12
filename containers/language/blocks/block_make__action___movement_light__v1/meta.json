@@ -1,0 +1,13 @@
+{
+  "id": "block_make__action___movement_light__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Make_ Action _ Movement, Light, and Sound with Arduino and -- Monk, Simon -- Make, First edition_, California, 2016 -- Maker Media, Inc -- isbn13 9781457187773 -- 3f2b68d8a4a9bb58474471fd0c22e8b8 -- Anna’s Archive",
+  "source": "Make_ Action _ Movement, Light, and Sound with Arduino and -- Monk, Simon -- Make, First edition_, California, 2016 -- Maker Media, Inc -- isbn13 9781457187773 -- 3f2b68d8a4a9bb58474471fd0c22e8b8 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 724,
+  "importance": 0.7,
+  "links": []
+}

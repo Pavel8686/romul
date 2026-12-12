@@ -1,0 +1,13 @@
+{
+  "id": "block_195_veor_anniversary_250_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-07",
+  "version": "v1.1",
+  "description": "Знания из источника: 195_veor_anniversary_250",
+  "source": "195_veor_anniversary_250.pdf",
+  "topic": "finance",
+  "chunks": 3026,
+  "importance": 0.7,
+  "links": []
+}

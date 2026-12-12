@@ -1,0 +1,336 @@
+1. Как сейчас работает изучение новых книг
+Текущий механизм (v3.18)
+Триггеров автоматики нет. Роман не следит за папкой сам. Нужно запускать вручную.
+
+Три способа запустить
+Способ 1 — через чат:
+
+powershell
+python D:\Romul\scripts\chat.py
+text
+> /inbox scan
+Что делает: InboxWatcher.scan(auto_learn=True) — находит новые файлы, классифицирует, загружает в VectorStore, запускает AutoLearningPipeline.
+
+Способ 2 — напрямую скриптом:
+
+powershell
+python -c "import sys; sys.path.insert(0, 'D:/Romul/scripts'); from inbox_watcher import InboxWatcher; w = InboxWatcher(); w.scan(auto_learn=True)"
+Способ 3 — через готовый run_inbox_scan.py:
+
+powershell
+python D:\Romul\scripts\run_inbox_scan.py
+Что происходит после scan
+text
+1. InboxWatcher.find_new() — ищет новые файлы в data/inbox/books/ и articles/
+   ↓
+2. Для каждого файла:
+   - KnowledgeReader.read() — читает PDF/TXT
+   - AutoSorter.classify() — определяет категорию (по пути)
+   - KnowledgeReader.ingest() — нарезает на chunks, загружает в VectorStore
+   - Создаёт knowledge_block
+   - Перемещает файл в processed/
+   ↓
+3. Если auto_learn=True:
+   - AutoLearningPipeline.run_cycle(force=True)
+   - Consolidation (4 фазы)
+   - Retrospection (unknown)
+   - Если unknown много — LoRA fine-tune
+⚠️ Проблема 1: нет автоматики
+Файл положил → нужно вручную запустить /inbox scan. Автоматики нет.
+
+⚠️ Проблема 2: нет проверки «уже изучено»
+Если файл уже был изучен, но лежит в processed/ — find_new() его не найдёт (потому что он в processed/).
+
+Но: если файл переместить обратно в books/ — InboxWatcher не проверит, что он уже изучен, и загрузит повторно → дубликаты в VectorStore.
+
+Проверка: state["processed"] — список имён файлов. Если имя есть — пропускает. Но: если файл изменился (новая версия) — всё равно пропустит.
+
+⚠️ Проблема 3: нет автоматического переобучения LoRA
+После загрузки книги:
+
+AutoLearningPipeline запускается, но LoRA не переобучается (если unknown мало).
+
+Переобучение LoRA — только вручную (train_two_loras.py).
+
+2. Как работает переобучение LoRA
+Сейчас:
+
+text
+1. Новая книга → /inbox scan → chunks в VectorStore
+   ↓
+2. AutoLearningPipeline:
+   - Consolidation
+   - Retrospection
+   - LoRA — только если unknown >= 20
+   ↓
+3. Переобучение LoRA — НЕ автоматически
+   ↓
+4. Вручную: python train_two_loras.py
+Проблема: LoRA не переобучается при накоплении новых данных.
+
+3. Что нужно доработать (мои предложения)
+🔧 Доработка 1: Автоматический InboxWatcher (Scheduler)
+Что делаем: Scheduler каждые 5 минут проверяет inbox/ и запускает scan(), если есть новые файлы.
+
+Как: добавить в chat.py при старте:
+
+python
+if "--daemon" in sys.argv:
+    scheduler.add_job("inbox_scan", 300, lambda: self.inbox.scan(auto_learn=True, limit=3))
+    scheduler.start()
+Запуск: python scripts\chat.py --daemon
+
+🔧 Доработка 2: Проверка «уже изучено» (checksum)
+Что делаем: хранить хэш каждого файла. Если файл уже изучен (хэш совпадает) — пропустить.
+
+Как: в InboxWatcher:
+
+python
+import hashlib
+
+def _file_hash(self, path):
+    return hashlib.md5(path.read_bytes()).hexdigest()
+
+# В state: {"processed": {"filename": "hash"}}
+Если хэш совпадает — пропустить. Если изменился — перечитать.
+
+🔧 Доработка 3: Автоматическое переобучение LoRA
+Что делаем: после scan(), если chunks в категории выросли на 100+ — запустить train_lora_v2 для этой категории.
+
+Как: в AdapterTrainer:
+
+python
+def check_and_retrain(self):
+    for category in ["finance", "coding"]:
+        current = self.vstore.count(f"knowledge_{category}")
+        last_trained = self.state["trained"].get(category, {}).get("count", 0)
+        if current - last_trained >= 100:
+            self.train(category, force=True)
+Вызов — после AutoLearningPipeline.
+
+🔧 Доработка 4: Хронология событий в макро-модели
+Что делаем: таблица events в SQLite — событие → дата → последствия.
+
+Как:
+
+sql
+CREATE TABLE events (
+    id INTEGER PRIMARY KEY,
+    date TEXT,
+    event_type TEXT,  -- "rate_hike", "sanction", "crisis"
+    description TEXT,
+    before_state TEXT,  -- JSON: {rate, inflation, usd_rub}
+    after_state TEXT,   -- JSON: {rate, inflation, usd_rub} через N дней
+    impact REAL         -- -1..1
+);
+Механизм:
+
+При загрузке новости — извлекаем событие (ставка, санкции).
+
+Фиксируем состояние до (за 7 дней).
+
+Ждём 30 дней, фиксируем после.
+
+Считаем impact: изменение ставки, инфляции, курса.
+
+В макро-модели — учитываем события как экзогенные шоки.
+
+Что даст: Romul сможет объяснить «почему курс упал» — «после санкций 15 марта».
+
+🔧 Доработка 5: Отчёт «уже изучено»
+Что делаем: в /inbox scan — выводить список уже изученных файлов.
+
+Как: в scan():
+
+python
+skipped = []
+for path in new_files:
+    if self._is_known(path):
+        skipped.append(path.name)
+print(f"Уже изучено: {skipped}")
+4. План V3.19 → V3.23
+Порядок (мой выбор):
+
+Версия	Блок	Почему
+V3.19	Quantum в Self-Learning	Завершить quantum-блок
+V3.20	Улучшение естественного общения (диалог)	Важно для UX
+V3.21	Хронология событий в макро-модели	Твоя ключевая задача
+V3.22	InboxWatcher: checksum + авто-переобучение	Автономность
+V3.23	Отчёт «уже изучено» + Scheduler daemon	Завершение автоматики
+5. Доработки до GPU
+Доработка	Почему CPU
+Хронология событий (SQLite)	Данные, не ML
+Checksum файлов	Логика
+Авто-переобучение (проверка chunks)	Логика
+Scheduler daemon	Фоновые задачи
+Улучшение диалога (история)	Логика + RAG
+Knowledge Graph 2.0	networkx
+Goal-Setting	Логика
+Creative Discovery	Шаблоны + LLM (CPU)
+После GPU:
+
+LoRA fine-tune на 1000+ текстах (loss < 1.0).
+
+RAG с instruct-LLM (Saiga/Mistral).
+
+Fine-tune больших моделей.
+
+Multi-modal (Whisper, CLIP).
+
+Distributed обучение.
+
+6. Промт для восстановления контекста
+text
+КОНТЕКСТ: Romul v3.18 (student). 12 контейнеров, 65 блоков, 131 связь, 221 capability.
+Железо: Intel i5-14400, 32 ГБ RAM, БЕЗ GPU. Windows 11, D:\Romul.
+
+═══════════════════════════════════════════════════════════
+ЧТО СДЕЛАНО В V3.10 (14 из 15 блоков)
+═══════════════════════════════════════════════════════════
+V3.10.1 InboxWatcher — авто-обучение на файлах ✅
+V3.10.2 Реальные данные ЦБ РФ (51 запись) ✅
+V3.10.3 KnowledgeMetrics (/knowledge stats) ✅
+V3.10.4 AdapterTrainer (порог 100 chunks) ✅
+V3.10.5 train_lora_v2 ✅
+V3.10.6 Два LoRA: finance (6.95), python (7.18) ✅
+V3.10.7 Переклассификация (4717 chunks) ✅
+V3.10.8 Переобучение на 993/988 текстах ✅
+V3.10.9 Защита links.json (атомарная + бэкап) ✅
+V3.10.10 Естественное общение (RAG) ✅
+V3.10.11 Шкала уверенности (1–10) ✅
+V3.10.12 CodeFixer (4/4) + SyntaxFixer (5/5) ✅
+V3.10.13 TaskGeneratorV2 (8 уровней) ✅
+V3.10.14 EmailNotifier ❌ УДАЛЁН (не делаем)
+V3.10.15 QuantumGenerator (4/4) ✅
+
+═══════════════════════════════════════════════════════════
+ТЕКУЩИЙ МЕХАНИЗМ ИЗУЧЕНИЯ КНИГ
+═══════════════════════════════════════════════════════════
+Папки: data/inbox/books/{finance,python}/, data/inbox/articles/finance/
+Запуск: /inbox scan ИЛИ python scripts/run_inbox_scan.py
+Автоматики НЕТ. Проверки «уже изучено» НЕТ (только по имени).
+Переобучение LoRA — ТОЛЬКО вручную (train_two_loras.py).
+
+═══════════════════════════════════════════════════════════
+ПЛАН V3.19 — V3.23 (CPU)
+═══════════════════════════════════════════════════════════
+V3.19 Quantum в Self-Learning (уровень 8)
+V3.20 Улучшение диалога (история диалога в RAG)
+V3.21 Хронология событий в макро-модели (SQLite events)
+V3.22 InboxWatcher: checksum + авто-переобучение LoRA
+V3.23 Отчёт «уже изучено» + Scheduler daemon
+
+═══════════════════════════════════════════════════════════
+ИДЕИ ДЛЯ БУДУЩИХ ВЕРСИЙ
+═══════════════════════════════════════════════════════════
+- Knowledge Graph 2.0 (больше сущностей)
+- Goal-Setting (Romul ставит цели)
+- Creative Discovery (генерация идей)
+- Multi-modal (Whisper, CLIP) — после GPU
+- Distributed — после GPU
+
+═══════════════════════════════════════════════════════════
+ЧТО ДАСТ GPU
+═══════════════════════════════════════════════════════════
+- LoRA на 1000+ текстах (loss < 1.0)
+- RAG с instruct-LLM (Saiga/Mistral-7B)
+- Fine-tune больших моделей
+- Multi-modal
+- Distributed обучение
+- Ускорение Self-Learning в 10-50 раз
+
+═══════════════════════════════════════════════════════════
+ПРАВИЛА
+═══════════════════════════════════════════════════════════
+- Один блок за раз.
+- Сначала теория, потом код, потом проверка.
+- После каждого блока — check_json.py + core.py.
+- Запись в romul_journal.md.
+- Защита links.json работает (бэкап).
+- PowerShell: -Force вместо /Y.
+- Не редактировать Python в Блокноте — перезаписывать целиком.
+
+ТЕКУЩАЯ ПОЗИЦИЯ: [укажу сам]
+СЛЕДУЮЩИЙ ШАГ: V3.19 — Quantum в Self-Learning
+ВЕРСИЯ: v3.19
+7. Начинаем V3.19 — Quantum в Self-Learning
+Цель: SelfLearningLoop использует QuantumGenerator на уровне 8.
+
+Шаг 1. Обновляем self_learning.py
+Открой:
+
+powershell
+notepad D:\Romul\scripts\self_learning.py
+Найди импорты:
+
+python
+from task_generator import TaskGenerator
+from code_generator import CodeGenerator
+from code_debugger import CodeDebugger, CodeRefactorer
+Добавь после:
+
+python
+from task_generator_v2 import TaskGeneratorV2
+from quantum_generator import QuantumGenerator
+Найди __init__:
+
+python
+        self.task_gen = TaskGenerator(self.root)
+        self.code_gen = CodeGenerator(self.root)
+Замени на:
+
+python
+        self.task_gen = TaskGeneratorV2(self.root)  # 8 уровней
+        self.code_gen = CodeGenerator(self.root)
+        self.quantum_gen = QuantumGenerator(self.root)
+Найди _one_iteration:
+
+python
+    def _one_iteration(self, difficulty):
+        """Одна итерация: задача → код → тест → сохранение."""
+        # 1. Задача
+        task = self.task_gen.generate(difficulty)
+        print(f"Task: {task['task']}")
+        self.stats_data["tasks_generated"] += 1
+Замени на:
+
+python
+    def _one_iteration(self, difficulty):
+        """Одна итерация: задача → код → тест → сохранение."""
+        # 1. Задача (из TaskGeneratorV2 — 8 уровней)
+        task = self.task_gen.generate()
+        task_text = task["task"]
+        level = task["level"]
+        level_name = task["level_name"]
+
+        print(f"Task [{level}/{level_name}]: {task_text}")
+        self.stats_data["tasks_generated"] += 1
+
+        # 2. Код (квантовый или обычный)
+        if level == 8:  # quantum
+            result = self.quantum_gen.generate(task_text)
+        else:
+            result = self.code_gen.generate(task_text)
+Сохрани (UTF-8).
+
+Шаг 2. Проверка
+powershell
+python D:\Romul\scripts\self_learning.py
+Что ожидается:
+
+Задачи всех 8 уровней (но начнёт с 1).
+
+Уровень 8 — квантовые схемы.
+
+Пришли вывод.
+
+🎯 Что дальше
+Пришли:
+
+Вывод python D:\Romul\scripts\self_learning.py.
+
+Подтверждение, что quantum-задачи генерируются.
+
+После этого — V3.20 (улучшение диалога).
+
+Погнали. 🚀

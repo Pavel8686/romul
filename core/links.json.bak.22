@@ -1,0 +1,184 @@
+{
+  "links": [
+    {
+      "source": "block_macro_model_v1",
+      "target": "block_market_data_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071763",
+      "used_count": 6
+    },
+    {
+      "source": "block_task_generator_v1",
+      "target": "block_self_learning_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071771",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_learning_v1",
+      "target": "block_task_generator_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071773",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_learning_v1",
+      "target": "block_code_generator_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071775",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_learning_v1",
+      "target": "block_debugger_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071776",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_learning_v1",
+      "target": "block_vector_store_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071778",
+      "used_count": 6
+    },
+    {
+      "source": "block_scientific_discovery_v1",
+      "target": "block_vector_store_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071779",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_reflection_v1",
+      "target": "block_vector_store_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071784",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_reflection_v1",
+      "target": "block_unknown_memory_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071785",
+      "used_count": 6
+    },
+    {
+      "source": "block_knowledge_graph_v1",
+      "target": "block_vector_store_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071788",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_improvement_loop_v1",
+      "target": "block_self_learning_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071791",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_improvement_loop_v1",
+      "target": "block_consolidator_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071793",
+      "used_count": 6
+    },
+    {
+      "source": "block_self_improvement_loop_v1",
+      "target": "block_self_reflection_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071794",
+      "used_count": 6
+    },
+    {
+      "source": "block_chat_integration_v1",
+      "target": "block_cli_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071799",
+      "used_count": 6
+    },
+    {
+      "source": "block_chat_integration_v1",
+      "target": "block_self_improvement_loop_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071800",
+      "used_count": 6
+    },
+    {
+      "source": "block_chat_integration_v1",
+      "target": "block_self_learning_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071801",
+      "used_count": 6
+    },
+    {
+      "source": "block_chat_integration_v1",
+      "target": "block_scientific_discovery_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071803",
+      "used_count": 6
+    },
+    {
+      "source": "block_chat_integration_v1",
+      "target": "block_knowledge_graph_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071805",
+      "used_count": 6
+    },
+    {
+      "source": "block_chat_integration_v1",
+      "target": "block_self_reflection_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071806",
+      "used_count": 6
+    },
+    {
+      "source": "block_inbox_watcher_v1",
+      "target": "block_knowledge_reader_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071809",
+      "used_count": 6
+    },
+    {
+      "source": "block_inbox_watcher_v1",
+      "target": "block_auto_sorter_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071810",
+      "used_count": 6
+    },
+    {
+      "source": "block_inbox_watcher_v1",
+      "target": "block_auto_learning_v1",
+      "weight": 0.1002,
+      "type": "excitatory",
+      "last_used": "2026-10-20T11:25:42.071812",
+      "used_count": 6
+    }
+  ],
+  "meta": {
+    "total": 22,
+    "last_updated": "2026-10-24"
+  }
+}

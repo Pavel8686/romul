@@ -1,0 +1,13 @@
+{
+  "id": "block_python_i_analiz_dannyh_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-20",
+  "version": "v1.1",
+  "description": "Знания из источника: Python_i_analiz_dannyh",
+  "source": "Python_i_analiz_dannyh.pdf",
+  "topic": "coding",
+  "chunks": 1261,
+  "importance": 0.7,
+  "links": []
+}

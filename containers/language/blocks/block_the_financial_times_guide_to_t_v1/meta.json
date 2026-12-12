@@ -1,0 +1,13 @@
+{
+  "id": "block_the_financial_times_guide_to_t_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: The_Financial_Times_guide_to_the_financial_markets",
+  "source": "The_Financial_Times_guide_to_the_financial_markets.pdf",
+  "topic": "finance",
+  "chunks": 1922,
+  "importance": 0.7,
+  "links": []
+}

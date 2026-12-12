@@ -1,0 +1,13 @@
+{
+  "id": "block_изучаем_pandas__высокопроизвод_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Изучаем pandas_ Высокопроизводительная обработка и анализ -- Майкл Хейдт, Артем Груздев -- Packt Publishing, Birmingham, UK, 2017 -- Лань -- isbn13 9781787120310 -- 45af53483bed0e742216abc64d1ba60a -- Anna’s Archiv",
+  "source": "Изучаем pandas_ Высокопроизводительная обработка и анализ -- Майкл Хейдт, Артем Груздев -- Packt Publishing, Birmingham, UK, 2017 -- Лань -- isbn13 9781787120310 -- 45af53483bed0e742216abc64d1ba60a -- Anna’s Archiv.pdf",
+  "topic": "coding",
+  "chunks": 1,
+  "importance": 0.7,
+  "links": []
+}

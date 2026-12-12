@@ -1,0 +1,13 @@
+{
+  "id": "block_pmbok_na_angliyskom_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: PMBOK_na_angliyskom",
+  "source": "PMBOK_na_angliyskom.pdf",
+  "topic": "finance",
+  "chunks": 972,
+  "importance": 0.7,
+  "links": []
+}

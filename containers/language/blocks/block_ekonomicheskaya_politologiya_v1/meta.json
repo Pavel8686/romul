@@ -1,0 +1,13 @@
+{
+  "id": "block_ekonomicheskaya_politologiya_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ekonomicheskaya_politologiya",
+  "source": "ekonomicheskaya_politologiya.pdf",
+  "topic": "finance",
+  "chunks": 831,
+  "importance": 0.7,
+  "links": []
+}

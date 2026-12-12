@@ -1,0 +1,13 @@
+{
+  "id": "block_what_is_property_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: what_is_property",
+  "source": "what_is_property.pdf",
+  "topic": "finance",
+  "chunks": 1387,
+  "importance": 0.7,
+  "links": []
+}

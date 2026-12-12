@@ -1,0 +1,30 @@
+{
+  "id": "block_knowledge_reader_v1",
+  "type": "skill_block",
+  "container": "language",
+  "created": "2026-10-17",
+  "version": "v1.1",
+  "description": "Чтение книг (PDF/TXT), chunking, классификация темы, загрузка в VectorStore",
+  "source": "scripts/knowledge_reader.py",
+  "artifacts": [],
+  "api": [
+    "read_txt",
+    "read_pdf",
+    "read",
+    "clean_text",
+    "chunk_text",
+    "classify_topic",
+    "ingest"
+  ],
+  "chunk_size": 800,
+  "chunk_overlap": 100,
+  "supported_formats": [".txt", ".pdf"],
+  "planned_formats": [".djvu"],
+  "topics": ["finance", "coding", "general"],
+  "notes": "При chunk_size=800 embedding размывается на коротких текстах. Для книг будет лучше. Уменьшение до 400-500 может улучшить точность.",
+  "importance": 0.95,
+  "links": [
+    {"to": "block_vector_store_v1", "reason": "загружает chunks в VectorStore"},
+    {"to": "block_memory_v1", "reason": "создаёт knowledge_blocks"}
+  ]
+}

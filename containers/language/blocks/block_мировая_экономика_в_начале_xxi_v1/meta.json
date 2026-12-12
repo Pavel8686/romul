@@ -1,0 +1,13 @@
+{
+  "id": "block_мировая_экономика_в_начале_xxi_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Мировая экономика в начале XXI века",
+  "source": "Мировая экономика в начале XXI века.pdf",
+  "topic": "finance",
+  "chunks": 3839,
+  "importance": 0.7,
+  "links": []
+}

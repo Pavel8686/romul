@@ -1,0 +1,13 @@
+{
+  "id": "block_gos_upravlenie_ekonomikoy_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: gos_upravlenie_ekonomikoy",
+  "source": "gos_upravlenie_ekonomikoy.pdf",
+  "topic": "finance",
+  "chunks": 509,
+  "importance": 0.7,
+  "links": []
+}

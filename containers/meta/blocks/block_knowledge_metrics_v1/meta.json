@@ -1,0 +1,28 @@
+{
+  "id": "block_knowledge_metrics_v1",
+  "type": "skill_block",
+  "container": "meta",
+  "created": "2026-10-19",
+  "version": "v3.12",
+  "description": "Метрики знаний: книги, статьи, новости, код, макро",
+  "source": "scripts/knowledge_metrics.py",
+  "api": ["stats", "format_stats", "category_details", "count_books", "count_articles", "count_news", "count_macro"],
+  "metrics": {
+    "books": 0,
+    "articles": 1,
+    "news": 86,
+    "macro_records": 51,
+    "total_chunks": 64
+  },
+  "by_category": {
+    "coding": 37,
+    "general": 14,
+    "finance": 10,
+    "medicine": 3
+  },
+  "importance": 1.0,
+  "links": [
+    {"to": "block_vector_store_v1", "reason": "считает chunks"},
+    {"to": "block_market_data_v1", "reason": "считает новости и макро"}
+  ]
+}

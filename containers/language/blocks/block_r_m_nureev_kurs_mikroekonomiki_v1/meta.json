@@ -1,0 +1,13 @@
+{
+  "id": "block_r_m_nureev_kurs_mikroekonomiki_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: R_M_Nureev_Kurs_mikroekonomiki_Uchebnik_dlya_vuzov",
+  "source": "R_M_Nureev_Kurs_mikroekonomiki_Uchebnik_dlya_vuzov.pdf",
+  "topic": "finance",
+  "chunks": 1517,
+  "importance": 0.7,
+  "links": []
+}

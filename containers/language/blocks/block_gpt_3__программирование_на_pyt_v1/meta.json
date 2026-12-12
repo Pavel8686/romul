@@ -1,0 +1,13 @@
+{
+  "id": "block_gpt_3__программирование_на_pyt_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: GPT-3_ программирование на Python в примерах -- Aймен Эль Амри -- 1, 2023 -- ДМК Пресс -- isbn13 9785937002211 -- 7368715ca1dbdee5dba775915311ab39 -- Anna’s Archive",
+  "source": "GPT-3_ программирование на Python в примерах -- Aймен Эль Амри -- 1, 2023 -- ДМК Пресс -- isbn13 9785937002211 -- 7368715ca1dbdee5dba775915311ab39 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 471,
+  "importance": 0.7,
+  "links": []
+}

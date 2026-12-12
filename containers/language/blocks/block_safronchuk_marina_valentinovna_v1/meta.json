@@ -1,0 +1,13 @@
+{
+  "id": "block_safronchuk_marina_valentinovna_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Safronchuk_Marina_Valentinovna_MGIMO_MID_Rossii_-_Prikladnaya_makroekonomika_0_-_libgen_li",
+  "source": "Safronchuk_Marina_Valentinovna_MGIMO_MID_Rossii_-_Prikladnaya_makroekonomika_0_-_libgen_li.pdf",
+  "topic": "finance",
+  "chunks": 444,
+  "importance": 0.7,
+  "links": []
+}

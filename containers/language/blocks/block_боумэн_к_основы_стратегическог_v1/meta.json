@@ -1,0 +1,13 @@
+{
+  "id": "block_боумэн_к_основы_стратегическог_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Боумэн К. - Основы стратегического менеджмента - 1997",
+  "source": "Боумэн К. - Основы стратегического менеджмента - 1997.pdf",
+  "topic": "finance",
+  "chunks": 463,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_dzhon_meynard_keyns_1_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: dzhon_meynard_keyns_1",
+  "source": "dzhon_meynard_keyns_1.pdf",
+  "topic": "finance",
+  "chunks": 2070,
+  "importance": 0.7,
+  "links": []
+}

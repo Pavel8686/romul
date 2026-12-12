@@ -1,0 +1,13 @@
+{
+  "id": "block_белоус_т_я_международные_моноп_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Белоус Т.Я. Международные монополии и вывоз капитала",
+  "source": "Белоус Т.Я. Международные монополии и вывоз капитала.pdf",
+  "topic": "finance",
+  "chunks": 999,
+  "importance": 0.7,
+  "links": []
+}

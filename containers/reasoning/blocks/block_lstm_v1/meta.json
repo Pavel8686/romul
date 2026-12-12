@@ -1,0 +1,28 @@
+{
+  "id": "block_lstm_v1",
+  "type": "skill_block",
+  "container": "reasoning",
+  "created": "2026-10-15",
+  "version": "v0.6",
+  "description": "LSTM для последовательностей: предсказание следующего числа в арифметической прогрессии",
+  "source": "scripts/romul_v0_6_lstm.py",
+  "artifacts": [
+    "logs/day/romul_v0_6_lstm_curves.png",
+    "logs/day/romul_v0_6_lstm_report.json",
+    "models/v0.6/lstm_best.pt"
+  ],
+  "architecture": "LSTM(input=1, hidden=32) -> Linear(32->1)",
+  "task": "arithmetic_sequence_prediction",
+  "metrics": {
+    "val_loss": 0.000015,
+    "training_time_sec": 1.7,
+    "total_params": 4513,
+    "seq_len": 5
+  },
+  "notes": "LSTM выучила правило next=last+(last-prev). Точность падает на больших числах (вне обучающего диапазона).",
+  "importance": 0.7,
+  "links": [
+    {"to": "block_cnn_v1", "reason": "вторая специализация после CNN"},
+    {"to": "block_training_v1", "reason": "использует train loop"}
+  ]
+}

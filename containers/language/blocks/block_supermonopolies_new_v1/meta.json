@@ -1,0 +1,13 @@
+{
+  "id": "block_supermonopolies_new_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: supermonopolies_new",
+  "source": "supermonopolies_new.pdf",
+  "topic": "finance",
+  "chunks": 656,
+  "importance": 0.7,
+  "links": []
+}

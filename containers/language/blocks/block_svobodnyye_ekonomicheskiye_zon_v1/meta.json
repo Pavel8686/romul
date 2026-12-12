@@ -1,0 +1,13 @@
+{
+  "id": "block_svobodnyye_ekonomicheskiye_zon_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: svobodnyye_ekonomicheskiye_zony",
+  "source": "svobodnyye_ekonomicheskiye_zony.pdf",
+  "topic": "finance",
+  "chunks": 839,
+  "importance": 0.7,
+  "links": []
+}

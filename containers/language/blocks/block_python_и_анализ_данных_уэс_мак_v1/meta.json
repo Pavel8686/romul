@@ -1,0 +1,13 @@
+{
+  "id": "block_python_и_анализ_данных_уэс_мак_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python и анализ данных -- Уэс Маккинли;Пер_ с англ_ Слинкин А_А_ -- 2019 -- Профобразование -- isbn13 9781449319793 -- e295416ea98c54d77e3148c5a421b64a -- Anna’s Archive",
+  "source": "Python и анализ данных -- Уэс Маккинли;Пер_ с англ_ Слинкин А_А_ -- 2019 -- Профобразование -- isbn13 9781449319793 -- e295416ea98c54d77e3148c5a421b64a -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1132,
+  "importance": 0.7,
+  "links": []
+}

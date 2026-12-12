@@ -1,0 +1,26 @@
+{
+  "id": "block_lora_trainer_v1",
+  "type": "skill_block",
+  "container": "coding",
+  "created": "2026-10-18",
+  "version": "v2.9",
+  "description": "LoRA fine-tuning: адаптер для rugpt3small на финансовых текстах",
+  "source": "scripts/train_lora.py",
+  "api": ["train_lora"],
+  "base_model": "ai-forever/rugpt3small_based_on_gpt2",
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "trainable_params": 294912,
+  "total_params": 125526528,
+  "trainable_percent": 0.2349,
+  "texts": 20,
+  "epochs": 3,
+  "training_time_sec": 17.6,
+  "final_loss": 12.33,
+  "artifacts": ["models/v2.9/lora_finance/", "models/v2.9/lora_report.json"],
+  "notes": "Демонстрация LoRA на малых данных. Loss высокий (12) из-за малого корпуса. Для реального качества нужно 1000+ текстов и GPU.",
+  "importance": 0.95,
+  "links": [
+    {"to": "block_llm_v1", "reason": "fine-tune базовой LLM"}
+  ]
+}

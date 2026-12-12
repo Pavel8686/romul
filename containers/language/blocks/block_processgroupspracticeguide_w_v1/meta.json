@@ -1,0 +1,13 @@
+{
+  "id": "block_processgroupspracticeguide_w_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: ProcessGroupsPracticeGuide_w",
+  "source": "ProcessGroupsPracticeGuide_w.pdf",
+  "topic": "finance",
+  "chunks": 1081,
+  "importance": 0.7,
+  "links": []
+}

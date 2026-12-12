@@ -1,0 +1,13 @@
+{
+  "id": "block_advanced_apple_debugging_rever_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Advanced Apple Debugging & Reverse Engineering (Fourth -- Kodeco Team, Walter Tyree -- Fourth Edition -- Kodeco Inc_ -- isbn13 9781950325634 -- 9f05b90042721f9b0b79f51abfb6b7bc -- Anna’s Archive",
+  "source": "Advanced Apple Debugging & Reverse Engineering (Fourth -- Kodeco Team, Walter Tyree -- Fourth Edition -- Kodeco Inc_ -- isbn13 9781950325634 -- 9f05b90042721f9b0b79f51abfb6b7bc -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1143,
+  "importance": 0.7,
+  "links": []
+}

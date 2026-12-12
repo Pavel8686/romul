@@ -1,0 +1,13 @@
+{
+  "id": "block_9_4_python_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-24",
+  "version": "v1.1",
+  "description": "Знания из источника: 9-4_python",
+  "source": "9-4_python.pdf",
+  "topic": "coding",
+  "chunks": 152,
+  "importance": 0.7,
+  "links": []
+}

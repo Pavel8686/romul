@@ -1,0 +1,24 @@
+{
+  "id": "block_macro_model_v1",
+  "type": "skill_block",
+  "container": "finance",
+  "created": "2026-10-19",
+  "version": "v3.3",
+  "description": "Макроэкономическая модель: VAR-прогноз ВВП, инфляции, ставки, курса",
+  "source": "scripts/macro_model.py",
+  "api": ["generate_synthetic_data", "load_data", "fit_var", "forecast", "interpret", "stats"],
+  "variables": ["gdp", "inflation", "rate", "unemployment", "oil", "usd_rub"],
+  "model": "VAR (lag=3)",
+  "r2": {
+    "gdp": 0.890,
+    "inflation": 0.890,
+    "rate": 0.842,
+    "oil": 0.941,
+    "usd_rub": 0.727
+  },
+  "importance": 1.0,
+  "links": [
+    {"to": "block_market_data_v1", "reason": "использует макро-данные"},
+    {"to": "block_forecast_v1", "reason": "дополняет прогноз"}
+  ]
+}

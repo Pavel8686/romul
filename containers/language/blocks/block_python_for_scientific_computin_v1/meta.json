@@ -1,0 +1,13 @@
+{
+  "id": "block_python_for_scientific_computin_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Python for Scientific Computing and Artificial Intelligence -- Stephen Lynch -- Chapman & Hall_CRC the Python series, First edition, Boca -- Chapman & -- isbn13 9781000889673 -- 9b484ed12eaf98285a40dc5a459abe97 -- ",
+  "source": "Python for Scientific Computing and Artificial Intelligence -- Stephen Lynch -- Chapman & Hall_CRC the Python series, First edition, Boca -- Chapman & -- isbn13 9781000889673 -- 9b484ed12eaf98285a40dc5a459abe97 -- .pdf",
+  "topic": "coding",
+  "chunks": 647,
+  "importance": 0.7,
+  "links": []
+}

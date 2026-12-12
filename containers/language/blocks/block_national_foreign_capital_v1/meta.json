@@ -1,0 +1,13 @@
+{
+  "id": "block_national_foreign_capital_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: national_foreign_capital",
+  "source": "national_foreign_capital.pdf",
+  "topic": "finance",
+  "chunks": 443,
+  "importance": 0.7,
+  "links": []
+}

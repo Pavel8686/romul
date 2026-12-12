@@ -1,0 +1,13 @@
+{
+  "id": "block_tepriya_igr_tsiplakov_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: tepriya_igr_tsiplakov",
+  "source": "tepriya_igr_tsiplakov.pdf",
+  "topic": "finance",
+  "chunks": 737,
+  "importance": 0.7,
+  "links": []
+}

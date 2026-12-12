@@ -1,0 +1,13 @@
+{
+  "id": "block_law_value_role_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: law_value_role",
+  "source": "law_value_role.pdf",
+  "topic": "finance",
+  "chunks": 968,
+  "importance": 0.7,
+  "links": []
+}

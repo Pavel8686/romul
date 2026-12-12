@@ -1,0 +1,27 @@
+{
+  "id": "block_consolidator_v1",
+  "type": "skill_block",
+  "container": "consolidation",
+  "created": "2026-10-15",
+  "version": "v0.12",
+  "description": "Цикл консолидации Romul: день/вечер/ночь/утро",
+  "source": "scripts/consolidator.py",
+  "artifacts": [
+    "containers/consolidation/logs/"
+  ],
+  "api": ["day_phase", "evening_phase", "night_phase", "morning_phase", "full_cycle"],
+  "phases": ["day", "evening", "night", "morning"],
+  "parameters": {
+    "new_knowledge_ratio": 0.3,
+    "old_knowledge_ratio": 0.7,
+    "importance_archive_threshold": 0.2,
+    "weak_link_threshold": 0.1
+  },
+  "importance": 1.0,
+  "links": [
+    {"to": "block_memory_v1", "reason": "работает с памятью"},
+    {"to": "block_links_manager_v1", "reason": "управляет связями в фазе утро"},
+    {"to": "block_salience_v1", "reason": "сбрасывает salience в фазе утро"},
+    {"to": "block_core_v1", "reason": "ядро не обучается — только адаптеры"}
+  ]
+}

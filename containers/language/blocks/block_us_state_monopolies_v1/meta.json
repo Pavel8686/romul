@@ -1,0 +1,13 @@
+{
+  "id": "block_us_state_monopolies_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: us_state_monopolies",
+  "source": "us_state_monopolies.pdf",
+  "topic": "finance",
+  "chunks": 699,
+  "importance": 0.7,
+  "links": []
+}

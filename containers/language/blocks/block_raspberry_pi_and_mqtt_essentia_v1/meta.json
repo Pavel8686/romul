@@ -1,0 +1,13 @@
+{
+  "id": "block_raspberry_pi_and_mqtt_essentia_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Raspberry Pi and MQTT Essentials _ A Complete Guide to -- Dhairya Parikh -- IoT, 1, 2022 -- Packt Publishing, Limited -- isbn13 9781803238395 -- 17dd66396d97df42feb645883916efba -- Anna’s Archive",
+  "source": "Raspberry Pi and MQTT Essentials _ A Complete Guide to -- Dhairya Parikh -- IoT, 1, 2022 -- Packt Publishing, Limited -- isbn13 9781803238395 -- 17dd66396d97df42feb645883916efba -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 450,
+  "importance": 0.7,
+  "links": []
+}

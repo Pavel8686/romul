@@ -1,0 +1,16 @@
+{
+  "id": "block_task_generator_v1",
+  "type": "skill_block",
+  "container": "coding",
+  "created": "2026-10-19",
+  "version": "v3.4",
+  "description": "Генератор задач по программированию (easy/medium/hard)",
+  "source": "scripts/task_generator.py",
+  "api": ["generate", "generate_batch", "stats"],
+  "difficulties": ["easy", "medium", "hard"],
+  "tasks_per_difficulty": 10,
+  "importance": 0.9,
+  "links": [
+    {"to": "block_self_learning_v1", "reason": "источник задач для обучения"}
+  ]
+}

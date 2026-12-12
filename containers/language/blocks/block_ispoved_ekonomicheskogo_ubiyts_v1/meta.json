@@ -1,0 +1,13 @@
+{
+  "id": "block_ispoved_ekonomicheskogo_ubiyts_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Ispoved_ekonomicheskogo_ubiytsy_Dzhon_Perkins",
+  "source": "Ispoved_ekonomicheskogo_ubiytsy_Dzhon_Perkins.pdf",
+  "topic": "finance",
+  "chunks": 713,
+  "importance": 0.7,
+  "links": []
+}

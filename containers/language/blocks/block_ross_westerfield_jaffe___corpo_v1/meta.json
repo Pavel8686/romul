@@ -1,0 +1,13 @@
+{
+  "id": "block_ross_westerfield_jaffe___corpo_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Ross_Westerfield_Jaffe_-_Corporate_Finance",
+  "source": "Ross_Westerfield_Jaffe_-_Corporate_Finance.pdf",
+  "topic": "finance",
+  "chunks": 4545,
+  "importance": 0.7,
+  "links": []
+}

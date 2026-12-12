@@ -1,0 +1,13 @@
+{
+  "id": "block_political_economy_teoriya_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: political_economy_teoriya",
+  "source": "political_economy_teoriya.pdf",
+  "topic": "finance",
+  "chunks": 950,
+  "importance": 0.7,
+  "links": []
+}

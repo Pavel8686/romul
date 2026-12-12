@@ -1,0 +1,13 @@
+{
+  "id": "block_python_programming___a_practic_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python Programming _ A Practical Approach -- Vijay Kumar Sharma, Vimal Kumar, Swati Sharma, Shashwat -- CRC Press (Unlimited), Boca Raton, 2021 -- CRC -- isbn13 9781000434408 -- 28dc5296f108c96a691389ca2a430d08 -- ",
+  "source": "Python Programming _ A Practical Approach -- Vijay Kumar Sharma, Vimal Kumar, Swati Sharma, Shashwat -- CRC Press (Unlimited), Boca Raton, 2021 -- CRC -- isbn13 9781000434408 -- 28dc5296f108c96a691389ca2a430d08 -- .pdf",
+  "topic": "coding",
+  "chunks": 404,
+  "importance": 0.7,
+  "links": []
+}

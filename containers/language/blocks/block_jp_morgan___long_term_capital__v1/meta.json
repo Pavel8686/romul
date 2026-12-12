@@ -1,0 +1,13 @@
+{
+  "id": "block_jp_morgan___long_term_capital__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: JP_Morgan_-_Long-Term_Capital_Markets_Assumptions_2025",
+  "source": "JP_Morgan_-_Long-Term_Capital_Markets_Assumptions_2025.pdf",
+  "topic": "finance",
+  "chunks": 423,
+  "importance": 0.7,
+  "links": []
+}

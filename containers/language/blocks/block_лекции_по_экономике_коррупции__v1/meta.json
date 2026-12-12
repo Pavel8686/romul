@@ -1,0 +1,13 @@
+{
+  "id": "block_лекции_по_экономике_коррупции__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Лекции по экономике коррупции (М.И.Левин, Е.А.Левина, Е.В.Покатович) (z-library.sk, 1lib.sk, z-lib.sk)",
+  "source": "Лекции по экономике коррупции (М.И.Левин, Е.А.Левина, Е.В.Покатович) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "topic": "finance",
+  "chunks": 838,
+  "importance": 0.7,
+  "links": []
+}

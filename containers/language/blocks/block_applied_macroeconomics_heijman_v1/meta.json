@@ -1,0 +1,13 @@
+{
+  "id": "block_applied_macroeconomics_heijman_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Applied Macroeconomics -- Heijman W_J_M_ -- Wageningen, cop_ 2000 -- Cereales Foundation -- isbn13 9789080572416 -- c095a6aa3eb68dbadc79616a37f2f1bd -- Anna’s Archive",
+  "source": "Applied Macroeconomics -- Heijman W_J_M_ -- Wageningen, cop_ 2000 -- Cereales Foundation -- isbn13 9789080572416 -- c095a6aa3eb68dbadc79616a37f2f1bd -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 284,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_макроэкономика_ивашковский_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-31",
+  "version": "v1.1",
+  "description": "Знания из источника: Макроэкономика_Ивашковский",
+  "source": "Макроэкономика_Ивашковский.pdf",
+  "topic": "finance",
+  "chunks": 1456,
+  "importance": 0.7,
+  "links": []
+}

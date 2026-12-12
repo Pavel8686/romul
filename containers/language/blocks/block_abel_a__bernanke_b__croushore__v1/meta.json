@@ -1,0 +1,13 @@
+{
+  "id": "block_abel_a__bernanke_b__croushore__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-11-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Abel_A__Bernanke_B__Croushore_D_Macroeconomics_10ed_2021",
+  "source": "Abel_A__Bernanke_B__Croushore_D_Macroeconomics_10ed_2021.pdf",
+  "topic": "finance",
+  "chunks": 3045,
+  "importance": 0.7,
+  "links": []
+}

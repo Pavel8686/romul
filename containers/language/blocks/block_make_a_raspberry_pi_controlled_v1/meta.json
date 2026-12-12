@@ -1,0 +1,13 @@
+{
+  "id": "block_make_a_raspberry_pi_controlled_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Make a Raspberry Pi-controlled robot_ [building a Rover with -- Donat, Wolfram -- Make, 1_ ed, 2015 -- Maker Media, Inc -- isbn13 9781457186011 -- 8ad0b6d90eea7f48cd45c711fb37075a -- Anna’s Archive",
+  "source": "Make a Raspberry Pi-controlled robot_ [building a Rover with -- Donat, Wolfram -- Make, 1_ ed, 2015 -- Maker Media, Inc -- isbn13 9781457186011 -- 8ad0b6d90eea7f48cd45c711fb37075a -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 319,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_social_foundations_cooperation_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: social_foundations_cooperation",
+  "source": "social_foundations_cooperation.pdf",
+  "topic": "finance",
+  "chunks": 1815,
+  "importance": 0.7,
+  "links": []
+}

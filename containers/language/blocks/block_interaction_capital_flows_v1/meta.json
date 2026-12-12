@@ -1,0 +1,13 @@
+{
+  "id": "block_interaction_capital_flows_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: interaction_capital_flows",
+  "source": "interaction_capital_flows.pdf",
+  "topic": "finance",
+  "chunks": 235,
+  "importance": 0.7,
+  "links": []
+}

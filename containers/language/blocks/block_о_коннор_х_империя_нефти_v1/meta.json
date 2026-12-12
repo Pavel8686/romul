@@ -1,0 +1,13 @@
+{
+  "id": "block_о_коннор_х_империя_нефти_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: О'Коннор Х. Империя нефти",
+  "source": "О'Коннор Х. Империя нефти.pdf",
+  "topic": "finance",
+  "chunks": 1359,
+  "importance": 0.7,
+  "links": []
+}

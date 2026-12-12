@@ -1,0 +1,13 @@
+{
+  "id": "block_python_network_programming___c_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python Network Programming _ Conquer All Your Networking -- Abhishek Ratan, Eric Chou, Pradeeban Kathiravelu, Dr_ M_ O_ -- Packt Publishing, -- isbn13 9781788830232 -- f94d46d2ab8bb651cd1762a6f68e3bb2 -- Anna’s Arc",
+  "source": "Python Network Programming _ Conquer All Your Networking -- Abhishek Ratan, Eric Chou, Pradeeban Kathiravelu, Dr_ M_ O_ -- Packt Publishing, -- isbn13 9781788830232 -- f94d46d2ab8bb651cd1762a6f68e3bb2 -- Anna’s Arc.pdf",
+  "topic": "coding",
+  "chunks": 1430,
+  "importance": 0.7,
+  "links": []
+}

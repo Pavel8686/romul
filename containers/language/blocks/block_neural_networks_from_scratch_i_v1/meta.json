@@ -1,0 +1,13 @@
+{
+  "id": "block_neural_networks_from_scratch_i_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Neural Networks from Scratch in Python_ Building Neural -- Harrison Kinsley; Daniel Kukieła -- 1 -- Harrison Kinsley -- 9d53a48d2da2442633883feeb18d813d -- Anna’s Archive",
+  "source": "Neural Networks from Scratch in Python_ Building Neural -- Harrison Kinsley; Daniel Kukieła -- 1 -- Harrison Kinsley -- 9d53a48d2da2442633883feeb18d813d -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1176,
+  "importance": 0.7,
+  "links": []
+}

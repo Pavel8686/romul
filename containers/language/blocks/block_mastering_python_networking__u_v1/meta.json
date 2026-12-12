@@ -1,0 +1,13 @@
+{
+  "id": "block_mastering_python_networking__u_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Mastering Python Networking_ Utilize Python packages and -- Eric Chou, Kennedy, Michael, Mandy Whaley -- 4th Revised edition, Birmingham, 2023 -- isbn13 9781803234618 -- a2e6d2218c9cf64f4de6e0e4d53b40e4 -- Anna’s A",
+  "source": "Mastering Python Networking_ Utilize Python packages and -- Eric Chou, Kennedy, Michael, Mandy Whaley -- 4th Revised edition, Birmingham, 2023 -- isbn13 9781803234618 -- a2e6d2218c9cf64f4de6e0e4d53b40e4 -- Anna’s A.pdf",
+  "topic": "coding",
+  "chunks": 1151,
+  "importance": 0.7,
+  "links": []
+}

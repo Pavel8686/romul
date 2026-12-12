@@ -1,0 +1,13 @@
+{
+  "id": "block_meh_strahovaniya_v_sots_ekon_s_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: meh_strahovaniya_v_sots_ekon_sistemah",
+  "source": "meh_strahovaniya_v_sots_ekon_sistemah.pdf",
+  "topic": "finance",
+  "chunks": 278,
+  "importance": 0.7,
+  "links": []
+}

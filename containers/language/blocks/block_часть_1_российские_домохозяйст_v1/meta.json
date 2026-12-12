@@ -1,0 +1,13 @@
+{
+  "id": "block_часть_1_российские_домохозяйст_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Часть 1. Российские домохозяйства",
+  "source": "Часть 1. Российские домохозяйства.pdf",
+  "topic": "finance",
+  "chunks": 582,
+  "importance": 0.7,
+  "links": []
+}

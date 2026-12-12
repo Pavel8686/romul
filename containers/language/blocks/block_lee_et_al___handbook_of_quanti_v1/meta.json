@@ -1,0 +1,13 @@
+{
+  "id": "block_lee_et_al___handbook_of_quanti_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Lee_et_al_-_Handbook_of_Quantitative_Finance_and_Risk_Management_-_2010",
+  "source": "Lee_et_al_-_Handbook_of_Quantitative_Finance_and_Risk_Management_-_2010.pdf",
+  "topic": "finance",
+  "chunks": 9741,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_nacionalnaya_ekonomika_gradov_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: nacionalnaya_ekonomika_gradov",
+  "source": "nacionalnaya_ekonomika_gradov.pdf",
+  "topic": "finance",
+  "chunks": 618,
+  "importance": 0.7,
+  "links": []
+}

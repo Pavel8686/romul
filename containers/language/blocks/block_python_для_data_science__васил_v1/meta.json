@@ -1,0 +1,13 @@
+{
+  "id": "block_python_для_data_science__васил_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python для Data Science_ -- Васильев Ю_ -- 2023 -- Питер -- isbn13 9781718502208 -- 436c0af1328ef95c1a109311e3ae6fde -- Anna’s Archive",
+  "source": "Python для Data Science_ -- Васильев Ю_ -- 2023 -- Питер -- isbn13 9781718502208 -- 436c0af1328ef95c1a109311e3ae6fde -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 655,
+  "importance": 0.7,
+  "links": []
+}

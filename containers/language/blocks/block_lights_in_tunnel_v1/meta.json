@@ -1,0 +1,13 @@
+{
+  "id": "block_lights_in_tunnel_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: lights_in_tunnel",
+  "source": "lights_in_tunnel.pdf",
+  "topic": "finance",
+  "chunks": 541,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_data_structures_and_algorithms_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: Data Structures and Algorithms in Python",
+  "source": "Data Structures and Algorithms in Python.pdf",
+  "topic": "coding",
+  "chunks": 2295,
+  "importance": 0.7,
+  "links": []
+}

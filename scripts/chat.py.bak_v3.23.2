@@ -1,0 +1,782 @@
+"""
+chat.py
+Блок 13 + B3.5 + B5 + V3.20 — CLI-чат Romul.
+Контейнер interface. Версия Romul v3.20.
+
+Команды + свободный ввод → маршрутизация.
+Непонятное идёт в unknown.
+RAG-ответы через /ask.
+V3.20: история диалога (deque maxlen=6) + автосохранение сессии.
+"""
+
+import sys
+import json
+from pathlib import Path
+from collections import deque
+from datetime import datetime
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from core import Core
+from memory import Memory
+from links_manager import LinksManager
+from salience import Salience
+from consolidator import Consolidator
+from retrospection import Retrospection
+from unknown_memory import UnknownMemory
+from forced_learning import ForcedLearning
+from feedback import FeedbackLoop
+from rag import RAG
+from self_learning import SelfLearningLoop
+from scientific_discovery import ScientificDiscovery
+from knowledge_graph import KnowledgeGraph
+from self_reflection import SelfReflection
+from self_improvement_loop import SelfImprovementLoop
+from temporal_knowledge import TemporalKnowledge
+from events_db import EventsDB
+from inbox_watcher import InboxWatcher
+from knowledge_metrics import KnowledgeMetrics
+from confidence_scale import format_scale
+from adapter_trainer import AdapterTrainer
+from generate_bpe import generate as generate_bpe
+from llm_generate import generate as generate_llm
+from router import Router
+
+
+class RomulChat:
+    """CLI-чат с Romul."""
+
+    def __init__(self, root=None):
+        if root is None:
+            root = Path(__file__).resolve().parent.parent
+        self.root = Path(root)
+
+        self.core = Core(self.root)
+        self.core.load()
+
+        self.memory = Memory(self.root)
+        self.links = LinksManager(self.root)
+        self.links.load()
+
+        self.salience = Salience(halflife_seconds=300)
+        self.consolidator = Consolidator(self.root)
+
+        self.retrospection = Retrospection(self.root)
+        self.unknown = UnknownMemory(self.root)
+        self.forced = ForcedLearning(self.root)
+        self.feedback = FeedbackLoop(self.root)
+
+        # V3.20: история диалога (3 пары user+assistant = 6 реплик)
+        self.history = deque(maxlen=6)
+        self._last_collections = None  # V3.20: последняя успешная коллекция
+
+        self.rag = RAG(self.root, use_llm=False)
+        self.self_learning = SelfLearningLoop(self.root)
+        self.discovery = ScientificDiscovery(self.root)
+        self.graph = KnowledgeGraph(self.root)
+        self.reflection = SelfReflection(self.root)
+        self.improvement = SelfImprovementLoop(self.root)
+        self.temporal = TemporalKnowledge(self.root)
+        self.events = EventsDB(self.root)  # V3.21
+        self.inbox = InboxWatcher(self.root)
+        self.metrics = KnowledgeMetrics(self.root)
+        self.adapter_trainer = AdapterTrainer(self.root)
+        self._improvement_running = False
+        self._learning_running = False
+        self.router = Router(self.root)
+
+        self.running = True
+
+    # =========================================================
+    # Приветствие
+    # =========================================================
+
+    def welcome(self):
+        s = self.core.stats()
+        print("=" * 60)
+        print(f"  Romul v{s['version']} ({s['stage']})")
+        print(f"  Контейнеров: {s['containers']} | "
+              f"Блоков: {s['blocks']} | "
+              f"Связей: {s['links']}")
+        u = self.unknown.stats()
+        print(f"  Unknown: {u['pending']} pending, {u['resolved']} resolved")
+        print("=" * 60)
+        print("  /help — список команд")
+        print("  /quit — выход")
+        print("=" * 60)
+        print()
+
+    # =========================================================
+    # Основной цикл
+    # =========================================================
+
+    def run(self):
+        self.welcome()
+        try:
+            while self.running:
+                try:
+                    user_input = input("> ").strip()
+                except (EOFError, KeyboardInterrupt):
+                    print("\nВыход.")
+                    break
+
+                if not user_input:
+                    continue
+
+                if user_input.startswith("/"):
+                    self.handle_command(user_input)
+                else:
+                    self.handle_free_text(user_input)
+        finally:
+            # V3.20: автосохранение истории при любом выходе
+            self._save_history()
+
+    # =========================================================
+    # Команды
+    # =========================================================
+
+    def handle_command(self, line):
+        parts = line.split()
+        cmd = parts[0].lower()
+        args = parts[1:] if len(parts) > 1 else []
+
+        if cmd in ("/quit", "/exit"):
+            print("Romul засыпает. До встречи.")
+            self.running = False
+
+        elif cmd == "/help":
+            self.cmd_help()
+
+        elif cmd == "/version":
+            s = self.core.stats()
+            print(f"Romul v{s['version']} ({s['stage']})")
+
+        elif cmd == "/stats":
+            self.cmd_stats()
+
+        elif cmd == "/containers":
+            for c in self.core.list_containers():
+                n = len(self.core.list_blocks(c))
+                print(f"  {c}: {n} блоков")
+
+        elif cmd == "/blocks":
+            if not args:
+                print("Использование: /blocks <container>")
+                return
+            container = args[0]
+            blocks = self.core.list_blocks(container)
+            if not blocks:
+                print(f"Контейнер '{container}' не найден или пуст.")
+            else:
+                for b in blocks:
+                    print(f"  - {b}")
+
+        elif cmd == "/memory":
+            if args and args[0] == "add":
+                if len(args) < 2:
+                    print("Использование: /memory add <текст>")
+                    return
+                text = " ".join(args[1:])
+                self.memory.add(text, mem_type="working", source="chat")
+            elif args and args[0] == "search":
+                if len(args) < 2:
+                    print("Использование: /memory search <текст>")
+                    return
+                query = " ".join(args[1:])
+                results = self.memory.search(query)
+                if not results:
+                    print("Ничего не найдено.")
+                else:
+                    for r in results:
+                        print(f"  [{r['type']}] {r['content']}")
+            else:
+                self.cmd_memory_stats()
+
+        elif cmd == "/consolidate":
+            print("Запуск полного цикла консолидации...")
+            self.consolidator.full_cycle()
+
+        elif cmd == "/salience":
+            top = self.salience.top(10)
+            if not top:
+                print("Salience пуст. Используй boost.")
+            else:
+                for bid, val in top:
+                    print(f"  {bid}: {val}")
+
+        elif cmd == "/route":
+            if not args:
+                print("Использование: /route <тип>")
+                return
+            sig = args[0]
+            target = self.core.route(sig)
+            print(f"  '{sig}' → {target}")
+
+        elif cmd == "/generate":
+            if not args:
+                print("Использование: /generate <стартовый текст>")
+                return
+            self.cmd_generate(" ".join(args))
+
+        elif cmd == "/retrospect":
+            print("Запуск Retrospection...")
+            result = self.retrospection.analyze_all()
+            print(f"Разрешено: {result['resolved']} из {result['total']}")
+
+        elif cmd == "/generate-bpe":
+            if not args:
+                print("Использование: /generate-bpe <старт>")
+                return
+            prompt = " ".join(args)
+            print(f"  [BPE-модель, генерация...]")
+            text = generate_bpe(prompt, length=50, temperature=0.8)
+            print(f"  {text}")
+
+        elif cmd == "/generate-llm":
+            if not args:
+                print("Использование: /generate-llm <старт>")
+                return
+            prompt = " ".join(args)
+            print(f"  [LLM rugpt3small, генерация...]")
+            text = generate_llm(prompt, max_length=200, temperature=0.8)
+            print(f"  {text}")
+
+        elif cmd == "/unknown":
+            records = self.unknown.list_all()
+            if not records:
+                print("Unknown пуст.")
+            else:
+                for r in records:
+                    print(f"  [{r['status']}] {r['id']}: retries={r['retries']}, "
+                          f"force={r['force_attempts']}, '{r['content'][:50]}'")
+
+        elif cmd == "/force-learn":
+            print("Forced Learning (dry run)...")
+            self.forced.analyze_all(dry_run=True)
+
+        elif cmd == "/feedback":
+            if not args:
+                print("Использование: /feedback good | /feedback bad <комм> | "
+                      "/feedback fix <текст>")
+                return
+            sub = args[0].lower()
+            if sub == "good":
+                note = " ".join(args[1:]) if len(args) > 1 else ""
+                self.feedback.good(note=note)
+            elif sub == "bad":
+                note = " ".join(args[1:]) if len(args) > 1 else ""
+                self.feedback.bad(note=note)
+            elif sub == "fix":
+                if len(args) < 2:
+                    print("Использование: /feedback fix <текст>")
+                    return
+                correction = " ".join(args[1:])
+                self.feedback.fix(correction)
+            else:
+                print(f"Неизвестный тип: {sub}")
+
+        elif cmd == "/ask":
+            if not args:
+                print("Использование: /ask <вопрос>")
+                return
+            query = " ".join(args)
+            # Router определяет коллекции
+            route = self.router.classify(query)
+            print(f"  [Router: {route['category']} "
+                  f"(conf={route['confidence']}, {route['method']})]")
+            collections = route["collections"] or None
+            # V3.20: передаём историю в RAG
+            result = self.rag.answer(query, collections=collections, history=list(self.history))
+            self.rag.format_answer(result)
+            # V3.20: записываем в историю (только этот запрос — команда /ask)
+            self.history.append({"role": "user", "text": query})
+            # V3.20: запомнили успешную коллекцию для fallback
+            if route["collections"]:
+                self._last_collections = route["collections"]
+            answer_text = result.get("answer") or result.get("text") or ""
+            if answer_text:
+                self.history.append({"role": "assistant", "text": answer_text})
+
+        elif cmd == "/route-test":
+            if not args:
+                print("Использование: /route-test <текст>")
+                return
+            text = " ".join(args)
+            self.router.explain(text)
+
+        # === V3.20: история диалога ===
+        elif cmd == "/history":
+            self.cmd_history()
+
+        elif cmd == "/history-clear":
+            self.cmd_history_clear()
+
+        # === v3.9: Chat Integration ===
+
+        elif cmd == "/improve":
+            if not args:
+                print("Использование: /improve start [cycles] | /improve stop")
+                return
+            sub = args[0].lower()
+            if sub == "start":
+                cycles = int(args[1]) if len(args) > 1 else 1
+                print(f"Запуск Self-Improvement Loop ({cycles} циклов)...")
+                self.improvement.start(cycles=cycles, tasks_per_cycle=3)
+            elif sub == "stop":
+                self.improvement.stop()
+                print("Self-Improvement Loop остановлен.")
+            else:
+                print(f"Неизвестная подкоманда: {sub}")
+
+        elif cmd == "/learn":
+            if not args:
+                print("Использование: /learn start [difficulty] [n] | /learn stop")
+                return
+            sub = args[0].lower()
+            if sub == "start":
+                difficulty = args[1] if len(args) > 1 else "easy"
+                n = int(args[2]) if len(args) > 2 else 5
+                print(f"Запуск Self-Learning ({n} задач, {difficulty})...")
+                self.self_learning.start(difficulty=difficulty, max_iterations=n)
+            elif sub == "stop":
+                self.self_learning.stop()
+                print("Self-Learning остановлен.")
+            else:
+                print(f"Неизвестная подкоманда: {sub}")
+
+        elif cmd == "/discover":
+            if not args:
+                print("Использование: /discover <тема>")
+                return
+            topic = " ".join(args)
+            print(f"Scientific Discovery: {topic}")
+            self.discovery.discover(topic)
+
+        elif cmd == "/graph":
+            if not args:
+                print(f"Граф: {self.graph.stats()}")
+                return
+            sub = args[0].lower()
+            if sub == "path":
+                rest = " ".join(args[1:])
+                if " " in rest:
+                    known = ["ЦБ РФ", "Ключевая ставка", "Инфляция", "Рубль",
+                             "Нефть", "Доллар", "Евро", "ВВП", "RSI", "MACD",
+                             "Акции", "Облигации", "Вклады", "Инвестиции"]
+                    found = [k for k in known if k.lower() in rest.lower()]
+                    if len(found) >= 2:
+                        source, target = found[0], found[1]
+                        path = self.graph.find_path(source, target)
+                        if path:
+                            print(f"  Путь: {' → '.join(path)}")
+                        else:
+                            print(f"  Путь не найден: {source} → {target}")
+                    else:
+                        print(f"  Не найдены сущности в: {rest}")
+                else:
+                    print("Использование: /graph path <A> <B>")
+            elif sub == "neighbors" and len(args) >= 2:
+                neighbors = self.graph.get_neighbors(args[1])
+                print(f"  Входящие: {neighbors['incoming']}")
+                print(f"  Исходящие: {neighbors['outgoing']}")
+            else:
+                print(f"Граф: {self.graph.stats()}")
+
+        elif cmd == "/reflect":
+            if not args:
+                print("Использование: /reflect <вопрос>")
+                return
+            question = " ".join(args)
+            # V3.20: история в RAG
+            result = self.rag.answer(question, history=list(self.history))
+            reflection = self.reflection.reflect(
+                question=question,
+                answer=result["answer"],
+                confidence=result["confidence"],
+            )
+            print(f"  Quality: {reflection['quality_score']}")
+            print(f"  Уверенность: {reflection['confidence_score']}")
+            print(f"  Полнота: {reflection['completeness']['overall']}")
+            print(f"  Рекомендации: {reflection['improvements']}")
+
+        elif cmd == "/reflection":
+            if not args or args[0] == "stats":
+                print(f"  Статистика рефлексий: {self.reflection.stats()}")
+            else:
+                print("Использование: /reflection stats")
+
+        elif cmd == "/temporal":
+            if not args:
+                print("Использование: /temporal timeline <тема> | /temporal compare <тема> <d1> <d2>")
+                return
+            sub = args[0].lower()
+            if sub == "timeline" and len(args) >= 2:
+                topic = " ".join(args[1:])
+                timeline = self.temporal.timeline(topic)
+                print(f"  Таймлайн '{topic}':")
+                for t in timeline:
+                    marker = " [устарело]" if t.get("superseded") else ""
+                    print(f"    {t['date']}: {t['content'][:60]}{marker}")
+            elif sub == "compare" and len(args) >= 4:
+                topic, d1, d2 = args[1], args[2], args[3]
+                comp = self.temporal.compare(topic, d1, d2)
+                print(f"  Было: {comp['was']}")
+                print(f"  Стало: {comp['became']}")
+            else:
+                print(f"  Статистика: {self.temporal.stats()}")
+        # === V3.21: хронология событий ===
+        elif cmd == "/events":
+            if not args:
+                print("Использование:")
+                print("  /events list [N]           — последние N событий")
+                print("  /events explain <id>       — объяснить событие")
+                print("  /events stats              — статистика")
+                print("  /events summary <from> <to>— impact за период")
+                return
+            sub = args[0].lower()
+            if sub == "list":
+                n = int(args[1]) if len(args) > 1 else 10
+                events = self.events.get_events(limit=n)
+                if not events:
+                    print("  Событий нет. Используй /events add (TODO) или events_db.py.")
+                    return
+                for e in events:
+                    sign = "🟢" if e["impact"] > 0 else ("🔴" if e["impact"] < 0 else "⚪")
+                    print(f"  #{e['id']} {e['date']} [{e['event_type']:16s}] "
+                          f"{e['description'][:50]:50s} {sign}{e['impact']:+.2f}")
+            elif sub == "explain":
+                if len(args) < 2:
+                    print("Использование: /events explain <id>")
+                    return
+                print(f"  {self.events.explain(int(args[1]))}")
+            elif sub == "stats":
+                s = self.events.stats()
+                print(f"  events: {s['count']} | "
+                      f"min: {s['min_date']} | max: {s['max_date']} | "
+                      f"avg_impact: {s['avg_impact']:+.2f}")
+                if s["types"]:
+                    types_str = ", ".join(f"{t}={n}" for t, n in s["types"].items())
+                    print(f"  types: {types_str}")
+                print(f"  db: {s['db_path']}")
+            elif sub == "summary":
+                if len(args) < 3:
+                    print("Использование: /events summary <YYYY-MM-DD> <YYYY-MM-DD>")
+                    return
+                sm = self.events.impact_summary(args[1], args[2])
+                sign = "🟢" if sm["sum"] > 0 else ("🔴" if sm["sum"] < 0 else "⚪")
+                print(f"  {sm['date_from']} .. {sm['date_to']}: "
+                      f"impact {sign}{sm['sum']:+.2f} ({sm['count']} событий)")
+                for e in sm["events"]:
+                    print(f"    {e['date']} [{e['event_type']:16s}] {e['impact']:+.2f} — "
+                          f"{e['description'][:50]}")
+            else:
+                print(f"Неизвестная подкоманда: {sub}")
+
+        elif cmd == "/inbox":
+            if not args:
+                print("Использование:")
+                print("  /inbox scan             — сканировать inbox")
+                print("  /inbox scan --retrain   — сканировать + форс LoRA (V3.22)")
+                print("  /inbox stats            — статистика")
+                return
+            sub = args[0].lower()
+            if sub == "scan":
+                # V3.22: --retrain — форс-переобучение LoRA после scan
+                auto_retrain = "--retrain" in args
+                if auto_retrain:
+                    print("  [V3.22] scan + форс-переобучение LoRA (check_all force=True)")
+                self.inbox.scan(auto_learn=True)
+                if auto_retrain:
+                    print()
+                    print("--- V3.22: форс check_all ---")
+                    try:
+                        self.adapter_trainer.check_all(force=True)
+                    except Exception as e:
+                        print(f"  ⚠️ Ошибка check_all: {e}")
+            elif sub == "stats":
+                print(f"  Inbox: {self.inbox.stats()}")
+            else:
+                print(f"Неизвестная подкоманда: {sub}")
+
+        elif cmd == "/knowledge":
+            if not args or args[0] == "stats":
+                print(self.metrics.format_stats())
+            elif args[0] == "details" and len(args) > 1:
+                details = self.metrics.category_details(args[1])
+                print(json.dumps(details, ensure_ascii=False, indent=2))
+            else:
+                print("Использование: /knowledge stats | /knowledge details <категория>")
+
+        elif cmd == "/adapters":
+            if not args:
+                print(f"  Adapters: {self.adapter_trainer.stats()}")
+                return
+            sub = args[0].lower()
+            if sub == "train":
+                category = args[1] if len(args) > 1 and not args[1].startswith("--") else None
+                if category:
+                    self.adapter_trainer.train(category, force=True)
+                else:
+                    self.adapter_trainer.check_all(force=True)
+            elif sub == "check":
+                # V3.22: --dry-run — только проверка порогов, без обучения
+                dry_run = "--dry-run" in args
+                if dry_run:
+                    print("  [dry-run] проверка порогов без обучения:")
+                    for cat in ["finance", "coding"]:
+                        try:
+                            current = self.adapter_trainer.vstore.count(f"knowledge_{cat}")
+                        except Exception:
+                            current = 0
+                        last = self.adapter_trainer.state.get("trained", {}).get(cat, {}).get("count", 0)
+                        delta = current - last
+                        status = "🔄 переобучить" if delta >= 100 else "✓ пропустить"
+                        print(f"    LoRA {cat}: {last} → {current} (+{delta}), {status}")
+                else:
+                    self.adapter_trainer.check_all(force=False)
+            elif sub == "stats":
+                print(f"  Adapters: {self.adapter_trainer.stats()}")
+            else:
+                print("Использование:")
+                print("  /adapters train [cat]     — обучить (force=True)")
+                print("  /adapters check           — проверить и обучить при пороге")
+                print("  /adapters check --dry-run — только проверить, без обучения")
+                print("  /adapters stats           — статистика")
+
+    # =========================================================
+    # Свободный текст
+    # =========================================================
+
+    def handle_free_text(self, text):
+        """Обрабатывает свободный текст (естественное общение)."""
+        # 1. Похоже на команду без "/"?
+        known_commands = ["version", "help", "stats", "containers", "blocks",
+                          "memory", "consolidate", "salience", "route",
+                          "generate", "retrospect", "unknown", "force-learn",
+                          "feedback", "ask", "quit", "exit"]
+        first_word = text.split()[0].lower() if text.split() else ""
+
+        if first_word in known_commands:
+            self.unknown.add(text, source="chat",
+                             notes=[f"возможно, опечатка от /{first_word}"])
+            print(f"  [непонятно → unknown]")
+            print(f"  [возможно, ты имел в виду /{first_word}?]")
+            return
+
+        # 2. Маршрутизация
+        route = self.router.classify(text)
+        print(f"  [Router: {route['category']} (conf={route['confidence']})]")
+
+        # 3. RAG-ответ с историей
+        # 3. RAG-ответ с историей
+        if route["confidence"] > 0.3 or route["category"] != "unknown":
+            collections = route["collections"] or None
+            # V3.20: если Router не очень уверен и есть история — расширяем коллекцию прошлым ходом
+            if self.history and route["confidence"] < 0.8 and self._last_collections:
+                prev = set(self._last_collections)
+                cur = set(collections or [])
+                merged = prev | cur
+                collections = sorted(merged) if merged else None
+                print(f"  [V3.20: коллекция расширена историей → {collections}]")  # отладка
+
+            # V3.20: передаём историю
+            result = self.rag.answer(text, collections=collections, history=list(self.history))
+
+            # 4. Уверенность высокая — отвечаем и пишем в историю
+            if result["confidence"] > 0.3:
+                print()
+                print("=" * 60)
+                print(f"Romul: {result['answer']}")
+                print(f"  {format_scale(result['confidence'])}")
+                if result["citations"]:
+                    print(f"  [источники: {len(result['citations'])}]")
+                print("=" * 60)
+
+                # V3.20: запись в историю — только если ответ принят
+                self.history.append({"role": "user", "text": text})
+                answer_text = result.get("answer") or ""
+                if answer_text:
+                    self.history.append({"role": "assistant", "text": answer_text})
+                # V3.20: запомнили успешную коллекцию
+                if route["collections"]:
+                    self._last_collections = route["collections"]
+            else:
+                # 5. Низкая уверенность — уточняем
+                print(f"  Romul: Я не уверен. Уточни вопрос?")
+                print(f"  [уверенность: {result['confidence']}]")
+                self.unknown.add(text, source="chat_low_confidence")
+        else:
+            # 6. Совсем непонятно
+            print(f"  Romul: Я не понял. Попробуй переформулировать.")
+            self.unknown.add(text, source="chat_unknown")
+
+        # 7. Сохраняем в память
+        self.memory.add(text, mem_type="working", source="chat")
+
+    # =========================================================
+    # V3.20: история диалога
+    # =========================================================
+
+    def cmd_history(self):
+        """Показать историю текущей сессии."""
+        if not self.history:
+            print("  История пуста.")
+            return
+        print(f"  История ({len(self.history)} реплик):")
+        for i, h in enumerate(self.history, 1):
+            role = "👤" if h["role"] == "user" else "🤖"
+            text = h["text"][:80].replace("\n", " ")
+            print(f"    {i}. {role} {text}")
+
+    def cmd_history_clear(self):
+        """Очистить историю."""
+        self.history.clear()
+        print("  История очищена.")
+
+    def _save_history(self):
+        """Сохранить историю в data/chat_history/session_<ts>.json (всегда)."""
+        path = self.root / "data" / "chat_history"
+        try:
+            path.mkdir(parents=True, exist_ok=True)
+        except Exception as e:
+            print(f"  ⚠️ Не удалось создать {path}: {e}")
+            return
+        ts = datetime.now().strftime("%Y%m%d_%H%M%S")
+        file = path / f"session_{ts}.json"
+        payload = {
+            "session": ts,
+            "saved_at": datetime.now().isoformat(),
+            "history": list(self.history),  # может быть пустым — это ок
+            "repliki": len(self.history),
+        }
+        try:
+            with open(file, "w", encoding="utf-8") as f:
+                json.dump(payload, f, ensure_ascii=False, indent=2)
+            print(f"  💾 История сохранена: {file}")
+        except Exception as e:
+            print(f"  ⚠️ Ошибка сохранения истории: {e}")
+
+    # =========================================================
+    # Реализация команд
+    # =========================================================
+
+    def cmd_help(self):
+        print("""
+  /help                        — этот список
+  /version                     — версия Romul
+  /stats                       — сводка
+  /containers                  — список контейнеров
+  /blocks <container>          — блоки контейнера
+  /memory                      — статистика памяти
+  /memory add <текст>          — добавить в working
+  /memory search <текст>       — поиск
+  /consolidate                 — цикл консолидации
+  /salience                    — топ salience
+  /route <тип>                 — куда маршрутизируется сигнал
+  /generate <старт>            — сгенерировать текст (посимвольный, v0.7)
+  /generate-bpe <старт>        — сгенерировать текст (BPE, v1.8)
+  /retrospect                  — переосмыслить unknown
+  /unknown                     — показать unknown-записи
+  /force-learn                 — Forced Learning (тест)
+  /feedback good|bad|fix <т>   — обратная связь
+  /ask <вопрос>                — ответ с опорой на знания
+  /improve start|stop [n]      — Self-Improvement Loop
+  /learn start|stop [diff] [n] — Self-Learning
+  /discover <тема>             — Scientific Discovery
+  /graph [path|neighbors] ...  — Knowledge Graph
+  /reflect <вопрос>            — оценка ответа
+  /reflection stats            — статистика рефлексий
+  /temporal timeline|compare   — временная ось
+  /events list|explain|stats|summary — хронология событий (V3.21)
+  /inbox scan|stats            — обработка inbox (+ scan --retrain) (V3.22)
+  /knowledge stats|details     — метрики знаний
+  /route-test <текст>          — проверить Router
+  /generate-llm <старт>        — сгенерировать текст (rugpt3small)
+  /adapters train|check|stats  — LoRA-адаптеры (+ check --dry-run) (V3.22)
+  /history                     — история текущей сессии (V3.20)
+  /history-clear               — очистить историю (V3.20)
+  /quit                        — выход
+""")
+
+    def cmd_stats(self):
+        s = self.core.stats()
+        print(f"  Имя:          {s['name']}")
+        print(f"  Версия:       {s['version']}")
+        print(f"  Стадия:       {s['stage']}")
+        print(f"  Контейнеров:  {s['containers']}")
+        print(f"  Блоков:       {s['blocks']}")
+        print(f"  Связей:       {s['links']}")
+        print(f"  Capabilities: {s['capabilities']}")
+        print(f"  История:      {len(self.history)} реплик (V3.20)")
+
+    def cmd_memory_stats(self):
+        stats = self.memory.stats()
+        for t in ("working", "episodic", "semantic", "procedural"):
+            c = stats.get(t, {}).get("count", 0)
+            avg = stats.get(t, {}).get("avg_importance", 0.0)
+            print(f"  {t:12s}: {c} записей, avg importance = {avg}")
+        print(f"  archive:     {stats.get('archive', {}).get('count', 0)} записей")
+        print(f"  ВСЕГО:       {stats.get('total', 0)}")
+
+        u = self.unknown.stats()
+        print(f"  unknown:     {u['pending']} pending, {u['resolved']} resolved, "
+              f"{u['discard']} discard")
+
+    def cmd_generate(self, start_text):
+        """Генерация через LSTM (если есть чекпоинт)."""
+        try:
+            import torch
+            import torch.nn as nn
+
+            with open(self.root / "models" / "v0.7" / "vocab.json", "r", encoding="utf-8") as f:
+                vocab_data = json.load(f)
+            stoi = vocab_data["stoi"]
+            itos = {int(k): v for k, v in vocab_data["itos"].items()}
+            vocab_size = vocab_data["vocab_size"]
+
+            class RomulLM(nn.Module):
+                def __init__(self, vocab_size, embed_dim=32, hidden_size=64):
+                    super().__init__()
+                    self.embed = nn.Embedding(vocab_size, embed_dim)
+                    self.lstm = nn.LSTM(embed_dim, hidden_size, batch_first=True)
+                    self.fc = nn.Linear(hidden_size, vocab_size)
+
+                def forward(self, x):
+                    e = self.embed(x)
+                    out, _ = self.lstm(e)
+                    return self.fc(out[:, -1, :])
+
+            device = torch.device("cpu")
+            model = RomulLM(vocab_size).to(device)
+            model.load_state_dict(torch.load(
+                self.root / "models" / "v0.7" / "lm_best.pt",
+                map_location=device
+            ))
+            model.eval()
+
+            CONTEXT = 8
+            ids = [stoi.get(c, 0) for c in start_text][-CONTEXT:]
+            if len(ids) < CONTEXT:
+                ids = [stoi.get(" ", 0)] * (CONTEXT - len(ids)) + ids
+
+            result = list(ids)
+            with torch.no_grad():
+                for _ in range(40):
+                    x = torch.tensor([result[-CONTEXT:]], dtype=torch.long).to(device)
+                    logits = model(x)[0] / 0.8
+                    probs = torch.softmax(logits, dim=-1)
+                    next_id = torch.multinomial(probs, 1).item()
+                    result.append(next_id)
+
+            text = "".join(itos[i] for i in result)
+            print(f"  {text.replace(chr(10), ' ⏎ ')}")
+        except Exception as e:
+            print(f"  Ошибка генерации: {e}")
+
+
+# ============================================================
+# Точка входа
+# ============================================================
+if __name__ == "__main__":
+    chat = RomulChat()
+    chat.run()

@@ -1,0 +1,20 @@
+{
+  "links": [
+    {
+      "source": "block_lm_v1",
+      "target": "block_tokenizer_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-15",
+      "reason": "использует vocab.json и encode/decode из токенизатора"
+    },
+    {
+      "source": "block_lm_v1",
+      "target": "block_lstm_v1",
+      "type": "excitatory",
+      "weight": 0.7,
+      "last_used": "2026-10-15",
+      "reason": "использует LSTM-архитектуру для последовательностей"
+    }
+  ]
+}

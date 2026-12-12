@@ -1,0 +1,28 @@
+{
+  "links": [
+    {
+      "source": "block_self_reflection_v1",
+      "target": "block_vector_store_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-19",
+      "reason": "проверяет знания"
+    },
+    {
+      "source": "block_self_reflection_v1",
+      "target": "block_unknown_memory_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-19",
+      "reason": "добавляет ошибки"
+    },
+    {
+      "source": "block_self_reflection_v1",
+      "target": "block_rag_v1",
+      "type": "excitatory",
+      "weight": 0.85,
+      "last_used": "2026-10-19",
+      "reason": "анализирует RAG-ответы"
+    }
+  ]
+}

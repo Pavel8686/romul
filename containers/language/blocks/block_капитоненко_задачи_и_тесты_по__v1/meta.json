@@ -1,0 +1,13 @@
+{
+  "id": "block_капитоненко_задачи_и_тесты_по__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Капитоненко_Задачи и тесты по финансовой метематике_",
+  "source": "Капитоненко_Задачи и тесты по финансовой метематике_.pdf",
+  "topic": "finance",
+  "chunks": 567,
+  "importance": 0.7,
+  "links": []
+}

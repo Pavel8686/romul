@@ -1,0 +1,13 @@
+{
+  "id": "block_k_kosov1_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: k_Kosov1",
+  "source": "k_Kosov1.pdf",
+  "topic": "finance",
+  "chunks": 441,
+  "importance": 0.7,
+  "links": []
+}

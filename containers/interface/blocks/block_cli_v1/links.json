@@ -1,0 +1,36 @@
+{
+  "links": [
+    {
+      "source": "block_cli_v1",
+      "target": "block_core_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-15",
+      "reason": "читает карту через ядро"
+    },
+    {
+      "source": "block_cli_v1",
+      "target": "block_memory_v1",
+      "type": "excitatory",
+      "weight": 0.85,
+      "last_used": "2026-10-15",
+      "reason": "работает с памятью (add, search)"
+    },
+    {
+      "source": "block_cli_v1",
+      "target": "block_consolidator_v1",
+      "type": "excitatory",
+      "weight": 0.8,
+      "last_used": "2026-10-15",
+      "reason": "запускает цикл по команде /consolidate"
+    },
+    {
+      "source": "block_cli_v1",
+      "target": "block_generator_v1",
+      "type": "excitatory",
+      "weight": 0.8,
+      "last_used": "2026-10-15",
+      "reason": "вызывает генерацию текста по /generate"
+    }
+  ]
+}

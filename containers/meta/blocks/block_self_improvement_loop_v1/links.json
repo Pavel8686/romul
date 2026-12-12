@@ -1,0 +1,9 @@
+{
+  "links": [
+    {"source": "block_self_improvement_loop_v1", "target": "block_self_learning_v1", "type": "excitatory", "weight": 0.95, "last_used": "2026-10-19", "reason": "генерирует код"},
+    {"source": "block_self_improvement_loop_v1", "target": "block_consolidator_v1", "type": "excitatory", "weight": 0.9, "last_used": "2026-10-19", "reason": "консолидация"},
+    {"source": "block_self_improvement_loop_v1", "target": "block_self_reflection_v1", "type": "excitatory", "weight": 0.9, "last_used": "2026-10-19", "reason": "рефлексия"},
+    {"source": "block_self_improvement_loop_v1", "target": "block_scientific_discovery_v1", "type": "excitatory", "weight": 0.85, "last_used": "2026-10-19", "reason": "гипотезы"},
+    {"source": "block_self_improvement_loop_v1", "target": "block_knowledge_graph_v1", "type": "excitatory", "weight": 0.85, "last_used": "2026-10-19", "reason": "граф"}
+  ]
+}

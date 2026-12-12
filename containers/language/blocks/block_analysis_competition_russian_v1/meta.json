@@ -1,0 +1,13 @@
+{
+  "id": "block_analysis_competition_russian_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: analysis_competition_russian",
+  "source": "analysis_competition_russian.pdf",
+  "topic": "finance",
+  "chunks": 237,
+  "importance": 0.7,
+  "links": []
+}

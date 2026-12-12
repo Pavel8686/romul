@@ -1,0 +1,13 @@
+{
+  "id": "block_python_testing_with_pytest_sim_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: Python-Testing-with-pytest-Simple,-Rapid,-Effective,-and-Scalable,-2nd-Edition-by-Brian-Okken_bibis.ir",
+  "source": "Python-Testing-with-pytest-Simple,-Rapid,-Effective,-and-Scalable,-2nd-Edition-by-Brian-Okken_bibis.ir.pdf",
+  "topic": "coding",
+  "chunks": 641,
+  "importance": 0.7,
+  "links": []
+}

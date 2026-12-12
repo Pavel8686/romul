@@ -1,0 +1,13 @@
+{
+  "id": "block_quantum_entanglement_v7_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-11-13",
+  "version": "v1.1",
+  "description": "Знания из источника: quantum_entanglement_v7",
+  "source": "quantum_entanglement_v7.txt",
+  "topic": "general",
+  "chunks": 1,
+  "importance": 0.7,
+  "links": []
+}

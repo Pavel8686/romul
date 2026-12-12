@@ -1,0 +1,13 @@
+{
+  "id": "block_veo_208_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: veo_208",
+  "source": "veo_208.pdf",
+  "topic": "finance",
+  "chunks": 530,
+  "importance": 0.7,
+  "links": []
+}

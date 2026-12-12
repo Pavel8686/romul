@@ -1,0 +1,19 @@
+{
+  "id": "block_news_analysis_v1",
+  "type": "skill_block",
+  "container": "finance",
+  "created": "2026-10-18",
+  "version": "v2.2",
+  "description": "Sentiment-анализ новостей из ЦБ РФ, Коммерсанта, Интерфакса",
+  "source": "scripts/news_analysis.py",
+  "api": ["analyze_sentiment", "load_all_news", "get_sentiment_summary", "get_latest_news"],
+  "method": "dictionary_based",
+  "sources": ["cbr", "kommersant", "interfax"],
+  "positive_words": 20,
+  "negative_words": 20,
+  "notes": "Словарный подход. RSS Reuters заблокирован в РФ. Используем ЦБ РФ, Коммерсантъ, Интерфакс.",
+  "importance": 0.9,
+  "links": [
+    {"to": "block_market_data_v1", "reason": "связь новостей с котировками"}
+  ]
+}

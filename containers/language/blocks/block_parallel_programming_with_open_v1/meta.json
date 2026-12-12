@@ -1,0 +1,13 @@
+{
+  "id": "block_parallel_programming_with_open_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Parallel Programming with OpenACC -- Rob Farber -- 1, PT, 2016 -- Morgan Kaufmann_Elsevier -- isbn13 9780124103979 -- 4798a278f62814efc0b15c6258d71d30 -- Anna’s Archive",
+  "source": "Parallel Programming with OpenACC -- Rob Farber -- 1, PT, 2016 -- Morgan Kaufmann_Elsevier -- isbn13 9780124103979 -- 4798a278f62814efc0b15c6258d71d30 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 861,
+  "importance": 0.7,
+  "links": []
+}

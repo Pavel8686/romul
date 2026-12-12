@@ -1,0 +1,13 @@
+{
+  "id": "block_energeticheskie_voyni_2_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: energeticheskie_voyni_2",
+  "source": "energeticheskie_voyni_2.pdf",
+  "topic": "finance",
+  "chunks": 3166,
+  "importance": 0.7,
+  "links": []
+}

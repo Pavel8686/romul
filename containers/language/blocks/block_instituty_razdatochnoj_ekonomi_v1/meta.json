@@ -1,0 +1,13 @@
+{
+  "id": "block_instituty_razdatochnoj_ekonomi_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: instituty_razdatochnoj_ekonomiki_rossii",
+  "source": "instituty_razdatochnoj_ekonomiki_rossii.pdf",
+  "topic": "finance",
+  "chunks": 181,
+  "importance": 0.7,
+  "links": []
+}

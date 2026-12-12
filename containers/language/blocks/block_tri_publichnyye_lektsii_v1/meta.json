@@ -1,0 +1,13 @@
+{
+  "id": "block_tri_publichnyye_lektsii_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: tri_publichnyye_lektsii",
+  "source": "tri_publichnyye_lektsii.pdf",
+  "topic": "finance",
+  "chunks": 473,
+  "importance": 0.7,
+  "links": []
+}

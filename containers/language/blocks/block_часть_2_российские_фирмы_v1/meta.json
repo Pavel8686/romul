@@ -1,0 +1,13 @@
+{
+  "id": "block_часть_2_российские_фирмы_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Часть 2. Российские фирмы",
+  "source": "Часть 2. Российские фирмы.pdf",
+  "topic": "finance",
+  "chunks": 492,
+  "importance": 0.7,
+  "links": []
+}

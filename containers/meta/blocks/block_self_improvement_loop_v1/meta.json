@@ -1,0 +1,27 @@
+{
+  "id": "block_self_improvement_loop_v1",
+  "type": "skill_block",
+  "container": "meta",
+  "created": "2026-10-19",
+  "version": "v3.8",
+  "description": "Полный цикл улучшения: self-learning + consolidation + reflection + discovery + graph",
+  "source": "scripts/self_improvement_loop.py",
+  "api": ["start", "stop"],
+  "components": [
+    "SelfLearningLoop",
+    "Consolidator",
+    "SelfReflection",
+    "ScientificDiscovery",
+    "KnowledgeGraph"
+  ],
+  "cycles_tested": 2,
+  "success_rate": 1.0,
+  "importance": 1.0,
+  "links": [
+    {"to": "block_self_learning_v1", "reason": "генерирует код"},
+    {"to": "block_consolidator_v1", "reason": "консолидация"},
+    {"to": "block_self_reflection_v1", "reason": "рефлексия"},
+    {"to": "block_scientific_discovery_v1", "reason": "гипотезы"},
+    {"to": "block_knowledge_graph_v1", "reason": "граф"}
+  ]
+}

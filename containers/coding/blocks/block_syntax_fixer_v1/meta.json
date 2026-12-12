@@ -1,0 +1,16 @@
+{
+  "id": "block_syntax_fixer_v1",
+  "type": "skill_block",
+  "container": "coding",
+  "created": "2026-10-20",
+  "version": "v3.16.1",
+  "description": "Точное исправление синтаксических ошибок (скобки, кавычки)",
+  "source": "scripts/syntax_fixer.py",
+  "api": ["fix", "_fix_brackets", "_fix_quotes"],
+  "fixes": ["unclosed_brackets", "extra_brackets", "unterminated_string"],
+  "success_rate": 1.0,
+  "importance": 0.95,
+  "links": [
+    {"to": "block_code_fixer_v1", "reason": "используется CodeFixer"}
+  ]
+}

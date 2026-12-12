@@ -1,0 +1,13 @@
+{
+  "id": "block_богарт_э_экономическая_история_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Богарт Э. Экономическая история Соединенных Штатов",
+  "source": "Богарт Э. Экономическая история Соединенных Штатов.pdf",
+  "topic": "finance",
+  "chunks": 1308,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_proizvodstvo_tovarov_posredstv_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: proizvodstvo_tovarov_posredstvom_tovarov",
+  "source": "proizvodstvo_tovarov_posredstvom_tovarov.pdf",
+  "topic": "finance",
+  "chunks": 328,
+  "importance": 0.7,
+  "links": []
+}

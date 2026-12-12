@@ -1,0 +1,9 @@
+numpy
+matplotlib
+scikit-learn
+torch
+torchvision
+torchaudio
+pyyaml
+pandas
+tqdm

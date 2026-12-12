@@ -1,0 +1,28 @@
+{
+  "links": [
+    {
+      "source": "block_auto_learning_v1",
+      "target": "block_consolidator_v1",
+      "type": "excitatory",
+      "weight": 0.95,
+      "last_used": "2026-10-18",
+      "reason": "запускает консолидацию по триггерам"
+    },
+    {
+      "source": "block_auto_learning_v1",
+      "target": "block_retrospection_v1",
+      "type": "excitatory",
+      "weight": 0.95,
+      "last_used": "2026-10-18",
+      "reason": "запускает Retrospection в каскаде"
+    },
+    {
+      "source": "block_auto_learning_v1",
+      "target": "block_unknown_memory_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-18",
+      "reason": "управляет уровнями unknown"
+    }
+  ]
+}

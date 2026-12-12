@@ -1,0 +1,13 @@
+{
+  "id": "block_stem_problems_with_mathcad_and_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: STEM Problems with Mathcad and Python -- Alan Stevens, Anton Tikhonov, Valery Ochkov, Valery F_ -- 1, 2022 -- CRC Press_Chapman & Hall -- isbn13 9781000735987 -- 3e5038ef855c505d8b49dc43ef8e5ffb -- Anna’s Archive",
+  "source": "STEM Problems with Mathcad and Python -- Alan Stevens, Anton Tikhonov, Valery Ochkov, Valery F_ -- 1, 2022 -- CRC Press_Chapman & Hall -- isbn13 9781000735987 -- 3e5038ef855c505d8b49dc43ef8e5ffb -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 920,
+  "importance": 0.7,
+  "links": []
+}

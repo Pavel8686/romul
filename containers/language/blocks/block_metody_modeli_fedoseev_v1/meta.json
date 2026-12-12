@@ -1,0 +1,13 @@
+{
+  "id": "block_metody_modeli_fedoseev_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: metody_modeli_fedoseev",
+  "source": "metody_modeli_fedoseev.pdf",
+  "topic": "finance",
+  "chunks": 844,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_shestakova_e_v_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: shestakova_e_v",
+  "source": "shestakova_e_v.pdf",
+  "topic": "finance",
+  "chunks": 502,
+  "importance": 0.7,
+  "links": []
+}

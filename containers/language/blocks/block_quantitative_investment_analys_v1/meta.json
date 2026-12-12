@@ -1,0 +1,13 @@
+{
+  "id": "block_quantitative_investment_analys_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Quantitative_Investment_Analysis_4th_Edition_CFA_Institute",
+  "source": "Quantitative_Investment_Analysis_4th_Edition_CFA_Institute.pdf",
+  "topic": "finance",
+  "chunks": 3340,
+  "importance": 0.7,
+  "links": []
+}

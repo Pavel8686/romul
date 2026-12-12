@@ -1,0 +1,13 @@
+{
+  "id": "block_foreign_exchange_and_money_mar_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Foreign Exchange and Money Market Transactions - UBS AG",
+  "source": "Foreign Exchange and Money Market Transactions - UBS AG.pdf",
+  "topic": "finance",
+  "chunks": 243,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_основы_python_для_data_science_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Основы Python для Data Science -- Кеннеди Берман -- bdd62c4710b0b2b14e905d2d83e604be -- Anna’s Archive",
+  "source": "Основы Python для Data Science -- Кеннеди Берман -- bdd62c4710b0b2b14e905d2d83e604be -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 458,
+  "importance": 0.7,
+  "links": []
+}

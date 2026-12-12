@@ -1,0 +1,13 @@
+{
+  "id": "block_economic_theory_3_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: economic_theory_3",
+  "source": "economic_theory_3.pdf",
+  "topic": "finance",
+  "chunks": 2483,
+  "importance": 0.7,
+  "links": []
+}

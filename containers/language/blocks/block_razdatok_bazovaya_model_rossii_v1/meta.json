@@ -1,0 +1,13 @@
+{
+  "id": "block_razdatok_bazovaya_model_rossii_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: razdatok_bazovaya_model_rossii_v_novoj",
+  "source": "razdatok_bazovaya_model_rossii_v_novoj.pdf",
+  "topic": "finance",
+  "chunks": 1091,
+  "importance": 0.7,
+  "links": []
+}

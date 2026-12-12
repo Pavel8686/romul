@@ -1,0 +1,13 @@
+{
+  "id": "block_teoriya_ekonomicheskogo_analiz_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: teoriya_ekonomicheskogo_analiza",
+  "source": "teoriya_ekonomicheskogo_analiza.pdf",
+  "topic": "finance",
+  "chunks": 1418,
+  "importance": 0.7,
+  "links": []
+}

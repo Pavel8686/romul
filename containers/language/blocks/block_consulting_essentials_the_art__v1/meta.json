@@ -1,0 +1,13 @@
+{
+  "id": "block_consulting_essentials_the_art__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-11-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Consulting_Essentials_The_Art_and_Science_of_People_Facts_and_Frameworks_by_Jeff_Kavanaugh_z-lib_org_epub",
+  "source": "Consulting_Essentials_The_Art_and_Science_of_People_Facts_and_Frameworks_by_Jeff_Kavanaugh_z-lib_org_epub.pdf",
+  "topic": "finance",
+  "chunks": 740,
+  "importance": 0.7,
+  "links": []
+}

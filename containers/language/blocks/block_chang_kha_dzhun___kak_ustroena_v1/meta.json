@@ -1,0 +1,13 @@
+{
+  "id": "block_chang_kha_dzhun___kak_ustroena_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-11-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Chang_Kha-Dzhun_-_Kak_ustroena_ekonomika_w",
+  "source": "Chang_Kha-Dzhun_-_Kak_ustroena_ekonomika_w.pdf",
+  "topic": "finance",
+  "chunks": 1081,
+  "importance": 0.7,
+  "links": []
+}

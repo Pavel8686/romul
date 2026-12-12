@@ -1,0 +1,13 @@
+{
+  "id": "block_machine_learning_for_opencv__i_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Machine Learning for OpenCV_ Intelligent image processing -- Beyeler, Michael -- Jul 14, 2017 -- Packt Publishing Limited -- isbn13 9781783980284 -- 772a2042bb07a99eb5da5a5328f8ee1f -- Anna’s Archive",
+  "source": "Machine Learning for OpenCV_ Intelligent image processing -- Beyeler, Michael -- Jul 14, 2017 -- Packt Publishing Limited -- isbn13 9781783980284 -- 772a2042bb07a99eb5da5a5328f8ee1f -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 811,
+  "importance": 0.7,
+  "links": []
+}

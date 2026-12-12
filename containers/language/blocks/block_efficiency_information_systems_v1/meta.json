@@ -1,0 +1,13 @@
+{
+  "id": "block_efficiency_information_systems_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: efficiency_information_systems",
+  "source": "efficiency_information_systems.pdf",
+  "topic": "finance",
+  "chunks": 134,
+  "importance": 0.7,
+  "links": []
+}

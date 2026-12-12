@@ -1,0 +1,727 @@
+📋 ПРОМТ ДЛЯ ПРОДОЛЖЕНИЯ РАБОТЫ НАД ROMUL (v4.19 → v4.20)
+Скопируйте этот промт целиком в новый диалог. В нём — всё, что было сделано, и всё, что нужно сделать.
+
+КОНТЕКСТ: Что такое Romul
+Romul — самообучающаяся ИИ-система на Python (G:\Romul), проект эволюционирует с v0.0 (2026-10-13) до v4.19 (сейчас 2026-11-11). Ведётся «Журнал эволюции Romul» (romul_journal.md) — все изменения фиксируются там.
+
+Стек:
+
+Python 3.14, venv: G:\Romul\romul-env\Scripts\python.exe
+
+ChromaDB 1.5.9 (векторная БД, теперь 768-dim — e5-base)
+
+Embedder: intfloat/multilingual-e5-base (768 dim, локально G:/Romul/models/e5-base)
+
+Ollama: qwen2.5-coder:32b (19 GB, 4-бит, CPU, ~8 tok/s) — для /ask --llm, /generate-instruct, генерации кода
+
+Ollama: deepseek-r1:14b (9 GB) — reasoning, для верификатора
+
+Tesseract 5.4.0 + pytesseract + pdf2image + Poppler — OCR
+
+pypdf, gradio, pymorphy3, pytest
+
+Железо:
+
+CPU: Intel i5-14400 (6P+4E, 10 ядер)
+
+RAM: 32 GB DDR4-3600
+
+GPU: нет (рассматривается RTX 5060 Ti 16GB)
+
+SSD NVMe: G:\ (2 TB, Romul)
+
+SSD SATA: C:\ (Windows)
+
+HDD SATA: D:\ (архивы, Ollama models были перенесены на G:\ollama_models)
+
+Структура:
+
+G:\Romul\scripts\ — все скрипты
+
+G:\Romul\data\vector_db\ — e5-base, 768 dim (активная)
+
+G:\Romul\data\vector_db_384_backup\ — старая MiniLM, 384 dim (бэкап)
+
+G:\Romul\models\e5-base\ — локальная модель e5-base
+
+G:\Romul\data\replay_buffer.jsonl — 18 записей
+
+G:\Romul\data\temp_adapters\ — временные адаптеры (пусто после /sleep)
+
+G:\Romul\data\sleep_reports\ — 2 отчёта
+
+G:\Romul\data\knowledge_tree\ — ещё нет, будем создавать
+
+G:\Romul\romul-env\ — venv
+
+ЧТО СДЕЛАНО (краткая хронология V4.17 → V4.19)
+V4.17 — Generator-Verifier (12/12 задач)
+scripts/generator_verifier.py — Генератор + Верификатор + Оркестратор
+
+scripts/active_rag.py — итеративный RAG: _plan (Router), _split_query, _assess, _compose
+
+scripts/test_generator.py — 21 шаблон pytest (add, is_even, is_palindrome, binary_search, bubble_sort, factorial, fib, is_prime, max_of_two, Stack, CSVParser, validate_email, merge_sort, Queue, csv_sum, is_valid_email, count_words, sieve_of_eratosthenes, reverse_string, count_vowels)
+
+scripts/sandbox.py — безопасный запуск кода (subprocess + timeout + SAFE_BUILTINS)
+
+Результат: 8/8 учебных + 4/4 реальных задач → verified + pytest (12/12)
+
+V4.18 — Ядро + Консолидатор + Критик + World Model
+scripts/replay_buffer.py — 1000 примеров, sample по категории, stats (сейчас 18 записей coding)
+
+scripts/critic.py — novelty (0.6min_d + 0.4avg_d), пороги 0.35/0.25 (для MiniLM)
+
+scripts/world_model.py — 5 finance + 5 coding правил (rule-based), predict(), add_rule()
+
+scripts/temp_adapter.py — временный адаптер (few-shot + replay)
+
+scripts/consolidator_v2.py — «сон»: temp → replay → отчёт
+
+scripts/meta_critic.py — assess(chunk_a, chunk_b) → {score, action: explore/reject}
+
+scripts/generator_verifier.py — few-shot из replay, temp adapter, critic в начале
+
+scripts/chat.py — /sleep (консолидация), sys.path fix (двойной insert)
+
+Проверено: /sleep работает (temp=0, replay=18, 2 отчёта), Critic на MiniLM: «сложение» 0.198 answer, «телепортация» 0.254 cautious, «варка кофе» 0.404 learn
+
+V4.19 — Переход на e5-base (768 dim)
+Экспорт старой ChromaDB → data/vector_db_export.jsonl (1 134 373 чанка, 1.6 GB)
+
+Скачана e5-base в G:/Romul/models/e5-base (2.27 GB, через hf-mirror.com)
+
+Патч embedder.py: _is_e5 флаг, embed() → query:, embed_batch() → passage:
+
+Патч vector_store.py: search() → embedder.embed() (query:), model_key="large" по умолчанию
+
+Переиндексация e5-base: 1 134 373 чанков за ~54 часа (batch_size=128, resume через RESUME_SKIP)
+
+Папки: vector_db → vector_db_384_backup, vector_db_e5 → vector_db
+
+config.yaml: model: large, batch_size: 128
+
+Проверка: model_name: G:/Romul/models/e5-base, is_e5: True, dim: 768
+
+⚠️ ТЕКУЩАЯ ПРОБЛЕМА: Critic на e5-base «сломался»
+Замер _test_critic_e5.py (e5-base):
+
+text
+0.099  answer    Напиши функцию сложения двух чисел
+0.152  answer    Напиши функцию для варки кофе на Марсе
+0.140  answer    Напиши функцию для квантовой телепортации
+0.124  answer    Напиши функцию для чтения CSV
+0.145  answer    Напиши функцию для управления дроном
+0.148  answer    Напиши функцию для проверки чётности
+0.124  answer    Напиши функцию для сортировки слиянием
+Было на MiniLM:
+
+text
+0.198  answer    сложение
+0.404  learn     варка кофе
+0.254  cautious  телепортация
+Почему: e5-base сжимает cosine distance — все значения в узком диапазоне 0.099–0.152. Пороги 0.35/0.25 — в 3 раза выше любого значения. Critic всегда говорит answer.
+
+Это не баг e5-base — это разная калибровка. Исследования (HuggingFace, русскоязычные тесты) подтверждают: e5 более анизотропен, абсолютные пороги несопоставимы с MiniLM.
+
+🎯 РЕШЕНИЕ: Вариант 3 (гибрид Knowledge Tree + Эволюция)
+Разница:
+
+Knowledge Tree — структура памяти (узлы, родители, потомки, fossil record)
+
+Эволюция — процесс исследования (мутация → оценка → отбор → миграция)
+
+Гибрид — эволюционирующее дерево гипотез, где pytest = «естественный отбор» для coding, World Model = для finance
+
+Ключевые решения:
+
+Pytest для Knowledge Tree — ОБЯЗАТЕЛЕН (единственный объективный критерий для coding)
+
+Critic для coding — ОТКЛЮЧИТЬ (pytest сильнее)
+
+Для finance — Critic с калибровкой (пороги 0.13/0.10) + World Model (rule-based)
+
+Meta-Critic — для отбора «перспективных» комбинаций (порог explore снизить до 0.05–0.10 для e5-base)
+
+Fossil record — failed-гипотезы не удалять, retry при новых verified
+
+📋 ПЛАН V4.20: 6 шагов, ~9–13 часов (без GPU)
+Шаг 1 (1–2 часа). scripts/evolution_engine.py — эволюционный движок
+Класс EvolutionEngine:
+
+mutate(hypothesis, feedback, category) — Qwen переписывает гипотезу с учётом feedback (pytest ошибки / World Model противоречия)
+
+crossover(h1, h2, category) — Qwen комбинирует две гипотезы в новую (промт: «объедини идеи A и B в одну»)
+
+select(population, fitness_fn, top_n=5) — отбор топ-N по fitness
+
+fitness_coding(hypothesis) — pytest через TestGenerator + sandbox → 1.0 если passed, 0.0 если failed, 0.5 если тесты не сгенерированы
+
+fitness_finance(hypothesis) — WorldModel.predict() (consistency 0.6) + MetaCritic.assess() (novelty 0.4) → float 0..1
+
+Шаг 2 (2–3 часа). Модификация scripts/knowledge_tree.py
+Структура узла (расширенная):
+
+python
+{
+    "id": "verified_XXX" | "failed_XXX",
+    "parent": "node_id" | None,
+    "generation": int,
+    "fitness": float,
+    "lineage": ["chunk_a_id", "chunk_b_id"],
+    "hypothesis": str,
+    "status": "verified" | "failed",
+    "fossil_reason": str,
+    "meta_score": float,
+    "ts": float,
+}
+Метод evolve_branch(category, generations=2, population_size=5):
+
+Начальная популяция: 5 гипотез (каждая из 2 случайных чанков + Qwen)
+
+Оценка: fitness для каждой (pytest для coding, WorldModel для finance)
+
+Отбор: топ-2 → в verified/, остальные → в failed/ (fossil)
+
+Мутация: топ-2 → 2 потомка (mutate с feedback)
+
+Кроссовер: топ-2 → 1 гибрид (crossover)
+
+Новое поколение: 2 родителя + 2 мутации + 1 кроссовер = 5
+
+Повторить для generations
+
+Записать в data/knowledge_tree/{category}.json + ChromaDB (только verified)
+
+Шаг 3 (1–2 часа). Интеграция meta_critic как давления отбора
+В evolve_branch: перед мутацией — meta_critic.assess(chunk_a, chunk_b).
+
+Если reject — гипотеза штрафуется (fitness × 0.5) или отбрасывается на раннем этапе.
+
+Порог для e5-base: explore при 0.05 < score < 0.95 (сейчас 0.3 < score < 0.9 — всё reject на e5).
+
+Шаг 4 (1 час). Отключить Critic для coding, оставить для finance
+Патч scripts/critic.py:
+
+python
+def judge(self, question, category="general"):
+    if category == "coding":
+        return {"novelty": 0.0, "action": "answer",
+                "reason": "coding — pytest проверит"}
+    nov = self.novelty(question, category)
+    if nov > 0.13:   # было 0.35
+        return {"novelty": nov, "action": "learn", ...}
+    if nov > 0.10:   # было 0.25
+        return {"novelty": nov, "action": "answer_cautious", ...}
+    return {"novelty": nov, "action": "answer", ...}
+Проверка на finance — замерить novelty на 5 finance-запросах (знакомое vs абсурд), подобрать пороги (вероятно, 0.13/0.10 — но проверить).
+
+Шаг 5 (2–3 часа). Запуск эволюции
+Команды:
+
+/tree evolve coding 3 — 3 поколения на coding, fitness = pytest
+
+/tree evolve finance 2 — 2 поколения на finance, fitness = WorldModel + meta-critic
+
+/tree status coding — сколько verified/failed
+
+/tree retry-failed coding — retry failed с новыми знаниями
+
+Ожидание: 3 поколения × 5 гипотез = 15 coding-гипотез. Из них ~5–7 verified (pytest passed), ~8–10 failed (fossil).
+
+Шаг 6 (опционально, когда будет GPU). BGE-M3
+Скачать BGE-M3 (~2 GB, hf-mirror.com)
+
+Переиндексировать за 1–2 часа на GPU (вместо 46 часов на CPU)
+
+Critic и meta-critic заработают без костылей (диапазон novelty шире)
+
+Но эволюция не блокируется: pytest для coding работает уже сейчас, World Model для finance — rule-based
+
+🔧 ВАЖНЫЕ УРОКИ (не повторять ошибки)
+PowerShell ломает кавычки в python -c "..." — всегда создавать .py-файл.
+
+py_compile не проверяет имена — после патча делать smoke-тест.
+
+ChromaDB 1.x на Windows — один PersistentClient на папку (singleton в chat.py).
+
+sys.path в chat.py — двойной insert (parent.parent + parent) — не убирать, иначе from core import Core сломается.
+
+/sleep в chat.py — вставлять после /quit как elif (не перед if).
+
+local_files_only=True в embedder.py — модель должна быть в G:/Romul/models/e5-base (не в HF-кэше).
+
+HF_ENDPOINT="https://hf-mirror.com" — для скачивания моделей из России.
+
+batch_size=32 — мал для 768-dim. 128 — оптимум.
+
+col.add в ChromaDB — медленный (HNSW). hnsw:M=4, construction_ef=10 — ускоряет в 3–5 раз (ценой точности).
+
+e5-base сжимает novelty до 0.099–0.152 — пороги должны быть ниже (0.13/0.10).
+
+pytest — единственный объективный критерий для coding. Critic не нужен для coding.
+
+📊 ТЕКУЩИЕ МЕТРИКИ
+text
+vector_db: e5-base, 768 dim
+  knowledge_coding: 654 052
+  knowledge_finance: 475 047
+  knowledge_general: 5 273
+  knowledge_medicine: 1
+  _total: 1 134 373
+
+Generator-Verifier: 12/12 задач (8 учебных + 4 реальных)
+Replay Buffer: 18 записей (coding)
+Temp Adapters: 0 (после /sleep)
+Sleep Reports: 2
+Critic (MiniLM): 0.198 / 0.254 / 0.404 — работал
+Critic (e5-base): 0.099 / 0.140 / 0.152 — сломался (нужна калибровка)
+🚀 ПРОДОЛЖЕНИЕ (прямо сейчас)
+Активировать venv:
+
+powershell
+cd G:\Romul
+.\romul-env\Scripts\Activate.ps1
+(Если PowerShell блокирует: Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser)
+
+Проверить статус:
+
+powershell
+.\romul-env\Scripts\python.exe -X utf8 -c "import chromadb; c=chromadb.PersistentClient(path='data/vector_db'); print([(col.name, col.count()) for col in c.list_collections()])"
+Ожидание: [('knowledge_coding', 654052), ...]
+
+Начать Шаг 1 — создать scripts/evolution_engine.py (код будет в новом диалоге).
+
+Пришлите в новый диалог:
+
+Этот промт целиком
+
+Подтверждение, что vector_db — e5-base (768 dim)
+
+Готовность начать Шаг 1
+
+📐 ДЕТАЛЬНЫЙ ПЛАН V4.20 (6 шагов)
+Шаг 1. scripts/evolution_engine.py — эволюционный движок (1–2 часа)
+1.1. Структура
+python
+"""Evolution Engine — эволюционный движок Romul.
+
+Мутация, кроссовер, отбор для Knowledge Tree.
+Fitness: pytest (coding) / WorldModel (finance).
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent.parent))
+
+import random
+from scripts.llm_instruct import generate as qwen_generate
+from scripts.test_generator import TestGenerator
+from scripts.sandbox import run as sandbox_run
+from scripts.world_model import WorldModel
+from scripts.meta_critic import MetaCritic
+
+
+class EvolutionEngine:
+    def __init__(self, category="coding"):
+        self.category = category
+        self.test_gen = TestGenerator() if category == "coding" else None
+        self.wm = WorldModel() if category == "finance" else None
+        self.mc = MetaCritic() if category == "finance" else None
+
+    # === Операторы эволюции ===
+    def mutate(self, hypothesis, feedback="", category=None):
+        """Qwen переписывает гипотезу с учётом feedback."""
+        category = category or self.category
+        prompt = (
+            f"Гипотеза: {hypothesis}\n\n"
+            f"Замечание: {feedback}\n\n"
+            "Перепиши гипотезу, исправив замечание. "
+            "Сохрани связь с исходными фрагментами.\n"
+            "Только гипотеза, без объяснений:"
+        )
+        return qwen_generate(prompt, max_tokens=400, temperature=0.7).strip()
+
+    def crossover(self, h1, h2, category=None):
+        """Qwen комбинирует две гипотезы в новую."""
+        category = category or self.category
+        prompt = (
+            f"Гипотеза A: {h1[:500]}\n\n"
+            f"Гипотеза B: {h2[:500]}\n\n"
+            "Объедини идеи A и B в одну новую гипотезу. "
+            "Только гипотеза, без объяснений:"
+        )
+        return qwen_generate(prompt, max_tokens=400, temperature=0.7).strip()
+
+    # === Fitness ===
+    def fitness_coding(self, hypothesis):
+        """pytest через TestGenerator + sandbox."""
+        # Извлечь код (```python ... ``` или def/class)
+        import re
+        code = hypothesis
+        m = re.search(r"```(?:python)?\s*(.*?)```", hypothesis, re.DOTALL)
+        if m:
+            code = m.group(1).strip()
+        if "def " not in code and "class " not in code:
+            return 0.3  # не код — низкий fitness
+        try:
+            test_code = self.test_gen.generate(code, "")
+            if not test_code or "def test_" not in test_code:
+                return 0.5  # тесты не сгенерированы
+            combined = code + "\n\n" + test_code
+            result = sandbox_run(combined, timeout=15)
+            return 1.0 if result.get("ok") else 0.0
+        except Exception:
+            return 0.5
+
+    def fitness_finance(self, hypothesis, chunks=None):
+        """WorldModel consistency (0.6) + MetaCritic novelty (0.4)."""
+        if not chunks:
+            return 0.5
+        # Consistency
+        pred = self.wm.predict(hypothesis, "finance")
+        consistency = 1.0 if pred["consistent"] else 0.0
+        # Novelty через meta_critic (перспективность)
+        score = 0.0
+        try:
+            assess = self.mc.assess(chunks[0], chunks[1]) if len(chunks) >= 2 else {"score": 0.5}
+            score = assess.get("score", 0.5)
+        except Exception:
+            pass
+        return 0.6 * consistency + 0.4 * score
+
+    # === Отбор ===
+    def select(self, population, top_n=2):
+        """Топ-N по fitness."""
+        return sorted(population, key=lambda x: x.get("fitness", 0), reverse=True)[:top_n]
+1.2. Проверка (без Qwen)
+powershell
+cd G:\Romul
+.\romul-env\Scripts\python.exe -X utf8 -c "
+import sys; sys.path.insert(0, 'G:/Romul/scripts')
+from evolution_engine import EvolutionEngine
+e = EvolutionEngine('coding')
+print('fitness_coding (валидный):', e.fitness_coding('def add(a,b): return a+b'))
+print('fitness_coding (не код):', e.fitness_coding('Это гипотеза про экономику'))
+"
+Ожидание: 1.0 (если pytest passed) и 0.3 (не код).
+
+1.3. Критерий успеха
+EvolutionEngine('coding').fitness_coding("def add(a,b): return a+b") == 1.0
+
+EvolutionEngine('coding').fitness_coding("текст") == 0.3
+
+Шаг 2. scripts/knowledge_tree.py — эволюционирующее дерево (2–3 часа)
+2.1. Структура узла
+python
+{
+    "id": "verified_XXX" | "failed_XXX",
+    "parent": "node_id" | None,
+    "generation": 0|1|2|3,
+    "fitness": 0.0..1.0,
+    "lineage": ["chunk_a_id", "chunk_b_id"],
+    "hypothesis": "...",
+    "status": "verified" | "failed",
+    "fossil_reason": "...",
+    "meta_score": float,
+    "ts": float,
+}
+2.2. Метод evolve_branch
+python
+def evolve_branch(self, category="coding", generations=2, population_size=5):
+    """Эволюция ветки: популяция → fitness → отбор → мутация/кроссовер."""
+    from scripts.evolution_engine import EvolutionEngine
+    engine = EvolutionEngine(category)
+    collection = f"knowledge_{category}"
+
+    # 1. Начальная популяция
+    population = []
+    for _ in range(population_size):
+        chunks = self.vs.get_all(collection, limit=200)
+        if len(chunks) < 2:
+            return {"error": "мало чанков"}
+        a, b = random.sample(chunks, 2)
+        # Meta-critic (для finance)
+        if category == "finance":
+            assess = engine.mc.assess(a["document"][:500], b["document"][:500])
+            if assess["action"] == "reject":
+                continue
+        # Гипотеза
+        prompt = (
+            f"Если верно A: «{a['document'][:500]}» и B: «{b['document'][:500]}», "
+            "какое новое утверждение C можно предположить? "
+            "Только комбинация A и B, не выдумывание."
+        )
+        hypo = qwen_generate(prompt, max_tokens=400, temperature=0.7).strip()
+        population.append({
+            "hypothesis": hypo,
+            "chunks": [a, b],
+            "generation": 0,
+            "fitness": 0.0,
+        })
+
+    # 2. Поколения
+    tree = self._load_tree(category)
+    for gen in range(generations):
+        # Оценка
+        for item in population:
+            if category == "coding":
+                item["fitness"] = engine.fitness_coding(item["hypothesis"])
+            else:
+                item["fitness"] = engine.fitness_finance(item["hypothesis"], item["chunks"])
+
+        # Отбор
+        top = engine.select(population, top_n=2)
+
+        # Запись в tree
+        for item in population:
+            node_id = f"{'verified' if item['fitness'] >= 0.7 else 'failed'}_{gen}_{int(time.time()*1000)}_{random.randint(0,999)}"
+            tree["nodes"][node_id] = {
+                "parent": None, "generation": gen,
+                "fitness": item["fitness"],
+                "lineage": [c["id"] for c in item["chunks"]],
+                "hypothesis": item["hypothesis"][:2000],
+                "status": "verified" if item["fitness"] >= 0.7 else "failed",
+                "fossil_reason": "" if item["fitness"] >= 0.7 else f"fitness={item['fitness']}",
+                "ts": time.time(),
+            }
+            if item["fitness"] >= 0.7:
+                tree["verified"] += 1
+                # В ChromaDB
+                try:
+                    self.vs.add_documents(collection,
+                        documents=[item["hypothesis"][:2000]],
+                        metadatas=[{"source": f"tree_{node_id}",
+                                    "derived_from": ",".join(c["id"] for c in item["chunks"])}])
+                except Exception:
+                    pass
+            else:
+                tree["failed"] += 1
+        self._save_tree(category, tree)
+
+        # Новое поколение
+        new_pop = []
+        # 2 родителя (top)
+        new_pop.extend(top)
+        # 2 мутации
+        for item in top:
+            feedback = f"fitness={item['fitness']}"
+            mut = engine.mutate(item["hypothesis"], feedback, category)
+            new_pop.append({
+                "hypothesis": mut, "chunks": item["chunks"],
+                "generation": gen + 1, "fitness": 0.0,
+            })
+        # 1 кроссовер
+        if len(top) >= 2:
+            cross = engine.crossover(top[0]["hypothesis"], top[1]["hypothesis"], category)
+            new_pop.append({
+                "hypothesis": cross, "chunks": top[0]["chunks"],
+                "generation": gen + 1, "fitness": 0.0,
+            })
+        population = new_pop
+
+    return {"verified": tree["verified"], "failed": tree["failed"],
+            "generations": generations}
+2.3. Fossil record (retry)
+python
+def retry_failed(self, category="coding"):
+    """Retry failed-гипотез с новым контекстом."""
+    tree = self._load_tree(category)
+    retried = 0
+    for node_id, node in list(tree["nodes"].items()):
+        if node["status"] != "failed":
+            continue
+        # Новый контекст: свежие чанки из verified-узлов
+        verified = [n for n in tree["nodes"].values() if n["status"] == "verified"]
+        if not verified:
+            continue
+        # Перепроверить
+        from scripts.evolution_engine import EvolutionEngine
+        engine = EvolutionEngine(category)
+        if category == "coding":
+            new_fitness = engine.fitness_coding(node["hypothesis"])
+        else:
+            new_fitness = engine.fitness_finance(node["hypothesis"], [])
+        if new_fitness >= 0.7:
+            node["status"] = "verified"
+            node["fitness"] = new_fitness
+            node["fossil_reason"] = ""
+            tree["verified"] += 1
+            tree["failed"] -= 1
+            retried += 1
+    self._save_tree(category, tree)
+    return {"retried": retried}
+2.4. Критерий успеха
+evolve_branch("coding", generations=2, population_size=3) → 5–7 verified, 2–4 failed.
+
+В data/knowledge_tree/coding.json — узлы с generation, fitness, lineage.
+
+В ChromaDB — новые чанки с derived_from.
+
+Шаг 3. Интеграция meta_critic (1–2 часа)
+3.1. Порог для e5-base
+Патч scripts/meta_critic.py:
+
+python
+def assess(self, chunk_a, chunk_b):
+    sim = self.similarity(chunk_a, chunk_b)
+    if sim < 0.05:   # было 0.3
+        return {"score": sim, "action": "reject",
+                "reason": "фрагменты про разное"}
+    if sim > 0.95:   # было 0.9
+        return {"score": sim, "action": "reject",
+                "reason": "фрагменты тривиально похожи"}
+    return {"score": sim, "action": "explore",
+            "reason": "связаны, но разные — перспективно"}
+3.2. Проверка
+powershell
+.\romul-env\Scripts\python.exe -X utf8 -c "
+import sys; sys.path.insert(0, 'G:/Romul/scripts')
+from meta_critic import MetaCritic
+mc = MetaCritic()
+print(mc.assess('бинарный поиск делит массив пополам', 'сортировка слиянием рекурсивно делит массив'))
+print(mc.assess('бинарный поиск делит массив', 'рецепт борща'))
+"
+Ожидание: explore (0.1–0.2) и reject (< 0.05).
+
+3.3. Критерий успеха
+explore для «бинарный поиск vs сортировка слиянием» (на e5-base sim ~0.10–0.15)
+
+reject для «бинарный поиск vs борщ» (sim < 0.05)
+
+Шаг 4. Critic: отключить для coding, калибровать для finance (1 час)
+4.1. Патч scripts/critic.py
+python
+def judge(self, question, category="general"):
+    if category == "coding":
+        return {"novelty": 0.0, "action": "answer",
+                "reason": "coding — pytest проверит"}
+    nov = self.novelty(question, category)
+    if nov > 0.13:
+        return {"novelty": nov, "action": "learn",
+                "reason": "высокая новизна — надо учиться"}
+    if nov > 0.10:
+        return {"novelty": nov, "action": "answer_cautious",
+                "reason": "средняя новизна — отвечать с осторожностью"}
+    return {"novelty": nov, "action": "answer",
+            "reason": "знакомая задача"}
+4.2. Замерить novelty на finance
+Создать scripts/_test_critic_finance.py:
+
+python
+import sys
+sys.path.insert(0, "G:/Romul/scripts")
+from critic import Critic
+
+c = Critic()
+tests = [
+    ("Что такое RSI?", "finance"),
+    ("Как связаны кривая Филлипса и правило Тейлора?", "finance"),
+    ("Что такое денежный мультипликатор?", "finance"),
+    ("Как варить кофе на Марсе?", "finance"),
+    ("Что такое квантовая гравитация?", "finance"),
+]
+for q, cat in tests:
+    r = c.judge(q, cat)
+    print(f"{r['novelty']:.3f}  {r['action']:20s}  {q}")
+Пришлите вывод — по нему подберём пороги (0.13/0.10 — предварительно).
+
+4.3. Критерий успеха
+Для coding: action: answer всегда (pytest защитит).
+
+Для finance: «RSI» → answer, «варка кофе» → learn (если novelty > 0.13) или cautious (если 0.10–0.13).
+
+Шаг 5. Запуск эволюции (2–3 часа)
+5.1. Команда /tree evolve
+Патч scripts/chat.py:
+
+python
+elif cmd == "/tree":
+    if not args:
+        print("Usage: /tree <evolve|status|retry> <category> [n]")
+        continue
+    sub = args[0]
+    category = args[1] if len(args) > 1 else "coding"
+    if sub == "evolve":
+        n = int(args[2]) if len(args) > 2 else 2
+        kt = KnowledgeTree()
+        print(f"[TREE] evolve {category} x {n} generations...")
+        result = kt.evolve_branch(category, generations=n, population_size=3)
+        print(f"[TREE] {result}")
+    elif sub == "status":
+        kt = KnowledgeTree()
+        print(kt.status(category))
+    elif sub == "retry":
+        kt = KnowledgeTree()
+        print(kt.retry_failed(category))
+    continue
+5.2. Запуск
+powershell
+cd G:\Romul
+.\romul-env\Scripts\python.exe -X utf8 .\scripts\chat.py
+Внутри:
+
+text
+/tree evolve coding 3
+/tree status coding
+/tree retry coding
+/tree evolve finance 2
+Ожидание:
+
+Coding: 3 поколения × 3 гипотезы = 9 гипотез. ~5–6 verified (pytest passed), ~3–4 failed.
+
+Finance: 2 поколения × 3 гипотезы = 6 гипотез. ~3 verified (WorldModel consistency), ~3 failed.
+
+В ChromaDB: новые чанки с derived_from.
+
+В data/knowledge_tree/: coding.json, finance.json.
+
+5.3. Критерий успеха
+status coding → verified: 5+, failed: 3+
+
+retry coding → retried: 1+ (если failed можно перепроверить)
+
+В ChromaDB — knowledge_coding вырос (потому что verified добавлены).
+
+Шаг 6 (опционально, GPU). BGE-M3
+Только когда появится GPU (RTX 5060 Ti 16GB).
+
+Скачать BGE-M3: snapshot_download('BAAI/bge-m3', local_dir='G:/Romul/models/bge-m3')
+
+Переиндексировать 1–2 часа на GPU (вместо 46 на CPU).
+
+Critic и meta-critic заработают без костылей.
+
+Пороги вернуть к 0.35/0.25 (или подобрать).
+
+Но: эволюция не блокируется. Шаги 1–5 работают уже сейчас на e5-base + pytest.
+
+📊 ЧТО ПОЛУЧИМ ПОСЛЕ V4.20
+Компонент	Статус
+Ядро (Core)	generator_verifier.py + active_rag.py — работает
+Адаптер (Adapter)	temp_adapter.py — работает
+Консолидатор (Consolidator)	consolidator_v2.py + /sleep — работает
+Критик (Critic)	critic.py — отключён для coding, калиброван для finance
+World Model	world_model.py — rule-based, работает
+Meta-Critic	meta_critic.py — калиброван для e5-base
+Knowledge Tree	knowledge_tree.py — эволюционирующее дерево (мутация + кроссовер + отбор)
+Fitness coding	pytest — объективно
+Fitness finance	WorldModel + MetaCritic — rule-based
+Fossil record	failed/ + retry_failed — не забывает
+Replay Buffer	18+ записей (растёт при /sleep)
+Версия	v4.20 — «Эволюционер»
+Роман «учёный»:
+
+Генерирует гипотезы (Qwen)
+
+Проверяет объективно (pytest / WorldModel)
+
+Отбирает лучшее (fitness)
+
+Эволюционирует (мутация + кроссовер)
+
+Помнит (Knowledge Tree + replay)
+
+Не забывает (fossil record + retry)
+
+Не галлюцинирует (Critic для finance, pytest для coding)
+
+Пришлите в новый диалог этот промт целиком + подтверждение, что vector_db — e5-base (768 dim). Начнём с Шага 1.

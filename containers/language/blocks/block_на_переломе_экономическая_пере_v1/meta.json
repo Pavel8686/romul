@@ -1,0 +1,13 @@
+{
+  "id": "block_на_переломе_экономическая_пере_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: На переломе - экономическая перестройка в СССР",
+  "source": "На переломе - экономическая перестройка в СССР.pdf",
+  "topic": "finance",
+  "chunks": 1232,
+  "importance": 0.7,
+  "links": []
+}

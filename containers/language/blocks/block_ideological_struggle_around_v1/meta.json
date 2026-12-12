@@ -1,0 +1,13 @@
+{
+  "id": "block_ideological_struggle_around_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ideological_struggle_around",
+  "source": "ideological_struggle_around.pdf",
+  "topic": "finance",
+  "chunks": 631,
+  "importance": 0.7,
+  "links": []
+}

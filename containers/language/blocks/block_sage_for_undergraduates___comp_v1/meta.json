@@ -1,0 +1,13 @@
+{
+  "id": "block_sage_for_undergraduates___comp_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Sage for undergraduates _ compatible with Python 3 -- Gregory V_ Bard -- AMS Non-Series Monographs, v_ 143, 2nd edition, Providence, -- American -- isbn13 9781470461553 -- d56255099128d93d6c25db2f019b1150 -- Anna’s",
+  "source": "Sage for undergraduates _ compatible with Python 3 -- Gregory V_ Bard -- AMS Non-Series Monographs, v_ 143, 2nd edition, Providence, -- American -- isbn13 9781470461553 -- d56255099128d93d6c25db2f019b1150 -- Anna’s.pdf",
+  "topic": "coding",
+  "chunks": 1354,
+  "importance": 0.7,
+  "links": []
+}

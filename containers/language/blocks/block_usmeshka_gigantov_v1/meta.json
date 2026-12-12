@@ -1,0 +1,13 @@
+{
+  "id": "block_usmeshka_gigantov_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: usmeshka_gigantov",
+  "source": "usmeshka_gigantov.pdf",
+  "topic": "finance",
+  "chunks": 306,
+  "importance": 0.7,
+  "links": []
+}

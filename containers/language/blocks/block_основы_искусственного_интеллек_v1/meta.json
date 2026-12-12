@@ -1,0 +1,13 @@
+{
+  "id": "block_основы_искусственного_интеллек_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Основы искусственного интеллекта в примерах на Python_ -- Анатолий Постолит -- Самоучитель, Санкт-Петербург, Russia, 2021 -- БХВ-Петербург -- isbn13 9785977567657 -- cc6e8c8e2c54ff2a0da63c3f4cc00cc6 -- Anna’s Archi",
+  "source": "Основы искусственного интеллекта в примерах на Python_ -- Анатолий Постолит -- Самоучитель, Санкт-Петербург, Russia, 2021 -- БХВ-Петербург -- isbn13 9785977567657 -- cc6e8c8e2c54ff2a0da63c3f4cc00cc6 -- Anna’s Archi.pdf",
+  "topic": "coding",
+  "chunks": 1129,
+  "importance": 0.7,
+  "links": []
+}

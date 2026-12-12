@@ -1,0 +1,13 @@
+{
+  "id": "block_numerical_methods_in_chemical__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Numerical Methods in Chemical Engineering Using Python(r) -- NAYEF_ GHASEM -- 1, 2023 -- CRC Press Inc -- isbn13 9781000907322 -- beabda459baeca87c7935bd8bfc650c3 -- Anna’s Archive",
+  "source": "Numerical Methods in Chemical Engineering Using Python(r) -- NAYEF_ GHASEM -- 1, 2023 -- CRC Press Inc -- isbn13 9781000907322 -- beabda459baeca87c7935bd8bfc650c3 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 577,
+  "importance": 0.7,
+  "links": []
+}

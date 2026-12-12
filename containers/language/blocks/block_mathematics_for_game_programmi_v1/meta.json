@@ -1,0 +1,13 @@
+{
+  "id": "block_mathematics_for_game_programmi_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Mathematics for Game Programming and Computer Graphics _ -- Penny de Byl -- 1st edition, Birmingham, 2022 -- Packt Publishing, Limited -- isbn13 9781801077330 -- 442077d03c9ece6707b560eedf1e265b -- Anna’s Archive",
+  "source": "Mathematics for Game Programming and Computer Graphics _ -- Penny de Byl -- 1st edition, Birmingham, 2022 -- Packt Publishing, Limited -- isbn13 9781801077330 -- 442077d03c9ece6707b560eedf1e265b -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 845,
+  "importance": 0.7,
+  "links": []
+}

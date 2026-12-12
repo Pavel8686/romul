@@ -1,0 +1,13 @@
+{
+  "id": "block_opencv_3_x_with_python_by_exam_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: OpenCV 3_x with Python by example make the most of OpenCV -- Calvo, Gabriel Garrido;joshi, prateek -- 2nd ed, Erscheinungsort nicht ermittelbar, 2018 -- isbn13 9781784390303 -- 21c22527f537b7654ec6052d04fda78c -- A",
+  "source": "OpenCV 3_x with Python by example make the most of OpenCV -- Calvo, Gabriel Garrido;joshi, prateek -- 2nd ed, Erscheinungsort nicht ermittelbar, 2018 -- isbn13 9781784390303 -- 21c22527f537b7654ec6052d04fda78c -- A.pdf",
+  "topic": "coding",
+  "chunks": 421,
+  "importance": 0.7,
+  "links": []
+}

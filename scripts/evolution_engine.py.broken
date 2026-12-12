@@ -1,0 +1,23 @@
+    def _llm(self, prompt: str, temperature: float = 0.7) -> str:
+        """
+        Прямой Ollama (mutate/crossover — свободный текст, не code task).
+        GeneratorVerifier._generate(question, chunks, feedback) не подходит:
+        он специализирован под code task с chunks.
+        """
+        try:
+            import requests
+            r = requests.post(
+                self.ollama_url,
+                json={
+                    "model": self.ollama_model,
+                    "prompt": prompt,
+                    "stream": False,
+                    "options": {"temperature": temperature, "num_predict": self.max_tokens},
+                },
+                timeout=300,
+            )
+            r.raise_for_status()
+            return r.json().get("response", "").strip()
+        except Exception as e:
+            print(f"[EvolutionEngine] LLM error: {e}")
+            return ""

@@ -1,0 +1,13 @@
+{
+  "id": "block_uroki_velikoy_depressii_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: uroki_velikoy_depressii",
+  "source": "uroki_velikoy_depressii.pdf",
+  "topic": "finance",
+  "chunks": 859,
+  "importance": 0.7,
+  "links": []
+}

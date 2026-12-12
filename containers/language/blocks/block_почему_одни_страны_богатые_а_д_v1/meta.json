@@ -1,0 +1,13 @@
+{
+  "id": "block_почему_одни_страны_богатые_а_д_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-31",
+  "version": "v1.1",
+  "description": "Знания из источника: Почему одни страны богатые, а другие бедные (Дарон Аджемоглу, Джеймс А. Робинсон) (z-library.sk, 1lib.sk, z-lib.sk)",
+  "source": "Почему одни страны богатые, а другие бедные (Дарон Аджемоглу, Джеймс А. Робинсон) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "topic": "finance",
+  "chunks": 1778,
+  "importance": 0.7,
+  "links": []
+}

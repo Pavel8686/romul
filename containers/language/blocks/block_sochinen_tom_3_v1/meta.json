@@ -1,0 +1,13 @@
+{
+  "id": "block_sochinen_tom_3_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: sochinen_tom_3",
+  "source": "sochinen_tom_3.pdf",
+  "topic": "finance",
+  "chunks": 1063,
+  "importance": 0.7,
+  "links": []
+}

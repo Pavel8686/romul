@@ -1,0 +1,13 @@
+{
+  "id": "block_desyat_velikikh_ekonomistov_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: desyat_velikikh_ekonomistov",
+  "source": "desyat_velikikh_ekonomistov.pdf",
+  "topic": "finance",
+  "chunks": 1035,
+  "importance": 0.7,
+  "links": []
+}

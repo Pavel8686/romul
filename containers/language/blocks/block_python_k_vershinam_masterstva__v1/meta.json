@@ -1,0 +1,13 @@
+{
+  "id": "block_python_k_vershinam_masterstva__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-20",
+  "version": "v1.1",
+  "description": "Знания из источника: python-k-vershinam-masterstva-2-e-izd",
+  "source": "python-k-vershinam-masterstva-2-e-izd.pdf",
+  "topic": "coding",
+  "chunks": 2905,
+  "importance": 0.7,
+  "links": []
+}

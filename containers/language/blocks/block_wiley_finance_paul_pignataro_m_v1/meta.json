@@ -1,0 +1,13 @@
+{
+  "id": "block_wiley_finance_paul_pignataro_m_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Wiley_Finance_Paul_Pignataro_Mergers_Acquisitions",
+  "source": "Wiley_Finance_Paul_Pignataro_Mergers_Acquisitions.pdf",
+  "topic": "finance",
+  "chunks": 862,
+  "importance": 0.7,
+  "links": []
+}

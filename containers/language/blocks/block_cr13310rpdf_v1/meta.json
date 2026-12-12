@@ -1,0 +1,13 @@
+{
+  "id": "block_cr13310rpdf_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-20",
+  "version": "v1.1",
+  "description": "Знания из источника: _cr13310rpdf",
+  "source": "_cr13310rpdf.pdf",
+  "topic": "finance",
+  "chunks": 337,
+  "importance": 0.7,
+  "links": []
+}

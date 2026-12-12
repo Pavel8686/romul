@@ -1,0 +1,13 @@
+{
+  "id": "block_макроэкономика_в_россии_гребен_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Макроэкономика в России -- Гребенников П_И_ -- 2003 -- 8720f152faac1a49db9961fd2d1a599f -- Anna’s Archive",
+  "source": "Макроэкономика в России -- Гребенников П_И_ -- 2003 -- 8720f152faac1a49db9961fd2d1a599f -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 56,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_osobennosti_institut_razvitiy_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: osobennosti_institut_razvitiy",
+  "source": "osobennosti_institut_razvitiy.pdf",
+  "topic": "finance",
+  "chunks": 1200,
+  "importance": 0.7,
+  "links": []
+}

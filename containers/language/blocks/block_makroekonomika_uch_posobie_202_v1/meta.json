@@ -1,0 +1,13 @@
+{
+  "id": "block_makroekonomika_uch_posobie_202_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Makroekonomika_uch.posobie_2020",
+  "source": "Makroekonomika_uch.posobie_2020.pdf",
+  "topic": "finance",
+  "chunks": 408,
+  "importance": 0.7,
+  "links": []
+}

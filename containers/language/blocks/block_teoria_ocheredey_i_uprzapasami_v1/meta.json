@@ -1,0 +1,13 @@
+{
+  "id": "block_teoria_ocheredey_i_uprzapasami_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: teoria_ocheredey_i_uprzapasami_ryjikov",
+  "source": "teoria_ocheredey_i_uprzapasami_ryjikov.pdf",
+  "topic": "finance",
+  "chunks": 5,
+  "importance": 0.7,
+  "links": []
+}

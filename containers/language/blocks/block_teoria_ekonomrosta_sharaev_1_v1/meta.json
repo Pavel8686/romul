@@ -1,0 +1,13 @@
+{
+  "id": "block_teoria_ekonomrosta_sharaev_1_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: teoria_ekonomrosta_sharaev(1)",
+  "source": "teoria_ekonomrosta_sharaev(1).pdf",
+  "topic": "finance",
+  "chunks": 515,
+  "importance": 0.7,
+  "links": []
+}

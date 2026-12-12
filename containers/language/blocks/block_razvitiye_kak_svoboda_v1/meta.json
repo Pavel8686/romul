@@ -1,0 +1,13 @@
+{
+  "id": "block_razvitiye_kak_svoboda_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: razvitiye_kak_svoboda",
+  "source": "razvitiye_kak_svoboda.pdf",
+  "topic": "finance",
+  "chunks": 1401,
+  "importance": 0.7,
+  "links": []
+}

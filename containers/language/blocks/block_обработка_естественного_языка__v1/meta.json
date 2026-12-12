@@ -1,0 +1,13 @@
+{
+  "id": "block_обработка_естественного_языка__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Обработка естественного языка_ Python и Spacy на практике -- Юлий Васильев -- Библиотека программиста, 2021 -- Питер -- isbn13 9781718500525 -- 835dbf2ae7f6f0b766b6e91aca9cb807 -- Anna’s Archive",
+  "source": "Обработка естественного языка_ Python и Spacy на практике -- Юлий Васильев -- Библиотека программиста, 2021 -- Питер -- isbn13 9781718500525 -- 835dbf2ae7f6f0b766b6e91aca9cb807 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 570,
+  "importance": 0.7,
+  "links": []
+}

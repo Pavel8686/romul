@@ -1,0 +1,13 @@
+{
+  "id": "block_arsentev_a_proektirovanie_gorn_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: arsentev_a_proektirovanie_gornyh_rabot",
+  "source": "arsentev_a_proektirovanie_gornyh_rabot.pdf",
+  "topic": "finance",
+  "chunks": 827,
+  "importance": 0.7,
+  "links": []
+}

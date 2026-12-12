@@ -1,0 +1,20 @@
+{
+  "links": [
+    {
+      "source": "block_macro_model_v1",
+      "target": "block_market_data_v1",
+      "type": "excitatory",
+      "weight": 0.9,
+      "last_used": "2026-10-19",
+      "reason": "использует макро-данные"
+    },
+    {
+      "source": "block_macro_model_v1",
+      "target": "block_forecast_v1",
+      "type": "excitatory",
+      "weight": 0.85,
+      "last_used": "2026-10-19",
+      "reason": "дополняет прогноз"
+    }
+  ]
+}

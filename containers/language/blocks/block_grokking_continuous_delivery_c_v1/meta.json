@@ -1,0 +1,13 @@
+{
+  "id": "block_grokking_continuous_delivery_c_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Grokking Continuous Delivery -- Christie Wilson -- 2022 -- Manning Publications Co_ LLC -- isbn13 9781617298257 -- 89548d15c6d8800354759e8ec63c1da0 -- Anna’s Archive",
+  "source": "Grokking Continuous Delivery -- Christie Wilson -- 2022 -- Manning Publications Co_ LLC -- isbn13 9781617298257 -- 89548d15c6d8800354759e8ec63c1da0 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1002,
+  "importance": 0.7,
+  "links": []
+}

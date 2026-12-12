@@ -1,0 +1,13 @@
+{
+  "id": "block_your_strategy_needs_a_strategy_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Your_Strategy_Needs_a_Strategy",
+  "source": "Your_Strategy_Needs_a_Strategy.pdf",
+  "topic": "finance",
+  "chunks": 804,
+  "importance": 0.7,
+  "links": []
+}

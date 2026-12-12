@@ -1,0 +1,13 @@
+{
+  "id": "block_rodzher_gibson_formirovanie_in_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Rodzher_Gibson_Formirovanie_investitsionnogo_portfelya_2008",
+  "source": "Rodzher_Gibson_Formirovanie_investitsionnogo_portfelya_2008.pdf",
+  "topic": "finance",
+  "chunks": 809,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_макроэкономика_полтерович_в_м__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Макроэкономика -- Полтерович В_М_, Замулин О_А_, Сосунов К_А_, Пекарский С_Э_ -- 2004 -- e83a0a882fc4d86d523f1d7ea0bd56a1 -- Anna’s Archive",
+  "source": "Макроэкономика -- Полтерович В_М_, Замулин О_А_, Сосунов К_А_, Пекарский С_Э_ -- 2004 -- e83a0a882fc4d86d523f1d7ea0bd56a1 -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 47,
+  "importance": 0.7,
+  "links": []
+}

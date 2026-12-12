@@ -1,0 +1,24 @@
+{
+  "id": "block_lm_bpe_v1",
+  "type": "skill_block",
+  "container": "language",
+  "created": "2026-10-17",
+  "version": "v1.8",
+  "description": "Языковая модель на BPE. LSTM 587K параметров. Генерация связного текста.",
+  "source": "scripts/train_lm_bpe.py",
+  "artifacts": [
+    "models/v1.8/lm_bpe_best.pt",
+    "models/v1.8/lm_bpe_report.json"
+  ],
+  "architecture": "Embedding(500,128) -> LSTM(128,256) -> Linear(256,500)",
+  "context": 16,
+  "total_params": 587764,
+  "best_val_loss": 3.1243,
+  "training_time_sec": 7821,
+  "corpus": "sholohov.txt + pushkin.txt",
+  "importance": 0.9,
+  "links": [
+    {"to": "block_bpe_tokenizer_v1", "reason": "использует BPE"},
+    {"to": "block_lm_v1", "reason": "развитие языковой модели"}
+  ]
+}

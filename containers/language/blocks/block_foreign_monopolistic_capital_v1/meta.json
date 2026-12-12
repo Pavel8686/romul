@@ -1,0 +1,13 @@
+{
+  "id": "block_foreign_monopolistic_capital_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: foreign_monopolistic_capital",
+  "source": "foreign_monopolistic_capital.pdf",
+  "topic": "finance",
+  "chunks": 646,
+  "importance": 0.7,
+  "links": []
+}

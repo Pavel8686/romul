@@ -1,0 +1,13 @@
+{
+  "id": "block_ануфриева_л_п_международное_ча_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Ануфриева Л.П. - Международное частное право. Т3",
+  "source": "Ануфриева Л.П. - Международное частное право. Т3.pdf",
+  "topic": "finance",
+  "chunks": 2573,
+  "importance": 0.7,
+  "links": []
+}

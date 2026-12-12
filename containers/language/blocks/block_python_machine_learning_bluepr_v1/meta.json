@@ -1,0 +1,13 @@
+{
+  "id": "block_python_machine_learning_bluepr_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Python Machine Learning Blueprints _ Put Your Machine -- Michael Roman; Alexander Combs; -- 2nd edition_, 2019 -- Packt Publishing Limited -- isbn13 9781788994170 -- 70c199fe07006a66f68a708088823b9f -- Anna’s Archi",
+  "source": "Python Machine Learning Blueprints _ Put Your Machine -- Michael Roman; Alexander Combs; -- 2nd edition_, 2019 -- Packt Publishing Limited -- isbn13 9781788994170 -- 70c199fe07006a66f68a708088823b9f -- Anna’s Archi.pdf",
+  "topic": "coding",
+  "chunks": 549,
+  "importance": 0.7,
+  "links": []
+}

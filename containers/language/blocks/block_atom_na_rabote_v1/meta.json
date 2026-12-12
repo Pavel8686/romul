@@ -1,0 +1,13 @@
+{
+  "id": "block_atom_na_rabote_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: atom_na_rabote",
+  "source": "atom_na_rabote.pdf",
+  "topic": "finance",
+  "chunks": 33,
+  "importance": 0.7,
+  "links": []
+}

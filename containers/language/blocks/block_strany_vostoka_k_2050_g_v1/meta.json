@@ -1,0 +1,13 @@
+{
+  "id": "block_strany_vostoka_k_2050_g_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: strany_vostoka_k_2050_g",
+  "source": "strany_vostoka_k_2050_g.pdf",
+  "topic": "finance",
+  "chunks": 1326,
+  "importance": 0.7,
+  "links": []
+}

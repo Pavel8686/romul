@@ -1,0 +1,13 @@
+{
+  "id": "block_introduction_computer_science__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Introduction Computer Science Python -- Charles Dierbach -- 3870bc69ab1e884e8f68f87480e1577d -- Anna’s Archive",
+  "source": "Introduction Computer Science Python -- Charles Dierbach -- 3870bc69ab1e884e8f68f87480e1577d -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1509,
+  "importance": 0.7,
+  "links": []
+}

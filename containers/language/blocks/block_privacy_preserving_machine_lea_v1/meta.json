@@ -1,0 +1,13 @@
+{
+  "id": "block_privacy_preserving_machine_lea_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Privacy-Preserving Machine Learning -- J_ Morris Chang, Di Zhuang, and G_ Dumindu Samaraweera,J_ -- 1, 2023 -- Manning Publications Co_ LLC -- isbn13 9781617298042 -- 64a75ea17bdf4eba085ada21df6f262d -- Anna’s Arch",
+  "source": "Privacy-Preserving Machine Learning -- J_ Morris Chang, Di Zhuang, and G_ Dumindu Samaraweera,J_ -- 1, 2023 -- Manning Publications Co_ LLC -- isbn13 9781617298042 -- 64a75ea17bdf4eba085ada21df6f262d -- Anna’s Arch.pdf",
+  "topic": "coding",
+  "chunks": 989,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_sm_for_eun_international_finan_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: SM for Eun - International Financial Management 3rd",
+  "source": "SM for Eun - International Financial Management 3rd.pdf",
+  "topic": "finance",
+  "chunks": 427,
+  "importance": 0.7,
+  "links": []
+}

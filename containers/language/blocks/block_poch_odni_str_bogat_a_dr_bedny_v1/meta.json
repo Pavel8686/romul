@@ -1,0 +1,13 @@
+{
+  "id": "block_poch_odni_str_bogat_a_dr_bedny_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: poch_odni_str_bogat_a_dr_bednye",
+  "source": "poch_odni_str_bogat_a_dr_bednye.pdf",
+  "topic": "finance",
+  "chunks": 1715,
+  "importance": 0.7,
+  "links": []
+}

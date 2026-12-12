@@ -1,0 +1,13 @@
+{
+  "id": "block_rynok_obligatsiy_analiz_i_stra_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Rynok_obligatsiy_Analiz_i_strategii_Frenk_Fabo",
+  "source": "Rynok_obligatsiy_Analiz_i_strategii_Frenk_Fabo.pdf",
+  "topic": "finance",
+  "chunks": 3623,
+  "importance": 0.7,
+  "links": []
+}

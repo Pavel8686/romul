@@ -1,0 +1,13 @@
+{
+  "id": "block_ekonomicheskiye_provaly_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ekonomicheskiye_provaly",
+  "source": "ekonomicheskiye_provaly.pdf",
+  "topic": "finance",
+  "chunks": 799,
+  "importance": 0.7,
+  "links": []
+}

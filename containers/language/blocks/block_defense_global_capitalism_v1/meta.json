@@ -1,0 +1,13 @@
+{
+  "id": "block_defense_global_capitalism_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: defense_global_capitalism",
+  "source": "defense_global_capitalism.pdf",
+  "topic": "finance",
+  "chunks": 829,
+  "importance": 0.7,
+  "links": []
+}

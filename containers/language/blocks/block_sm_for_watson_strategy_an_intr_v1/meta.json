@@ -1,0 +1,13 @@
+{
+  "id": "block_sm_for_watson_strategy_an_intr_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: SM for Watson - Strategy An Introduction to Game Theory (4th ed) - 2013",
+  "source": "SM for Watson - Strategy An Introduction to Game Theory (4th ed) - 2013.pdf",
+  "topic": "finance",
+  "chunks": 408,
+  "importance": 0.7,
+  "links": []
+}

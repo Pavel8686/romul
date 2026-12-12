@@ -1,0 +1,13 @@
+{
+  "id": "block_lensioni_p___serdtse_kompanii_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Lensioni_P_-_Serdtse_kompanii",
+  "source": "Lensioni_P_-_Serdtse_kompanii.pdf",
+  "topic": "finance",
+  "chunks": 475,
+  "importance": 0.7,
+  "links": []
+}

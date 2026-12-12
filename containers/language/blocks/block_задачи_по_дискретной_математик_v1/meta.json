@@ -1,0 +1,13 @@
+{
+  "id": "block_задачи_по_дискретной_математик_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Задачи по дискретной математике с алгоритмами на Python_ -- Борзунов С_В_ -- 2, 2022 -- БХБ-Петербург -- isbn13 9785977512145 -- 9613ce56da58b585dec9a3dd954a2115 -- Anna’s Archive",
+  "source": "Задачи по дискретной математике с алгоритмами на Python_ -- Борзунов С_В_ -- 2, 2022 -- БХБ-Петербург -- isbn13 9785977512145 -- 9613ce56da58b585dec9a3dd954a2115 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1058,
+  "importance": 0.7,
+  "links": []
+}

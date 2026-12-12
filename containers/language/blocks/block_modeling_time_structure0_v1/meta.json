@@ -1,0 +1,13 @@
+{
+  "id": "block_modeling_time_structure0_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: modeling_time_structure0",
+  "source": "modeling_time_structure0.pdf",
+  "topic": "finance",
+  "chunks": 243,
+  "importance": 0.7,
+  "links": []
+}

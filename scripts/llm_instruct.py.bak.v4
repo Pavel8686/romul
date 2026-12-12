@@ -1,0 +1,9 @@
+from llama_cpp import Llama
+llm = Llama(model_path="models/v4.0/saiga-7b.Q4_K_M.gguf", n_ctx=2048, n_threads=8, n_gpu_layers=0, verbose=False)
+
+def generate(prompt, max_tokens=256, temperature=0.7, top_p=0.9):
+    out = llm.create_chat_completion(
+        messages=[{"role": "user", "content": prompt}],
+        max_tokens=max_tokens, temperature=temperature, top_p=top_p,
+    )
+    return out["choices"][0]["message"]["content"]

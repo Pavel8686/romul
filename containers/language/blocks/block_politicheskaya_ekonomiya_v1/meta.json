@@ -1,0 +1,13 @@
+{
+  "id": "block_politicheskaya_ekonomiya_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: politicheskaya_ekonomiya",
+  "source": "politicheskaya_ekonomiya.pdf",
+  "topic": "finance",
+  "chunks": 2904,
+  "importance": 0.7,
+  "links": []
+}

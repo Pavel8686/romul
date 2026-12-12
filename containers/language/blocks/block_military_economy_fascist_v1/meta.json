@@ -1,0 +1,13 @@
+{
+  "id": "block_military_economy_fascist_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: military_economy_fascist",
+  "source": "military_economy_fascist.pdf",
+  "topic": "finance",
+  "chunks": 464,
+  "importance": 0.7,
+  "links": []
+}

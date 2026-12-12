@@ -1,0 +1,13 @@
+{
+  "id": "block_market_risk_analysis_vol_2___p_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Market_Risk_Analysis_vol_2_-_Practical_Financ",
+  "source": "Market_Risk_Analysis_vol_2_-_Practical_Financ.pdf",
+  "topic": "finance",
+  "chunks": 1722,
+  "importance": 0.7,
+  "links": []
+}

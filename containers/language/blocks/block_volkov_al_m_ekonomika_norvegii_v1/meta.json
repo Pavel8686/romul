@@ -1,0 +1,13 @@
+{
+  "id": "block_volkov_al_m_ekonomika_norvegii_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: volkov_al_m_ekonomika_norvegii",
+  "source": "volkov_al_m_ekonomika_norvegii.pdf",
+  "topic": "finance",
+  "chunks": 556,
+  "importance": 0.7,
+  "links": []
+}

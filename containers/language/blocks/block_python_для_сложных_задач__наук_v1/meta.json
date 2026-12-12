@@ -1,0 +1,13 @@
+{
+  "id": "block_python_для_сложных_задач__наук_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python для сложных задач_ наука о данных и машинное обучение -- Вандер Плас Дж_ -- 2018 -- Piter SPb -- isbn13 9785496030687 -- 8941a8ad6b0b89df39ad20a06bfae094 -- Anna’s Archive",
+  "source": "Python для сложных задач_ наука о данных и машинное обучение -- Вандер Плас Дж_ -- 2018 -- Piter SPb -- isbn13 9785496030687 -- 8941a8ad6b0b89df39ad20a06bfae094 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1273,
+  "importance": 0.7,
+  "links": []
+}

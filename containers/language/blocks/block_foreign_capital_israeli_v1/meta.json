@@ -1,0 +1,13 @@
+{
+  "id": "block_foreign_capital_israeli_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: foreign_capital_israeli",
+  "source": "foreign_capital_israeli.pdf",
+  "topic": "finance",
+  "chunks": 547,
+  "importance": 0.7,
+  "links": []
+}

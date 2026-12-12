@@ -1,0 +1,13 @@
+{
+  "id": "block_mezhdunarodny_institut_biznes__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Mezhdunarodny_institut_biznes-analiza_IIBA_-_BABOK_v3_Rukovodstvo_k_svodu_znaniy_po_biznes-analizu",
+  "source": "Mezhdunarodny_institut_biznes-analiza_IIBA_-_BABOK_v3_Rukovodstvo_k_svodu_znaniy_po_biznes-analizu.pdf",
+  "topic": "finance",
+  "chunks": 1534,
+  "importance": 0.7,
+  "links": []
+}

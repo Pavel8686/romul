@@ -1,0 +1,13 @@
+{
+  "id": "block_investments_12th_bodie_alex_ka_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Investments_12th_Bodie_Alex_Kane_Alan_Marcus",
+  "source": "Investments_12th_Bodie_Alex_Kane_Alan_Marcus.pdf",
+  "topic": "finance",
+  "chunks": 4855,
+  "importance": 0.7,
+  "links": []
+}

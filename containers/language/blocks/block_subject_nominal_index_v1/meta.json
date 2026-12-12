@@ -1,0 +1,13 @@
+{
+  "id": "block_subject_nominal_index_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: subject_nominal_index",
+  "source": "subject_nominal_index.pdf",
+  "topic": "finance",
+  "chunks": 1015,
+  "importance": 0.7,
+  "links": []
+}

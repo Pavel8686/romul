@@ -1,0 +1,13 @@
+{
+  "id": "block_2024_l1_book_4_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-11-30",
+  "version": "v1.1",
+  "description": "Знания из источника: 2024 L1 Book 4",
+  "source": "2024 L1 Book 4.pdf",
+  "topic": "finance",
+  "chunks": 685,
+  "importance": 0.7,
+  "links": []
+}

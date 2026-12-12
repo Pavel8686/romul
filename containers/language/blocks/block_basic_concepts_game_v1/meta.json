@@ -1,0 +1,13 @@
+{
+  "id": "block_basic_concepts_game_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: basic_concepts_game",
+  "source": "basic_concepts_game.pdf",
+  "topic": "finance",
+  "chunks": 244,
+  "importance": 0.7,
+  "links": []
+}

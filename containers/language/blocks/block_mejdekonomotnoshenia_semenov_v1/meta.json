@@ -1,0 +1,13 @@
+{
+  "id": "block_mejdekonomotnoshenia_semenov_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: mejdekonomotnoshenia_semenov",
+  "source": "mejdekonomotnoshenia_semenov.pdf",
+  "topic": "finance",
+  "chunks": 1114,
+  "importance": 0.7,
+  "links": []
+}

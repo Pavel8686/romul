@@ -1,0 +1,13 @@
+{
+  "id": "block_ehkonomicheskaya_antropologiya_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ehkonomicheskaya_antropologiya",
+  "source": "ehkonomicheskaya_antropologiya.pdf",
+  "topic": "finance",
+  "chunks": 1042,
+  "importance": 0.7,
+  "links": []
+}

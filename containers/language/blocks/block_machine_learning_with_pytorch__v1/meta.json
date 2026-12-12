@@ -1,0 +1,13 @@
+{
+  "id": "block_machine_learning_with_pytorch__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Machine Learning with PyTorch and Scikit-Learn _ Develop -- Sebastian Raschka, Yuxi (Hayden) Liu, Dr_ Vahid Mirjalili -- Packt Publishing, Birmingham, -- isbn13 9781801816380 -- c1ae0c9c5eaff8b929972790879197e6 -- ",
+  "source": "Machine Learning with PyTorch and Scikit-Learn _ Develop -- Sebastian Raschka, Yuxi (Hayden) Liu, Dr_ Vahid Mirjalili -- Packt Publishing, Birmingham, -- isbn13 9781801816380 -- c1ae0c9c5eaff8b929972790879197e6 -- .pdf",
+  "topic": "coding",
+  "chunks": 1981,
+  "importance": 0.7,
+  "links": []
+}

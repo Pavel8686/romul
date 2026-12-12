@@ -1,0 +1,13 @@
+{
+  "id": "block_kombanki_modeli_i_inform_kisel_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: kombanki_modeli_i_inform_kiseleva",
+  "source": "kombanki_modeli_i_inform_kiseleva.pdf",
+  "topic": "finance",
+  "chunks": 1195,
+  "importance": 0.7,
+  "links": []
+}

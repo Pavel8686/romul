@@ -1,0 +1,13 @@
+{
+  "id": "block_trudy_instituta_vostokovedeniy_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: trudy_instituta_vostokovedeniya_4",
+  "source": "trudy_instituta_vostokovedeniya_4.pdf",
+  "topic": "finance",
+  "chunks": 1350,
+  "importance": 0.7,
+  "links": []
+}

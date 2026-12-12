@@ -1,0 +1,13 @@
+{
+  "id": "block_novaya_sistema_proizvoditelnyh_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: novaya_sistema_proizvoditelnyh_sil",
+  "source": "novaya_sistema_proizvoditelnyh_sil.pdf",
+  "topic": "finance",
+  "chunks": 719,
+  "importance": 0.7,
+  "links": []
+}

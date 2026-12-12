@@ -1,0 +1,13 @@
+{
+  "id": "block_rybovodst_i_rybolovst_analitic_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: rybovodst_i_rybolovst_analitich_spravka",
+  "source": "rybovodst_i_rybolovst_analitich_spravka.pdf",
+  "topic": "finance",
+  "chunks": 92,
+  "importance": 0.7,
+  "links": []
+}

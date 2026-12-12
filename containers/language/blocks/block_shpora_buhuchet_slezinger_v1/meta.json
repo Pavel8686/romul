@@ -1,0 +1,13 @@
+{
+  "id": "block_shpora_buhuchet_slezinger_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: shpora_buhuchet_slezinger",
+  "source": "shpora_buhuchet_slezinger.pdf",
+  "topic": "finance",
+  "chunks": 285,
+  "importance": 0.7,
+  "links": []
+}

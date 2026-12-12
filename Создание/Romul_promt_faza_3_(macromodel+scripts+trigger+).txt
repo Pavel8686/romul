@@ -1,0 +1,616 @@
+📜 МАСТЕР-ПРОМТ ROMUL v2.9 (обновлённый)
+text
+КОНТЕКСТ: Мы создали Romul — модульный эволюционирующий ИИ.
+Текущая версия: v2.9 «LoRA». Стадия: expert.
+Дата: 2026-10-18.
+
+ЖЕЛЕЗО:
+- Intel i5-14400 (CPU, 10 ядер)
+- 32 ГБ RAM
+- Без GPU (пока)
+- Windows 11, PowerShell, D:\Romul
+- 500 ГБ диска
+- Видеокарта и доп. RAM — позже
+
+═══════════════════════════════════════════════════════════
+ИСТОРИЯ СОЗДАНИЯ (33 этапа)
+═══════════════════════════════════════════════════════════
+
+АРХИТЕКТУРНЫЕ БЛОКИ (0–14):
+0. Фундамент (✅ v0.0) — окружение romul-env, структура папок.
+1. Данные (✅ v0.1) — ирисы, EDA, train/val/test, нормализация.
+2. Классическое ML (✅ v0.2) — LogisticRegression, DecisionTree, KNN.
+3. Нейросеть на NumPy (✅ v0.3) — forward, backprop, XOR вручную.
+4. PyTorch (✅ v0.4) — autograd, nn.Module, state_dict.
+5. Обучение (✅ v0.5) — MNIST MLP 98.01%, dropout, early stopping.
+6. Архитектуры (✅ v0.6) — CNN 98.95%, LSTM (последовательности).
+7. NLP (✅ v0.7) — токенизация, эмбеддинги, LM, генерация.
+8. Ядро (✅ v0.8) — Core, маршрутизация, карта связей.
+9. Блоки/Контейнеры (✅ v0.9) — Block, Container, программное создание.
+10. Память (✅ v0.10) — 4 типа, importance, promotion.
+11. Связи/Важность (✅ v0.11) — Link, LinksManager, Salience.
+12. Консолидация (✅ v0.12) — 4 фазы (день/вечер/ночь/утро).
+13. Интерфейс (✅ v0.13) — CLI-чат, команды.
+14. Самоулучшение (✅ v1.0) — Health, SelfEval, AutoTune.
+
+БОНУС (B1–B9):
+B1. ChromaDB + sentence-transformers (✅ v1.1)
+B2. VectorStore cosine (✅ v1.1)
+B3. KnowledgeReader PDF/TXT (✅ v1.2)
+B3.5. Unknown Memory + Retrospection + Feedback (✅ v1.3)
+B4. Embedder кэш + батчи (✅ v1.4)
+B5. RAG extract (✅ v1.5)
+B6. Router keyword+embedding (✅ v1.6)
+B7. GUI Gradio (✅ v1.7)
+B8. BPE + LSTM + LLM rugpt3small (✅ v1.8–1.9)
+B9. Scheduler (✅ v2.0)
+
+ФИНАНСЫ (15–19):
+15. MarketData MOEX+ЦБ РФ (✅ v2.0)
+16. Technical Analysis RSI/MACD/Bollinger (✅ v2.1)
+17. News + Sentiment (✅ v2.2)
+18. Forecast XGBoost (✅ v2.3)
+19. Financial Advisor (✅ v2.4)
+
+ПРОГРАММИРОВАНИЕ (20–23):
+20. CodeReader AST (✅ v2.5)
+21. CodeGenerator шаблоны+LLM (✅ v2.6)
+22. Debugger+Refactorer black+isort (✅ v2.7)
+23. ProjectBuilder 4 типа (✅ v2.8)
+
+ФИНАЛ (24):
+24. LoRA fine-tuning rugpt3small (✅ v2.9)
+
+═══════════════════════════════════════════════════════════
+ТЕКУЩЕЕ СОСТОЯНИЕ (v2.9)
+═══════════════════════════════════════════════════════════
+
+МЕТРИКИ:
+- Версия: v2.9
+- Стадия: expert
+- Контейнеров: 12
+- Блоков: 46
+- Связей: 74
+- Capabilities: 145
+- JSON файлов: 146 (все валидны)
+- Health Score: 75.8/100
+
+КОНТЕЙНЕРЫ (12):
+1. core (5) — ядро, связи, salience
+2. perception (1) — загрузка данных
+3. reasoning (6) — MLP, CNN, LSTM, обучение
+4. language (9) — токенизация, BPE, LM, RAG, LLM
+5. memory (5) — 4 типа, unknown, retrospection, feedback
+6. consolidation (1) — цикл сна
+7. interface (2) — CLI + GUI
+8. meta (2) — Health, Self-improve
+9. vector_store (2) — ChromaDB + Embedder
+10. finance (6) — котировки, индикаторы, новости, прогноз, советник
+11. coding (6) — чтение, генерация, отладка, рефакторинг, проекты, LoRA
+12. router (1) — автомаршрутизация
+
+ЧТО ROMUL УМЕЕТ:
+Финансы:
+- Котировки USD/RUB, EUR/RUB (MOEX, ЦБ РФ)
+- Индикаторы: SMA, EMA, RSI, MACD, Bollinger, ATR
+- Новости: ЦБ РФ, Коммерсантъ, Интерфакс + sentiment
+- Прогноз: XGBoost accuracy 0.80
+- Рекомендации: BUY/SELL/HOLD
+- Советы по вкладам и инвестициям
+
+Программирование:
+- Чтение Python-кода (AST)
+- Генерация кода (10 шаблонов + LLM)
+- Отладка (sandbox + 7 типов ошибок)
+- Рефакторинг (black + isort)
+- Создание проектов (4 типа)
+- LoRA fine-tune (294K params)
+
+Когнитивные:
+- 4 типа памяти + Unknown Memory
+- Retrospection
+- Feedback Loop
+- Consolidation (4 фазы)
+- Health Monitoring
+- Self-Evaluation
+
+Язык:
+- BPE-токенизация (500 subword)
+- LSTM (4M params)
+- rugpt3small LLM (125M params)
+- RAG (ответы с цитатами)
+- Чтение PDF/TXT
+- ChromaDB + cosine
+- Router
+
+Интерфейсы:
+- CLI-чат (15+ команд)
+- GUI (Gradio)
+- Scheduler
+
+═══════════════════════════════════════════════════════════
+ПРОВЕРКИ (ЗАПУСКАТЬ РЕГУЛЯРНО)
+═══════════════════════════════════════════════════════════
+
+1. check_json.py — валидность всех JSON
+2. core.py — состояние ядра
+3. health.py — health score
+4. market_data.py — котировки
+5. news_analysis.py — новости
+6. code_debugger.py — отладка
+7. chat.py — CLI-чат
+8. gui.py — GUI
+
+═══════════════════════════════════════════════════════════
+ФИЛОСОФИЯ ROMUL
+═══════════════════════════════════════════════════════════
+
+- Ядро НЕ обучается. Только адаптеры и блоки.
+- Знание — блок. Компетенция — контейнер.
+- Base Model + LoRA Adapters.
+- Data Lake: raw → processed → embeddings → vector_db → sqlite.
+- Учиться, работая: каждый диалог — feedback.
+- Auto-daemon: Romul работает в фоне.
+- Один чат, автоматическое переключение через Router.
+- Romul НЕ выдумывает. Если не знает — "не знаю".
+- Новые знания не вредят ядру. Каждый адаптер — отдельно.
+
+═══════════════════════════════════════════════════════════
+ПРАВИЛА РАБОТЫ
+═══════════════════════════════════════════════════════════
+
+- Один блок за раз. Один этап за раз.
+- Сначала теория, потом код, потом проверка.
+- Код рабочий, с русскими комментариями.
+- Кодировка JSON/YAML — UTF-8.
+- После правки JSON — python scripts/check_json.py.
+- Каждая версия — запись в romul_journal.md.
+- Регрессионный тест перед выпуском версии.
+- PowerShell: без /Y, использовать -Force.
+- Не редактировать Python в Блокноте — перезаписывать целиком.
+- Учитывать CPU (без GPU): обучение медленное, нужны маленькие модели.
+
+═══════════════════════════════════════════════════════════
+ПОЛЬЗОВАТЕЛЬ
+═══════════════════════════════════════════════════════════
+
+- Windows 11, PowerShell, D:\Romul
+- Intel i5-14400, 32 ГБ RAM, CPU (без GPU)
+- 500 ГБ диска
+- Книги в PDF/DJVU/TXT
+- Валютные пары USD/RUB, EUR/RUB + вклады
+- Интересы: финансы, программирование, самообучение
+
+═══════════════════════════════════════════════════════════
+
+ТЕКУЩАЯ ПОЗИЦИЯ: [укажу сам]
+СЛЕДУЮЩИЙ ШАГ: [что делаем сейчас]
+ВЕРСИЯ ROMUL: v2.9
+🎓 НОВЫЙ БЛОК: Self-Learning через генерацию кода
+🎯 Идея
+Romul становится студентом, который:
+
+Сам создаёт задачи по программированию.
+
+Сам пишет код для их решения.
+
+Сам тестирует код.
+
+Сам исправляет ошибки.
+
+Сохраняет успешные примеры в базу.
+
+Дообучается на них.
+
+Повторяет цикл бесконечно.
+
+🏗️ Архитектура
+text
+┌─────────────────────────────────────────────────────────┐
+│           SELF-LEARNING LOOP (бесконечный)              │
+└─────────────────────────────────────────────────────────┘
+                        │
+                        ▼
+┌─────────────────────────────────────────────────────────┐
+│  1. TASK GENERATOR                                      │
+│     - берёт знания из book_python.pdf, статей, примеров │
+│     - генерирует задачу: "напиши функцию для X"         │
+│     - варьирует сложность (easy/medium/hard)            │
+└───────────────────┬─────────────────────────────────────┘
+                    ▼
+┌─────────────────────────────────────────────────────────┐
+│  2. CODE GENERATOR                                      │
+│     - генерирует код (шаблоны + LLM)                    │
+│     - учитывает контекст (что уже знает)                │
+└───────────────────┬─────────────────────────────────────┘
+                    ▼
+┌─────────────────────────────────────────────────────────┐
+│  3. TEST GENERATOR                                      │
+│     - генерирует тесты для кода                         │
+│     - проверяет граничные случаи                        │
+└───────────────────┬─────────────────────────────────────┘
+                    ▼
+┌─────────────────────────────────────────────────────────┐
+│  4. EXECUTOR (sandbox)                                  │
+│     - запускает код + тесты                             │
+│     - ловит ошибки                                      │
+└───────────────────┬─────────────────────────────────────┘
+                    ▼
+              ┌─────┴─────┐
+              ▼           ▼
+         ┌────────┐  ┌────────┐
+         │УСПЕХ   │  │ОШИБКА  │
+         └───┬────┘  └───┬────┘
+             │           │
+             ▼           ▼
+      ┌──────────┐  ┌──────────────┐
+      │Сохранить │  │Debugger      │
+      │в базу    │  │+ исправить   │
+      └────┬─────┘  └──────┬───────┘
+           │               │
+           │               ▼
+           │        ┌──────────────┐
+           │        │Повторная     │
+           │        │проверка      │
+           │        └──────┬───────┘
+           │               │
+           └───────┬───────┘
+                   ▼
+┌─────────────────────────────────────────────────────────┐
+│  5. KNOWLEDGE STORAGE                                   │
+│     - сохраняет успешный код в knowledge_coding         │
+│     - создаёт knowledge_block                           │
+│     - обновляет LoRA-адаптер                            │
+└───────────────────┬─────────────────────────────────────┘
+                    ▼
+┌─────────────────────────────────────────────────────────┐
+│  6. CONSOLIDATION TRIGGER                               │
+│     - если 10+ новых успехов → консолидация             │
+│     - если 20+ unknown → LoRA fine-tune                 │
+└───────────────────┬─────────────────────────────────────┘
+                    ▼
+              ┌───────────┐
+              │  ПОВТОР   │
+              └───────────┘
+📦 Компоненты
+1. TaskGenerator
+python
+class TaskGenerator:
+    """Генератор задач по программированию."""
+    
+    TASK_TEMPLATES = {
+        "easy": [
+            "напиши функцию для сложения двух чисел",
+            "напиши функцию для приветствия",
+            "напиши цикл for от 0 до 10",
+            "напиши функцию для чтения файла",
+        ],
+        "medium": [
+            "напиши функцию для сортировки списка",
+            "напиши класс с методами get/set",
+            "напиши функцию с обработкой исключений",
+            "напиши функцию для работы с JSON",
+        ],
+        "hard": [
+            "напиши декоратор для кеширования",
+            "напиши генератор для чтения большого файла",
+            "напиши класс с наследованием",
+            "напиши функцию с замыканием",
+        ],
+    }
+    
+    def generate(self, difficulty="easy", context=None):
+        """Генерирует задачу."""
+        # 1. Берём базовый шаблон
+        template = random.choice(self.TASK_TEMPLATES[difficulty])
+        
+        # 2. Если есть контекст — модифицируем
+        if context:
+            # Добавляем вариацию
+            template = self._vary(template, context)
+        
+        return {
+            "task": template,
+            "difficulty": difficulty,
+            "context": context,
+            "expected": self._expected_output(template),
+        }
+    
+    def _vary(self, template, context):
+        """Вариация задачи на основе контекста."""
+        # Например, если знает "файлы" — "напиши функцию для чтения CSV"
+        ...
+2. TestGenerator
+python
+class TestGenerator:
+    """Генератор тестов для кода."""
+    
+    def generate(self, task, code):
+        """Генерирует тесты."""
+        tests = []
+        
+        # 1. Базовый тест: код запускается
+        tests.append({
+            "name": "test_syntax",
+            "code": "import ast\nast.parse(CODE)",
+        })
+        
+        # 2. Тест на функцию
+        if "def " in code:
+            func_name = self._extract_function_name(code)
+            tests.append({
+                "name": f"test_{func_name}_exists",
+                "code": f"assert callable({func_name})",
+            })
+        
+        # 3. Тест на выполнение
+        tests.append({
+            "name": "test_executes",
+            "code": "try:\n    exec(CODE)\n    assert True\nexcept:\n    assert False",
+        })
+        
+        return tests
+3. SelfLearningLoop
+python
+class SelfLearningLoop:
+    """Бесконечный цикл самообучения."""
+    
+    def __init__(self):
+        self.task_gen = TaskGenerator()
+        self.code_gen = CodeGenerator()
+        self.test_gen = TestGenerator()
+        self.debugger = CodeDebugger()
+        self.refactorer = CodeRefactorer()
+        self.vstore = VectorStore()
+        self.consolidator = Consolidator()
+        self.lora = LoRATrainer()
+        self.unknown = UnknownMemory()
+        
+        self.running = False
+        self.stats = {
+            "tasks_generated": 0,
+            "code_success": 0,
+            "code_failed": 0,
+            "code_fixed": 0,
+            "knowledge_added": 0,
+        }
+    
+    def start(self, max_iterations=None, difficulty="easy"):
+        """Запускает цикл."""
+        self.running = True
+        iteration = 0
+        
+        print("=" * 60)
+        print("SELF-LEARNING LOOP STARTED")
+        print("=" * 60)
+        print(f"Difficulty: {difficulty}")
+        print(f"Max iterations: {max_iterations or 'unlimited'}")
+        print()
+        
+        while self.running:
+            if max_iterations and iteration >= max_iterations:
+                break
+            
+            iteration += 1
+            print(f"\n--- Iteration {iteration} ---")
+            
+            # 1. Задача
+            task = self.task_gen.generate(difficulty)
+            print(f"Task: {task['task']}")
+            self.stats["tasks_generated"] += 1
+            
+            # 2. Код
+            result = self.code_gen.generate(task["task"])
+            if not result.get("valid"):
+                print(f"  Code generation failed")
+                self.stats["code_failed"] += 1
+                continue
+            
+            code = result["code"]
+            print(f"  Code generated ({len(code)} chars)")
+            
+            # 3. Тесты
+            tests = self.test_gen.generate(task["task"], code)
+            
+            # 4. Запуск
+            run_result = self.debugger.run_sandbox(code)
+            
+            if run_result.get("success"):
+                # 5a. Успех
+                print(f"  ✅ SUCCESS")
+                self.stats["code_success"] += 1
+                
+                # 6. Рефакторинг
+                ref = self.refactorer.full_refactor(code)
+                final_code = ref.get("final", code)
+                
+                # 7. Сохранение
+                self._save_success(task, final_code)
+                self.stats["knowledge_added"] += 1
+                
+            else:
+                # 5b. Ошибка
+                print(f"  ❌ Error: {run_result['error_type']}")
+                self.stats["code_failed"] += 1
+                
+                # 6. Анализ
+                analysis = self.debugger.analyze_error(run_result)
+                print(f"  Analysis: {analysis['suggestions']}")
+                
+                # 7. Сохранение в unknown
+                self.unknown.add(
+                    content=f"Task: {task['task']}\nError: {run_result['error']}",
+                    source="self_learning",
+                )
+            
+            # 8. Триггер консолидации
+            if self.stats["knowledge_added"] % 10 == 0 and self.stats["knowledge_added"] > 0:
+                print(f"\n  🔄 Trigger: consolidation (10+ new)")
+                self.consolidator.full_cycle()
+            
+            # 9. Триггер LoRA
+            if len(self.unknown.list_all(status="pending")) >= 20:
+                print(f"\n  🔄 Trigger: LoRA fine-tune (20+ unknown)")
+                self._finetune_on_unknown()
+        
+        print()
+        print("=" * 60)
+        print("SELF-LEARNING LOOP STOPPED")
+        print("=" * 60)
+        print(f"Stats: {self.stats}")
+        return self.stats
+    
+    def stop(self):
+        """Останавливает цикл."""
+        self.running = False
+    
+    def _save_success(self, task, code):
+        """Сохраняет успешный код."""
+        # 1. В VectorStore
+        self.vstore.add_documents(
+            documents=[f"Задача: {task['task']}\nКод:\n{code}"],
+            metadatas=[{
+                "source": "self_learning",
+                "task": task["task"],
+                "difficulty": task["difficulty"],
+                "type": "solved_task",
+            }],
+            collection="knowledge_coding",
+        )
+        
+        # 2. В knowledge_block
+        block_id = f"block_self_learn_{int(time.time())}"
+        # ... создание блока
+    
+    def _finetune_on_unknown(self):
+        """Fine-tune LoRA на unknown."""
+        # 1. Собираем unknown
+        unknown_records = self.unknown.list_all(status="pending")
+        
+        # 2. Готовим данные
+        data = [r["content"] for r in unknown_records]
+        
+        # 3. LoRA
+        self.lora.train(data, adapter="coding_unknown")
+        
+        # 4. Retrospection
+        retrospection.analyze_all()
+4. Команды в чате
+python
+# /self-learn start [difficulty] [max_iterations]
+# /self-learn stop
+# /self-learn status
+# /self-learn stats
+Пример:
+
+text
+> /self-learn start easy 100
+SELF-LEARNING LOOP STARTED
+Difficulty: easy
+Max iterations: 100
+
+--- Iteration 1 ---
+Task: напиши функцию для сложения двух чисел
+  Code generated (45 chars)
+  ✅ SUCCESS
+...
+📊 Что это даёт
+Romul учится сам — без участия пользователя.
+
+Наполняет базу — успешные примеры → knowledge_coding.
+
+Учится на ошибках — ошибки → unknown → LoRA.
+
+Растёт бесконечно — цикл не останавливается.
+
+Улучшает качество — с каждой итерацией больше примеров.
+
+⚠️ Ограничения (CPU)
+Медленно — LLM-генерация на CPU: 10–30 сек на задачу.
+
+Мало итераций — 100 задач = ~30–60 минут.
+
+LoRA — на CPU 30–60 минут на fine-tune.
+
+Решение: запускать ночью (пока спишь).
+
+🗺️ ОБНОВЛЁННЫЙ ROADMAP
+Фаза 1. GPU-масштабирование (v3.0) — позже
+Фаза 2. RAG с instruct-LLM (v3.1) — позже
+Фаза 3. Knowledge Graph (v3.2) — CPU
+Фаза 4. Multi-modal (v3.3) — позже
+Фаза 5. Auto-training (v3.4) — CPU
+Триггеры консолидации
+
+Каскад дообучения
+
+Повторное хранение
+
+Фаза 6. Temporal Knowledge (v3.5) — CPU
+Временная ось
+
+Сравнение «было/стало»
+
+Фаза 7. Auto-sorting (v3.6) — CPU
+AutoSorter
+
+Автосоздание адаптеров
+
+Фаза 8. Financial Macro (v3.7) — CPU
+Макро-модель
+
+VAR, LSTM
+
+Фаза 9. Self-Learning Code (v3.8) — CPU 🔥 НОВОЕ
+TaskGenerator
+
+TestGenerator
+
+SelfLearningLoop
+
+Бесконечный цикл
+
+Фаза 10. Scientific Discovery (v3.9) — CPU
+Creative Discovery
+
+Генерация гипотез
+
+Фаза 11. Self-Reflection (v4.0) — CPU
+Анализ своих ответов
+
+Метапознание
+
+Фаза 12. Distributed (v4.5) — позже (GPU)
+🎯 ПЛАН РАБОТЫ (CPU-версия)
+Версия	Что	Время
+v3.0	Auto-training (триггеры)	1–2 сессии
+v3.1	Temporal Knowledge	1–2 сессии
+v3.2	Auto-sorting	1–2 сессии
+v3.3	Financial Macro	2–3 сессии
+v3.4	Self-Learning Code	2–3 сессии
+v3.5	Scientific Discovery	2–3 сессии
+v3.6	Self-Reflection	1–2 сессии
+v3.7	Knowledge Graph	2 сессии
+v4.0	Multi-modal	позже
+Всё на CPU. GPU — когда появится.
+
+📋 ЧТО ДЕЛАЕМ ПРЯМО СЕЙЧАС
+Рекомендую начать с v3.0 (Auto-training) — это фундамент для всего остального.
+
+Почему:
+
+Триггеры — нужны для Self-Learning.
+
+Каскад дообучения — нужен для Auto-sorting.
+
+Повторное хранение — нужно для Financial Macro.
+
+Без этого — Self-Learning не будет работать.
+
+Порядок:
+
+text
+v3.0 Auto-training → v3.4 Self-Learning → остальное
+Скажи, с чего начинаем. 🚀
+
+Промт сохрани — это твоя карта Romul. 📜

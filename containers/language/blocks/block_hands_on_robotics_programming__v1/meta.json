@@ -1,0 +1,13 @@
+{
+  "id": "block_hands_on_robotics_programming__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Hands-On Robotics Programming with C++ _ Leverage Raspberry -- Dinesh Tavasalkar -- Packt Publishing, Birmingham, UK, 2019 -- Packt Publishing, -- isbn13 9781783551798 -- 39fad11850e4dcc6ffe9a5a8ddc81098 -- Anna’s ",
+  "source": "Hands-On Robotics Programming with C++ _ Leverage Raspberry -- Dinesh Tavasalkar -- Packt Publishing, Birmingham, UK, 2019 -- Packt Publishing, -- isbn13 9781783551798 -- 39fad11850e4dcc6ffe9a5a8ddc81098 -- Anna’s .pdf",
+  "topic": "coding",
+  "chunks": 415,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_гвозденко_а_а_страхование_2006_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Гвозденко А. А. - Страхование - 2006",
+  "source": "Гвозденко А. А. - Страхование - 2006.pdf",
+  "topic": "finance",
+  "chunks": 1641,
+  "importance": 0.7,
+  "links": []
+}

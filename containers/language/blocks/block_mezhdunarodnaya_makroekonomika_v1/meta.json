@@ -1,0 +1,13 @@
+{
+  "id": "block_mezhdunarodnaya_makroekonomika_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Mezhdunarodnaya_makroekonomika_teoria_i_politika_Kholopov_A_V",
+  "source": "Mezhdunarodnaya_makroekonomika_teoria_i_politika_Kholopov_A_V.pdf",
+  "topic": "finance",
+  "chunks": 318,
+  "importance": 0.7,
+  "links": []
+}

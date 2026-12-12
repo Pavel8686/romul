@@ -1,0 +1,20 @@
+{
+  "links": [
+    {
+      "source": "block_llm_v1",
+      "target": "block_lm_bpe_v1",
+      "type": "excitatory",
+      "weight": 0.7,
+      "last_used": "2026-10-18",
+      "reason": "альтернативная генерация текста"
+    },
+    {
+      "source": "block_llm_v1",
+      "target": "block_rag_v1",
+      "type": "inhibitory",
+      "weight": 0.8,
+      "last_used": "2026-10-18",
+      "reason": "НЕ используется в RAG — модель не instruct, галлюцинирует"
+    }
+  ]
+}

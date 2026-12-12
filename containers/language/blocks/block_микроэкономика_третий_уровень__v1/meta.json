@@ -1,0 +1,13 @@
+{
+  "id": "block_микроэкономика_третий_уровень__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-31",
+  "version": "v1.1",
+  "description": "Знания из источника: Микроэкономика - третий уровень_Бусыгин",
+  "source": "Микроэкономика - третий уровень_Бусыгин.PDF",
+  "topic": "finance",
+  "chunks": 2552,
+  "importance": 0.7,
+  "links": []
+}

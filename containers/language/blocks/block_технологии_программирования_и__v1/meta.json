@@ -1,0 +1,13 @@
+{
+  "id": "block_технологии_программирования_и__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Технологии программирования и компьютерный практикум на -- Карякин М_ И_ -- Russia, Russian Federation -- Yuzhny`j federal`ny`j universitet -- isbn13 9785927541089 -- 25195fa220889344dd5a07ecabb42395 -- Anna’s Arch",
+  "source": "Технологии программирования и компьютерный практикум на -- Карякин М_ И_ -- Russia, Russian Federation -- Yuzhny`j federal`ny`j universitet -- isbn13 9785927541089 -- 25195fa220889344dd5a07ecabb42395 -- Anna’s Arch.pdf",
+  "topic": "coding",
+  "chunks": 364,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_уровень_русской_жизни_а_также__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Уровень русской жизни (а также американской)",
+  "source": "Уровень русской жизни (а также американской).pdf",
+  "topic": "finance",
+  "chunks": 1712,
+  "importance": 0.7,
+  "links": []
+}

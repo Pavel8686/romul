@@ -1,0 +1,15 @@
+{
+  "id": "block_scheduler_v1",
+  "type": "skill_block",
+  "container": "finance",
+  "created": "2026-10-18",
+  "version": "v2.0",
+  "description": "Планировщик фоновых задач: обновление котировок, консолидация",
+  "source": "scripts/scheduler.py",
+  "api": ["add_job", "start", "stop", "run_once", "list_jobs"],
+  "importance": 0.9,
+  "links": [
+    {"to": "block_market_data_v1", "reason": "обновляет котировки по расписанию"},
+    {"to": "block_consolidator_v1", "reason": "запускает консолидацию ночью"}
+  ]
+}

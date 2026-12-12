@@ -1,0 +1,13 @@
+{
+  "id": "block_economic_history_world_6_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: economic_history_world_6",
+  "source": "economic_history_world_6.pdf",
+  "topic": "finance",
+  "chunks": 1102,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_введение_в_научный_python__час_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Введение в научный Python_ Часть 1 -- Доля П_Г_ -- 2016 -- Харьковский Национальный Университет -- 14e220213dd2e56ac0c0aad65b77ba3d -- Anna’s Archive",
+  "source": "Введение в научный Python_ Часть 1 -- Доля П_Г_ -- 2016 -- Харьковский Национальный Университет -- 14e220213dd2e56ac0c0aad65b77ba3d -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 600,
+  "importance": 0.7,
+  "links": []
+}

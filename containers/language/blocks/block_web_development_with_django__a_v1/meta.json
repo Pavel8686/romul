@@ -1,0 +1,13 @@
+{
+  "id": "block_web_development_with_django__a_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Web Development with Django_ A definitive guide to building -- Ben Shaw, Saurabh Badhwar, Chris Guest, Bharath Chandra K_ -- 2nd, 2023 -- Packt -- isbn13 9781803230603 -- aef403162871fbecc723da689014ff81 -- Anna’s ",
+  "source": "Web Development with Django_ A definitive guide to building -- Ben Shaw, Saurabh Badhwar, Chris Guest, Bharath Chandra K_ -- 2nd, 2023 -- Packt -- isbn13 9781803230603 -- aef403162871fbecc723da689014ff81 -- Anna’s .pdf",
+  "topic": "coding",
+  "chunks": 1639,
+  "importance": 0.7,
+  "links": []
+}

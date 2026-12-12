@@ -1,0 +1,13 @@
+{
+  "id": "block_otraslevoye_upravleniye_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: otraslevoye_upravleniye",
+  "source": "otraslevoye_upravleniye.pdf",
+  "topic": "finance",
+  "chunks": 715,
+  "importance": 0.7,
+  "links": []
+}

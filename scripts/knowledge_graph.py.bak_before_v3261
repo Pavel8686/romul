@@ -1,0 +1,324 @@
+"""
+knowledge_graph.py
+v3.7 — KnowledgeGraph. Контейнер meta. Версия Romul v3.7.
+
+Граф связей между сущностями.
+"""
+
+import sys
+import json
+import re
+from pathlib import Path
+from datetime import datetime
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import networkx as nx
+from vector_store import VectorStore
+
+
+# Сущности (словарь)
+ENTITIES = {
+    "цб": "ЦБ РФ",
+    "центральный банк": "ЦБ РФ",
+    "банк россии": "ЦБ РФ",
+    "ключевая ставка": "Ключевая ставка",
+    "ставка": "Ключевая ставка",
+    "инфляция": "Инфляция",
+    "рубль": "Рубль",
+    "доллар": "Доллар",
+    "евро": "Евро",
+    "нефть": "Нефть",
+    "ввп": "ВВП",
+    "безработица": "Безработица",
+    "rsi": "RSI",
+    "macd": "MACD",
+    "фондовый рынок": "Фондовый рынок",
+    "акция": "Акции",
+    "облигация": "Облигации",
+    "вклад": "Вклады",
+    "инвестиция": "Инвестиции",
+}
+
+# Типы связей
+RELATIONS = {
+    "влияет на": "influences",
+    "влияет": "influences",
+    "устанавливает": "sets",
+    "определяет": "sets",
+    "зависит от": "depends_on",
+    "связан с": "related_to",
+    "растёт": "grows",
+    "падает": "falls",
+    "повышается": "increases",
+    "понижается": "decreases",
+}
+
+
+class KnowledgeGraph:
+    """Граф знаний Romul."""
+
+    def __init__(self, root=None):
+        if root is None:
+            root = Path(__file__).resolve().parent.parent
+        self.root = Path(root)
+        self.vstore = VectorStore(self.root)
+        self.graph = nx.DiGraph()
+        self.graph_path = self.root / "containers" / "meta" / "knowledge_graph.json"
+        self.graph_path.parent.mkdir(parents=True, exist_ok=True)
+        self._load_graph()
+
+    def _load_graph(self):
+        """Загружает граф из файла."""
+        if self.graph_path.exists():
+            with open(self.graph_path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            for node in data.get("nodes", []):
+                self.graph.add_node(node)
+            for edge in data.get("edges", []):
+                self.graph.add_edge(
+                    edge["source"], edge["target"],
+                    relation=edge["relation"],
+                    weight=edge.get("weight", 1.0),
+                )
+
+    def _save_graph(self):
+        """Сохраняет граф в файл."""
+        data = {
+            "nodes": list(self.graph.nodes()),
+            "edges": [
+                {
+                    "source": u,
+                    "target": v,
+                    "relation": d.get("relation", "related_to"),
+                    "weight": d.get("weight", 1.0),
+                }
+                for u, v, d in self.graph.edges(data=True)
+            ],
+            "meta": {
+                "total_nodes": self.graph.number_of_nodes(),
+                "total_edges": self.graph.number_of_edges(),
+                "last_updated": datetime.now().isoformat(),
+            },
+        }
+        with open(self.graph_path, "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=2)
+
+    # =========================================================
+    # Извлечение сущностей
+    # =========================================================
+
+    def extract_entities(self, text):
+        """Извлекает сущности из текста (по корню)."""
+        text_lower = text.lower()
+        found = set()
+
+        for keyword, entity in ENTITIES.items():
+            # Ищем по корню (первые 4 символа)
+            root = keyword[:4] if len(keyword) >= 4 else keyword
+            if root in text_lower:
+                found.add(entity)
+
+        return list(found)
+
+    # =========================================================
+    # Извлечение связей
+    # =========================================================
+
+    def extract_relations(self, text):
+        """Извлекает связи из текста (упрощённо)."""
+        text_lower = text.lower()
+        entities = self.extract_entities(text)
+        relations = []
+
+        # Простые паттерны
+        for rel_keyword, rel_type in RELATIONS.items():
+            if rel_keyword not in text_lower:
+                continue
+            # Находим позиции сущностей
+            positions = []
+            for e in entities:
+                # Ищем корень сущности в тексте
+                for keyword, entity in ENTITIES.items():
+                    if entity == e:
+                        root = keyword[:4] if len(keyword) >= 4 else keyword
+                        pos = text_lower.find(root)
+                        if pos >= 0:
+                            positions.append((pos, e))
+                            break
+
+            # Сортируем по позиции
+            positions.sort()
+
+            # Если есть 2+ сущности — связываем
+            if len(positions) >= 2:
+                for i in range(len(positions) - 1):
+                    relations.append({
+                        "source": positions[i][1],
+                        "target": positions[i+1][1],
+                        "relation": rel_type,
+                        "original": f"{positions[i][1]} {rel_keyword} {positions[i+1][1]}",
+                    })
+
+        # Fallback: co-occurrence
+        if len(entities) >= 2 and not relations:
+            for i, e1 in enumerate(entities):
+                for e2 in entities[i+1:]:
+                    relations.append({
+                        "source": e1,
+                        "target": e2,
+                        "relation": "related_to",
+                        "original": "co-occurrence",
+                    })
+
+        return relations
+
+    def _match_entity(self, text):
+        """Ищет сущность по тексту."""
+        text_lower = text.lower()
+        for keyword, entity in ENTITIES.items():
+            if keyword in text_lower:
+                return entity
+        return None
+
+    # =========================================================
+    # Построение графа
+    # =========================================================
+
+    def add_from_text(self, text):
+        """Добавляет знания из текста в граф."""
+        entities = self.extract_entities(text)
+        relations = self.extract_relations(text)
+
+        added_nodes = 0
+        added_edges = 0
+
+        for e in entities:
+            if not self.graph.has_node(e):
+                self.graph.add_node(e)
+                added_nodes += 1
+
+        for r in relations:
+            if not self.graph.has_edge(r["source"], r["target"]):
+                self.graph.add_edge(
+                    r["source"], r["target"],
+                    relation=r["relation"],
+                    weight=1.0,
+                )
+                added_edges += 1
+
+        self._save_graph()
+        return {
+            "entities": entities,
+            "relations": relations,
+            "added_nodes": added_nodes,
+            "added_edges": added_edges,
+        }
+
+    # =========================================================
+    # Выводы
+    # =========================================================
+
+    def find_path(self, source, target):
+        """Ищет путь между сущностями."""
+        if source not in self.graph or target not in self.graph:
+            return None
+        try:
+            path = nx.shortest_path(self.graph, source, target)
+            return path
+        except nx.NetworkXNoPath:
+            return None
+
+    def get_neighbors(self, node):
+        """Соседи узла."""
+        if node not in self.graph:
+            return {"incoming": [], "outgoing": []}
+        return {
+            "incoming": list(self.graph.predecessors(node)),
+            "outgoing": list(self.graph.successors(node)),
+        }
+
+    def infer(self, entity):
+        """Выводы по сущности."""
+        if entity not in self.graph:
+            return {"error": f"Сущность '{entity}' не найдена"}
+
+        neighbors = self.get_neighbors(entity)
+
+        return {
+            "entity": entity,
+            "incoming": neighbors["incoming"],
+            "outgoing": neighbors["outgoing"],
+            "influence_count": len(neighbors["outgoing"]),
+            "depends_on_count": len(neighbors["incoming"]),
+        }
+
+    # =========================================================
+    # Статистика
+    # =========================================================
+
+    def stats(self):
+        """Статистика графа."""
+        return {
+            "nodes": self.graph.number_of_nodes(),
+            "edges": self.graph.number_of_edges(),
+            "density": round(nx.density(self.graph), 4) if self.graph.number_of_nodes() > 1 else 0,
+            "top_nodes": sorted(
+                self.graph.degree, key=lambda x: x[1], reverse=True
+            )[:5] if self.graph.number_of_nodes() > 0 else [],
+        }
+
+
+if __name__ == "__main__":
+    print("=" * 60)
+    print("Тест KnowledgeGraph")
+    print("=" * 60)
+
+    kg = KnowledgeGraph()
+
+    # Тестовые тексты
+    texts = [
+        "ЦБ РФ устанавливает ключевую ставку",
+        "Ключевая ставка влияет на курс рубля",
+        "Курс рубля влияет на инфляцию",
+        "Инфляция влияет на ключевую ставку",
+        "Рост цен на нефть укрепляет рубль",
+        "RSI показывает перекупленность акций",
+        "MACD влияет на решение о покупке облигаций",
+    ]
+
+    print("\n--- 1. Добавление знаний ---")
+    for text in texts:
+        result = kg.add_from_text(text)
+        print(f"  '{text[:50]}...'")
+        print(f"    Сущности: {result['entities']}")
+        print(f"    Связи: {len(result['relations'])}, "
+              f"узлов +{result['added_nodes']}, рёбер +{result['added_edges']}")
+
+    # 2. Путь
+    print("\n--- 2. Поиск пути ---")
+    path = kg.find_path("ЦБ РФ", "Инфляция")
+    if path:
+        print(f"  ЦБ РФ → Инфляция: {' → '.join(path)}")
+    else:
+        print("  Путь не найден")
+
+    # 3. Соседи
+    print("\n--- 3. Соседи 'Рубль' ---")
+    neighbors = kg.get_neighbors("Рубль")
+    print(f"  Входящие: {neighbors['incoming']}")
+    print(f"  Исходящие: {neighbors['outgoing']}")
+
+    # 4. Вывод
+    print("\n--- 4. Вывод по 'Ключевая ставка' ---")
+    inference = kg.infer("Ключевая ставка")
+    print(f"  {json.dumps(inference, ensure_ascii=False, indent=2)}")
+
+    # 5. Статистика
+    print("\n--- 5. Статистика ---")
+    print(f"  {kg.stats()}")
+
+    print()
+    print("=" * 60)
+    print("KnowledgeGraph работает.")
+    print("=" * 60)

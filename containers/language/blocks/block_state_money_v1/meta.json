@@ -1,0 +1,13 @@
+{
+  "id": "block_state_money_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: state_money",
+  "source": "state_money.pdf",
+  "topic": "finance",
+  "chunks": 426,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,15 @@
+﻿import sqlite3, sys
+path = sys.argv[1] if len(sys.argv) > 1 else "data/finance.db"
+c = sqlite3.connect(path)
+cur = c.cursor()
+cur.execute("SELECT name FROM sqlite_master WHERE type='table'")
+print("tables:", cur.fetchall())
+cur.execute("SELECT COUNT(*), MIN(date), MAX(date) FROM prices")
+print("prices:", cur.fetchone())
+cur.execute("PRAGMA table_info(prices)")
+print("cols:", [r[1] for r in cur.fetchall()])
+cur.execute("SELECT ticker, COUNT(*) FROM prices GROUP BY ticker")
+print("tickers:", cur.fetchall())
+cur.execute("SELECT * FROM prices ORDER BY date LIMIT 3")
+print("head:", cur.fetchall())
+c.close()

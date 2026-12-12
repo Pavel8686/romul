@@ -1,0 +1,13 @@
+{
+  "id": "block_how_to_calculate_options_price_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: How_to_Calculate_Options_Prices_and_Their_Greek",
+  "source": "How_to_Calculate_Options_Prices_and_Their_Greek.pdf",
+  "topic": "finance",
+  "chunks": 558,
+  "importance": 0.7,
+  "links": []
+}

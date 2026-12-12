@@ -1,0 +1,13 @@
+{
+  "id": "block_полная_энциклопедия_графически_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Полная энциклопедия графических ценовых моделей -- Томас Н_ Булковски -- 2009 -- SmartBook -- isbn13 9785979101576 -- 817da1dd2d288045cfbcfbf644d429ec -- Anna’s Archive",
+  "source": "Полная энциклопедия графических ценовых моделей -- Томас Н_ Булковски -- 2009 -- SmartBook -- isbn13 9785979101576 -- 817da1dd2d288045cfbcfbf644d429ec -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 12731,
+  "importance": 0.7,
+  "links": []
+}

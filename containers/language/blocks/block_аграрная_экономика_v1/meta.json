@@ -1,0 +1,13 @@
+{
+  "id": "block_аграрная_экономика_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Аграрная экономика",
+  "source": "Аграрная экономика.pdf",
+  "topic": "finance",
+  "chunks": 1421,
+  "importance": 0.7,
+  "links": []
+}

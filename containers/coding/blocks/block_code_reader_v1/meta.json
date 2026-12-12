@@ -1,0 +1,18 @@
+{
+  "id": "block_code_reader_v1",
+  "type": "skill_block",
+  "container": "coding",
+  "created": "2026-10-18",
+  "version": "v2.5",
+  "description": "Чтение Python-кода через AST: функции, классы, импорты",
+  "source": "scripts/code_reader.py",
+  "api": ["parse_file", "ingest_file", "ingest_directory"],
+  "extracts": ["functions", "classes", "imports", "docstrings"],
+  "complexity_levels": ["simple", "medium", "complex"],
+  "language": "python",
+  "importance": 0.95,
+  "links": [
+    {"to": "block_vector_store_v1", "reason": "загружает код в векторную базу"},
+    {"to": "block_knowledge_reader_v1", "reason": "аналог для текста"}
+  ]
+}

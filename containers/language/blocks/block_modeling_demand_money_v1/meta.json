@@ -1,0 +1,13 @@
+{
+  "id": "block_modeling_demand_money_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: modeling_demand_money",
+  "source": "modeling_demand_money.pdf",
+  "topic": "finance",
+  "chunks": 313,
+  "importance": 0.7,
+  "links": []
+}

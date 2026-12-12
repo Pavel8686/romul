@@ -1,0 +1,21 @@
+{
+  "id": "block_self_improve_v1",
+  "type": "skill_block",
+  "container": "meta",
+  "created": "2026-10-15",
+  "version": "v1.0",
+  "description": "Самоулучшение: self-eval, auto-tune, active learning",
+  "source": "scripts/self_eval.py + scripts/auto_tune.py + scripts/active_learn.py",
+  "artifacts": [
+    "containers/meta/reports/demo_20261015_180435.json"
+  ],
+  "api": {
+    "SelfEvaluator": ["evaluate_text", "evaluate_self_consistency"],
+    "AutoTuner": ["grid_search", "save_report"]
+  },
+  "importance": 1.0,
+  "links": [
+    {"to": "block_memory_v1", "reason": "читает память для self-consistency"},
+    {"to": "block_core_v1", "reason": "часть метапознания"}
+  ]
+}

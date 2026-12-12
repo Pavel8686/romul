@@ -1,0 +1,13 @@
+{
+  "id": "block_mobile_robot_programming___adv_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Mobile Robot Programming _ Adventures in Python and C -- Thomas Bräunl -- 2, 2023 -- Springer International Publishing AG -- isbn13 9783031327964 -- abd91fa8e1218adb33ae7a7e61c729a5 -- Anna’s Archive",
+  "source": "Mobile Robot Programming _ Adventures in Python and C -- Thomas Bräunl -- 2, 2023 -- Springer International Publishing AG -- isbn13 9783031327964 -- abd91fa8e1218adb33ae7a7e61c729a5 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 427,
+  "importance": 0.7,
+  "links": []
+}

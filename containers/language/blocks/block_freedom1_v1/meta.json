@@ -1,0 +1,13 @@
+{
+  "id": "block_freedom1_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: freedom1",
+  "source": "freedom1.pdf",
+  "topic": "finance",
+  "chunks": 469,
+  "importance": 0.7,
+  "links": []
+}

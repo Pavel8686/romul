@@ -1,0 +1,13 @@
+{
+  "id": "block_ekonomicheskie_tsikly_i_natsio_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ekonomicheskie_tsikly_i_natsional_dohod",
+  "source": "ekonomicheskie_tsikly_i_natsional_dohod.pdf",
+  "topic": "finance",
+  "chunks": 1904,
+  "importance": 0.7,
+  "links": []
+}

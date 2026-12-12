@@ -1,0 +1,13 @@
+{
+  "id": "block_guidelines_organization_of_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: guidelines_organization_of",
+  "source": "guidelines_organization_of.pdf",
+  "topic": "finance",
+  "chunks": 1393,
+  "importance": 0.7,
+  "links": []
+}

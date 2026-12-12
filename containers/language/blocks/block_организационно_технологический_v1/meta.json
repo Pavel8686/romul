@@ -1,0 +1,13 @@
+{
+  "id": "block_организационно_технологический_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-31",
+  "version": "v1.1",
+  "description": "Знания из источника: Организационно-технологический подход к макроэкономическим -- Зазнобин В_М_, Ефимов В_А_ -- b373b098b1f740dcd6cb9eaa5ebc03e2 -- Anna’s Archive",
+  "source": "Организационно-технологический подход к макроэкономическим -- Зазнобин В_М_, Ефимов В_А_ -- b373b098b1f740dcd6cb9eaa5ebc03e2 -- Anna’s Archive.pdf",
+  "topic": "finance",
+  "chunks": 152,
+  "importance": 0.7,
+  "links": []
+}

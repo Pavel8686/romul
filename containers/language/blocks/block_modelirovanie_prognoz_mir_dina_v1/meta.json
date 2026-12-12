@@ -1,0 +1,13 @@
+{
+  "id": "block_modelirovanie_prognoz_mir_dina_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: modelirovanie_prognoz_mir_dinamiki0",
+  "source": "modelirovanie_prognoz_mir_dinamiki0.pdf",
+  "topic": "finance",
+  "chunks": 588,
+  "importance": 0.7,
+  "links": []
+}

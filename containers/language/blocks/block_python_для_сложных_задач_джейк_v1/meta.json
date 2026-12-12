@@ -1,0 +1,13 @@
+{
+  "id": "block_python_для_сложных_задач_джейк_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Python для сложных задач -- Джейк Вандер Плас -- 2, 2024 -- Спринт Бук -- isbn13 9786010835641 -- 0d8287b5dd4443a54b26bdb902f2d9fb -- Anna’s Archive",
+  "source": "Python для сложных задач -- Джейк Вандер Плас -- 2, 2024 -- Спринт Бук -- isbn13 9786010835641 -- 0d8287b5dd4443a54b26bdb902f2d9fb -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1233,
+  "importance": 0.7,
+  "links": []
+}

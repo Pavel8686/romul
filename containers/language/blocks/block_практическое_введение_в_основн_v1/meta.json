@@ -1,0 +1,13 @@
+{
+  "id": "block_практическое_введение_в_основн_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Практическое введение в основные библиотеки и фреймворки -- Мурат Дурмус -- 2023 -- 102ffee954b6f0cd776f5ee96bcff356 -- Anna’s Archive",
+  "source": "Практическое введение в основные библиотеки и фреймворки -- Мурат Дурмус -- 2023 -- 102ffee954b6f0cd776f5ee96bcff356 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 249,
+  "importance": 0.7,
+  "links": []
+}

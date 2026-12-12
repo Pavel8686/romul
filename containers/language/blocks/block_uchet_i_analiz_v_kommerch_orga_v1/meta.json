@@ -1,0 +1,13 @@
+{
+  "id": "block_uchet_i_analiz_v_kommerch_orga_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: uchet_i_analiz_v_kommerch_organizatsii",
+  "source": "uchet_i_analiz_v_kommerch_organizatsii.pdf",
+  "topic": "finance",
+  "chunks": 1054,
+  "importance": 0.7,
+  "links": []
+}

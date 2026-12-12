@@ -1,0 +1,13 @@
+{
+  "id": "block_scientific_visualization__pyth_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: Scientific Visualization_ Python + Matplotlib 2 -- Nicolas P_ Rougier -- SCIENTIFIC PYTHON, 2, 2021 -- Roboto, Source Serif Pro & Source Code pro -- isbn13 9782957990108 -- 6a7e1d27312ed60b612a0a2c632cf3b7 -- Anna’",
+  "source": "Scientific Visualization_ Python + Matplotlib 2 -- Nicolas P_ Rougier -- SCIENTIFIC PYTHON, 2, 2021 -- Roboto, Source Serif Pro & Source Code pro -- isbn13 9782957990108 -- 6a7e1d27312ed60b612a0a2c632cf3b7 -- Anna’.pdf",
+  "topic": "coding",
+  "chunks": 479,
+  "importance": 0.7,
+  "links": []
+}

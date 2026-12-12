@@ -1,0 +1,13 @@
+{
+  "id": "block_history_economy_foreign_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: history_economy_foreign",
+  "source": "history_economy_foreign.pdf",
+  "topic": "finance",
+  "chunks": 746,
+  "importance": 0.7,
+  "links": []
+}

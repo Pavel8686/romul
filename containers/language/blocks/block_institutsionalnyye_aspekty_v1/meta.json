@@ -1,0 +1,13 @@
+{
+  "id": "block_institutsionalnyye_aspekty_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: institutsionalnyye_aspekty",
+  "source": "institutsionalnyye_aspekty.pdf",
+  "topic": "finance",
+  "chunks": 810,
+  "importance": 0.7,
+  "links": []
+}

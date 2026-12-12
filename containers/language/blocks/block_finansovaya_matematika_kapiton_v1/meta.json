@@ -1,0 +1,13 @@
+{
+  "id": "block_finansovaya_matematika_kapiton_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: finansovaya_matematika_kapitonenko",
+  "source": "finansovaya_matematika_kapitonenko.pdf",
+  "topic": "finance",
+  "chunks": 317,
+  "importance": 0.7,
+  "links": []
+}

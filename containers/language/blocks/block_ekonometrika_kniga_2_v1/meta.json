@@ -1,0 +1,13 @@
+{
+  "id": "block_ekonometrika_kniga_2_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ekonometrika_kniga_2",
+  "source": "ekonometrika_kniga_2.pdf",
+  "topic": "finance",
+  "chunks": 1354,
+  "importance": 0.7,
+  "links": []
+}

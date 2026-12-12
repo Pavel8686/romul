@@ -1,0 +1,13 @@
+{
+  "id": "block_v_pustynyu_i_obratno_mirvis_ay_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: v_pustynyu_i_obratno_mirvis_ayas",
+  "source": "v_pustynyu_i_obratno_mirvis_ayas.pdf",
+  "topic": "finance",
+  "chunks": 654,
+  "importance": 0.7,
+  "links": []
+}

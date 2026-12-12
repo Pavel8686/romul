@@ -1,0 +1,13 @@
+{
+  "id": "block_practical_business_analytics_u_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Practical Business Analytics Using R and Python_ Solve -- Umesh R_ Hodeghatta, Umesha Nayak -- 2nd ed, Berkley, 2023 -- Apress L_ P_ -- isbn13 9781484287538 -- 1a8a43aff55d8c64feca6897800b3f1c -- Anna’s Archive",
+  "source": "Practical Business Analytics Using R and Python_ Solve -- Umesh R_ Hodeghatta, Umesha Nayak -- 2nd ed, Berkley, 2023 -- Apress L_ P_ -- isbn13 9781484287538 -- 1a8a43aff55d8c64feca6897800b3f1c -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1395,
+  "importance": 0.7,
+  "links": []
+}

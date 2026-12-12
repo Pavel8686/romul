@@ -1,0 +1,13 @@
+{
+  "id": "block_предварительная_подготовка_дан_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Предварительная подготовка данных в Python_ Том 2_ План, -- Артем Груздев -- 2023 -- ДМК Пресс -- isbn13 9785937001771 -- f8ed27c94f1a1106e0a97a21c2e2f6bb -- Anna’s Archive (1)",
+  "source": "Предварительная подготовка данных в Python_ Том 2_ План, -- Артем Груздев -- 2023 -- ДМК Пресс -- isbn13 9785937001771 -- f8ed27c94f1a1106e0a97a21c2e2f6bb -- Anna’s Archive (1).pdf",
+  "topic": "coding",
+  "chunks": 1768,
+  "importance": 0.7,
+  "links": []
+}

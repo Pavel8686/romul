@@ -1,0 +1,13 @@
+{
+  "id": "block_zagadka_ekonomicheskogo_rosta_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: zagadka_ekonomicheskogo_rosta",
+  "source": "zagadka_ekonomicheskogo_rosta.pdf",
+  "topic": "finance",
+  "chunks": 546,
+  "importance": 0.7,
+  "links": []
+}

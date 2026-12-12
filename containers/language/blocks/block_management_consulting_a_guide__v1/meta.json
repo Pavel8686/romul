@@ -1,0 +1,13 @@
+{
+  "id": "block_management_consulting_a_guide__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Management_consulting_a_guide_to_the_profession",
+  "source": "Management_consulting_a_guide_to_the_profession.pdf",
+  "topic": "finance",
+  "chunks": 3479,
+  "importance": 0.7,
+  "links": []
+}

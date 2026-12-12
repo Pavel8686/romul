@@ -1,0 +1,13 @@
+{
+  "id": "block_питер_ф_друкер_энциклопедия_ме_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Питер Ф. Друкер - Энциклопедия менеджмента - 2004",
+  "source": "Питер Ф. Друкер - Энциклопедия менеджмента - 2004.pdf",
+  "topic": "finance",
+  "chunks": 1229,
+  "importance": 0.7,
+  "links": []
+}

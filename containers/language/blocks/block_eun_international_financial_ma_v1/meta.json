@@ -1,0 +1,13 @@
+{
+  "id": "block_eun_international_financial_ma_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Eun - International Financial Management 3rd - 2004",
+  "source": "Eun - International Financial Management 3rd - 2004.pdf",
+  "topic": "finance",
+  "chunks": 2767,
+  "importance": 0.7,
+  "links": []
+}

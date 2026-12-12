@@ -1,0 +1,13 @@
+{
+  "id": "block_ek_mat_modeli_upravl_razv_otra_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ek_mat_modeli_upravl_razv_otrasl_proizv",
+  "source": "ek_mat_modeli_upravl_razv_otrasl_proizv.pdf",
+  "topic": "finance",
+  "chunks": 98,
+  "importance": 0.7,
+  "links": []
+}

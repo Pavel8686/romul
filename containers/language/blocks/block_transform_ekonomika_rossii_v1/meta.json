@@ -1,0 +1,13 @@
+{
+  "id": "block_transform_ekonomika_rossii_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: transform_ekonomika_rossii",
+  "source": "transform_ekonomika_rossii.pdf",
+  "topic": "finance",
+  "chunks": 1857,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_neform_ekonomika_ekon_sots_ana_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: neform_ekonomika_ekon_sots_analiz",
+  "source": "neform_ekonomika_ekon_sots_analiz.pdf",
+  "topic": "finance",
+  "chunks": 1449,
+  "importance": 0.7,
+  "links": []
+}

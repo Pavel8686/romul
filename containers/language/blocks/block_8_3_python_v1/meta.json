@@ -1,0 +1,13 @@
+{
+  "id": "block_8_3_python_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-24",
+  "version": "v1.1",
+  "description": "Знания из источника: 8-3_python",
+  "source": "8-3_python.pdf",
+  "topic": "coding",
+  "chunks": 196,
+  "importance": 0.7,
+  "links": []
+}

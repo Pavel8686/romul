@@ -1,0 +1,13 @@
+{
+  "id": "block_graph_powered_machine_learning_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Graph-Powered Machine Learning -- Alessandro Negro -- 1, 2021 -- _ Manning Publications -- isbn13 9781617295645 -- 33705668c119eae9d29e3cc25f79b8ec -- Anna’s Archive",
+  "source": "Graph-Powered Machine Learning -- Alessandro Negro -- 1, 2021 -- _ Manning Publications -- isbn13 9781617295645 -- 33705668c119eae9d29e3cc25f79b8ec -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 1452,
+  "importance": 0.7,
+  "links": []
+}

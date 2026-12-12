@@ -1,0 +1,30 @@
+{
+  "id": "block_generator_v1",
+  "type": "skill_block",
+  "container": "language",
+  "created": "2026-10-15",
+  "version": "v0.7",
+  "description": "Авторегрессионная генерация текста с temperature и top_k",
+  "source": "scripts/romul_v0_7_generate.py",
+  "artifacts": [
+    "logs/day/romul_v0_7_generate_report.json"
+  ],
+  "task": "text_generation",
+  "parameters": {
+    "context": 8,
+    "temperature_range": [0.3, 1.5],
+    "top_k_range": [1, 10]
+  },
+  "observations": [
+    "Низкая temperature (0.3) даёт повторы",
+    "Высокая temperature (1.5) даёт шум",
+    "Оптимум 0.5-1.0",
+    "Romul выучил паттерны буквосочетаний, но не удерживает смысл",
+    "Псевдослова типа 'сомово', 'ломи' — норма для маленького корпуса"
+  ],
+  "importance": 0.8,
+  "links": [
+    {"to": "block_lm_v1", "reason": "использует обученную LSTM-модель"},
+    {"to": "block_tokenizer_v1", "reason": "использует encode/decode"}
+  ]
+}

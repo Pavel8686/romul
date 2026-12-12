@@ -1,0 +1,13 @@
+{
+  "id": "block_python_image_processing_cookbo_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Python Image Processing Cookbook _ Over 60 Recipes to Help -- Sandipan Dey; Safari, an O'Reilly Media Company -- Packt Publishing, Birmingham, UK, -- isbn13 9781789535181 -- 323e949b15d571ac195f8c45b1f8e508 -- Anna",
+  "source": "Python Image Processing Cookbook _ Over 60 Recipes to Help -- Sandipan Dey; Safari, an O'Reilly Media Company -- Packt Publishing, Birmingham, UK, -- isbn13 9781789535181 -- 323e949b15d571ac195f8c45b1f8e508 -- Anna.pdf",
+  "topic": "coding",
+  "chunks": 723,
+  "importance": 0.7,
+  "links": []
+}

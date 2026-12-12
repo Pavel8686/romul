@@ -1,0 +1,13 @@
+{
+  "id": "block_isbn_9785932861592_unknown_180_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: isbn_9785932861592 -- Unknown -- 1800 -- Символ -- isbn13 9780596158064 -- cb3cf19b4e44daa69954e301b660d574 -- Anna’s Archive",
+  "source": "isbn_9785932861592 -- Unknown -- 1800 -- Символ -- isbn13 9780596158064 -- cb3cf19b4e44daa69954e301b660d574 -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 4514,
+  "importance": 0.7,
+  "links": []
+}

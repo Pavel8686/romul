@@ -1,0 +1,13 @@
+{
+  "id": "block_zhilishchnyj_razdatok_i_modern_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: zhilishchnyj_razdatok_i_modernizaciya_ru",
+  "source": "zhilishchnyj_razdatok_i_modernizaciya_ru.pdf",
+  "topic": "finance",
+  "chunks": 326,
+  "importance": 0.7,
+  "links": []
+}

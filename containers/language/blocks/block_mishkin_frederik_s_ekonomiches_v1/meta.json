@@ -1,0 +1,13 @@
+{
+  "id": "block_mishkin_frederik_s_ekonomiches_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-25",
+  "version": "v1.1",
+  "description": "Знания из источника: Mishkin_Frederik_S_Ekonomicheskaya_teoria_deneg",
+  "source": "Mishkin_Frederik_S_Ekonomicheskaya_teoria_deneg.pdf",
+  "topic": "finance",
+  "chunks": 3238,
+  "importance": 0.7,
+  "links": []
+}

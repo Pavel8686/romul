@@ -1,0 +1,31 @@
+{
+  "id": "block_container_system_v1",
+  "type": "core_block",
+  "container": "core",
+  "created": "2026-10-15",
+  "version": "v0.9",
+  "description": "Классы Block и Container. Программное создание блоков и контейнеров.",
+  "source": "scripts/block.py + scripts/container.py",
+  "artifacts": [],
+  "api": {
+    "Block": [
+      "create", "load", "save",
+      "add_link", "update_importance"
+    ],
+    "Container": [
+      "create", "load", "save",
+      "create_block", "get_block", "list_blocks"
+    ]
+  },
+  "block_types": [
+    "knowledge_block",
+    "skill_block",
+    "router_block",
+    "memory_block",
+    "core_block"
+  ],
+  "importance": 0.95,
+  "links": [
+    {"to": "block_core_v1", "reason": "работает вместе с ядром"}
+  ]
+}

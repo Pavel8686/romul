@@ -1,0 +1,13 @@
+{
+  "id": "block_чейз_р_производственный_и_опер_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Чейз Р. - Производственный и операционный менеджмент",
+  "source": "Чейз Р. - Производственный и операционный менеджмент.pdf",
+  "topic": "finance",
+  "chunks": 3490,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_fabozzi_frank_j_bond_markets_a_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Fabozzi_Frank_J_Bond_Markets_Analysis_and_Str",
+  "source": "Fabozzi_Frank_J_Bond_Markets_Analysis_and_Str.pdf",
+  "topic": "finance",
+  "chunks": 3073,
+  "importance": 0.7,
+  "links": []
+}

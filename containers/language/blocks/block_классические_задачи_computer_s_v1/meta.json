@@ -1,0 +1,13 @@
+{
+  "id": "block_классические_задачи_computer_s_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Классические задачи Computer Science на языке Python_ 16+ -- Дэвид Копец ; [перевела с английского Е_ Полонская] -- Библиотека программиста, 1, 2020 -- isbn13 9781617295980 -- b5f04309dcf6a1c07e2804a7dceca835 -- An",
+  "source": "Классические задачи Computer Science на языке Python_ 16+ -- Дэвид Копец ; [перевела с английского Е_ Полонская] -- Библиотека программиста, 1, 2020 -- isbn13 9781617295980 -- b5f04309dcf6a1c07e2804a7dceca835 -- An.pdf",
+  "topic": "coding",
+  "chunks": 692,
+  "importance": 0.7,
+  "links": []
+}

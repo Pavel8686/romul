@@ -1,0 +1,23 @@
+{
+  "id": "block_data_loader_v1",
+  "type": "skill_block",
+  "container": "perception",
+  "created": "2026-10-13",
+  "version": "v0.1",
+  "description": "Загрузка, EDA, разделение и нормализация датасета ирисов",
+  "source": "scripts/data_loader.py",
+  "artifacts": [
+    "data/iris_v1.npz",
+    "logs/day/iris_eda_v1.png"
+  ],
+  "metrics": {
+    "n_samples": 150,
+    "n_features": 4,
+    "n_classes": 3,
+    "train": 105,
+    "val": 23,
+    "test": 22
+  },
+  "importance": 0.5,
+  "links": []
+}

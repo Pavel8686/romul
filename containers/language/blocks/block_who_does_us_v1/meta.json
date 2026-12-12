@@ -1,0 +1,13 @@
+{
+  "id": "block_who_does_us_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: who_does_us",
+  "source": "who_does_us.pdf",
+  "topic": "finance",
+  "chunks": 235,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_essays_history_k_marxs_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: essays_history_k_marxs",
+  "source": "essays_history_k_marxs.pdf",
+  "topic": "finance",
+  "chunks": 1465,
+  "importance": 0.7,
+  "links": []
+}

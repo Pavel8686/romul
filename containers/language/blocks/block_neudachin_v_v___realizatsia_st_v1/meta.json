@@ -1,0 +1,13 @@
+{
+  "id": "block_neudachin_v_v___realizatsia_st_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Neudachin_V_V_-_Realizatsia_strategii_kompanii_Finansovy_analiz_i_modelirovanie",
+  "source": "Neudachin_V_V_-_Realizatsia_strategii_kompanii_Finansovy_analiz_i_modelirovanie.pdf",
+  "topic": "finance",
+  "chunks": 424,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,703 @@
+📋 ПРОМТ ДЛЯ ПРОДОЛЖЕНИЯ РАЗРАБОТКИ ROMUL — v3.28 (закрыт) → v3.29+
+🔑 КОНТЕКСТ ДЛЯ СЕБЯ (чтобы не забыть)
+Где мы находимся
+Дата: 2026-10-22
+Версия ядра: v3.18 (student)
+Версия проекта: v3.28 (закрыт)
+Журнал: romul_journal.md — 2457 строк
+Регрессия: tests/regression_v3.28.py — 36/36 passed
+
+Что уже сделано (v3.19–v3.28)
+Блок	Что	Чекпоинт
+v3.19	Quantum в Self-Learning (TaskGeneratorV2, 8 уровней)	models/v3.19/
+v3.20	История диалога в RAG (history=deque(maxlen=6), _expand_query)	models/v3.20/
+v3.21	SQLite events (EventsDB, 4 события: rate_hike, sanctions, oil_shock)	models/v3.21/
+v3.22	Авто-переобучение LoRA (AdapterTrainer, check_all)	models/v3.22/
+v3.23	Миграция finance.db, /events add, /macro explain, scheduler daemon	models/v3.23.1/–v3.23.4/
+v3.24.1	Реальные данные MOEX (508 записей, 254 USD + 254 EUR fixing)	models/v3.24.1/
+v3.24.2	Гибридный RAG (BM25 + cosine, score = 0.7*cos + 0.3*bm25)	models/v3.24.2a/b/
+v3.24.3	/bm25-rebuild, /rag hybrid on|off, /rag alpha	models/v3.24.3/
+v3.25.1	Confidence 2.0 (base * source * freshness * support)	models/v3.25.1/
+v3.25.1b	Фикс min_chunks — relevant = distance < 0.4	models/v3.25.1b/
+v3.25.2	SelfReflection 2.0 (4 критерия: relevance, completeness, accuracy, style)	models/v3.25.2/
+v3.25.2b	Фикс пунктуации (re.findall(r'\w+'))	models/v3.25.2b/
+v3.25.3	/reflect в чате (4 критерия)	models/v3.25.3/
+v3.26.1	KG 2.0 (spaCy + регулярки, 1141 узел, 14819 рёбер)	models/v3.26.1/
+v3.26.2	Goal-Setting (GoalManager, /goals, check_goals 86400)	models/v3.26.2/
+v3.26.3	check_daily при старте + /goals check	models/v3.26.3/
+v3.27.1	Creative Discovery (5 гипотез: граф + 8 шаблонов)	models/v3.27.1/
+v3.27.2	Temporal Knowledge 2.0 (events_timeline, temporal_graph 9 узлов, causal_timeline, impact_chain)	models/v3.27.2/
+v3.28.1	Регрессия 36/36	models/v3.28.1/
+v3.28.2	HealthMonitor 2.0 (RAG speed, BM25 cache, vstore 54516 чанков)	models/v3.28.2/
+v3.28.3	docs (architecture.md 3671, containers.md 1626, README.md 2801)	models/v3.28.3/
+Текущее состояние данных
+Компонент	Значение
+Контейнеры	12 зарегистрированных (core, perception, reasoning, language, memory, consolidation, interface, meta, vector_store, router, finance, coding) + 5 папок (general, law, medicine, psychology, science) = 17
+Блоки	65
+Связи	131
+Capabilities	221
+VectorStore	ChromaDB, 12 коллекций, 54 516 чанков (finance 41 816, coding 12 697, medicine 3)
+KG	1141 узел, 14819 рёбер (2.2 MB JSON)
+EventsDB	4 события (rate_hike, sanctions×2, oil_shock)
+prices	514 записей (508 moex + 6 cbr)
+goals.json	1 цель
+LoRA	2 адаптера: finance (loss 6.95), python (loss 7.18)
+Известные TODO
+causal_timeline — фильтр по корню ("ставк" вместо "ставка"), чтобы "ставку" находилось.
+
+impact_chain — события без mentions → 1 узел (нет связей с KG).
+
+Лемматизация BM25 (pymorphy3 уже установлен) — _tokenize сейчас re.findall(r'\w+'), без лемм.
+
+Переиндексация book_ta_v1 — MACD нет чанка (баг данных).
+
+relevance_threshold — вынести в __init__ (сейчас жёстко 0.4 в relevant).
+
+influences (англ.) — перевести в влияет в generate_creative_hypotheses.
+
+Что дальше (v3.29+ / v4.0)
+v4.0 (GPU): AMP, gradient checkpointing, benchmark ×10–50, LoRA на 1000+ текстах (loss < 1.0), instruct-LLM (Saiga/Mistral-7B), multi-modal (Whisper + CLIP + TTS), distributed (DP/DDP), int8/ONNX/TensorRT.
+
+TODO v3.x (без GPU): лемматизация BM25, фильтры, переиндексация.
+
+Новые книги — пользователь хочет сохранить книги по программированию и финансам для обучения.
+
+КРИТИЧЕСКИЕ УРОКИ (не повторять ошибки)
+Python-скрипты склейки (_merge_*.py) — надёжнее PowerShell ArrayList.AddRange.
+
+Guard'ы на длину + ключевые строки — обязательны.
+
+Бэкап перед склейкой — Copy-Item.
+
+Measure-Object -Line врёт — (Get-Content).Length.
+
+notepad — не для Python (here-string, BOM).
+
+elif после else — SyntaxError (temporal_extra).
+
+Backtick-переносы в PowerShell 5.x — ломаются.
+
+@'...'@ — иногда обрезается (большие строки) — Python-скрипт надёжнее.
+
+📦 БЛОК 1: ЧТО СЕЙЧАС УМЕЕТ ROMUL
+1.1 Архитектура
+Ядро (Core) — реестр контейнеров, блоков, связей. Не обучается.
+
+12 зарегистрированных контейнеров + 5 папок (17 total).
+
+65 блоков, 131 связь, 221 capability.
+
+Память — 4 типа (working, episodic, semantic, procedural), importance, promotion.
+
+Консолидация — 4 фазы (день/вечер/ночь/утро).
+
+Связи — Link, LinksManager, Salience, Hebbian learning.
+
+1.2 RAG (Retrieval-Augmented Generation)
+Гибридный поиск: score = 0.7*cosine + 0.3*bm25_norm.
+
+BM25-кэш: TTL 300s, инвалидация по count(), /bm25-rebuild.
+
+Confidence 2.0: base * source_weight * freshness_weight * support_weight.
+
+source_weight: book_* → 1.0, ar_* → 0.9, test* → 0.5.
+
+freshness_weight: ar_* старше 365 дней → 0.8, book_* → 1.0.
+
+support_weight: len(results) / 3 (cap 1.0).
+
+Явный отказ: relevant = distance < 0.4, если len(relevant) < 3 → «не знаю».
+
+base_confidence — в результате (для отладки).
+
+История диалога: deque(maxlen=6), _expand_query, /history, /history-clear.
+
+/ask, /rag hybrid on|off, /rag alpha <N>, /bm25-rebuild.
+
+1.3 SelfReflection 2.0
+4 критерия: relevance, completeness, accuracy, style.
+
+quality = 0.30*rel + 0.30*comp + 0.25*acc + 0.15*sty.
+
+/reflect <вопрос> — вывод 4 критериев + рекомендации.
+
+Для хорошего ответа: quality ~0.93, для «не знаю»: ~0.22, для мусора: ~0.34.
+
+1.4 Knowledge Graph 2.0
+1141 узел, 14819 рёбер (containers/meta/knowledge_graph.json, 2.2 MB).
+
+spaCy (ru_core_news_sm) + ENTITIES (~80) + RELATIONS (~25).
+
+add_from_corpus(collection, limit, batch_size) — батч-обход.
+
+/graph, /graph path, /graph neighbors.
+
+1.5 Goal-Setting
+GoalManager (containers/meta/goals.json).
+
+add, list, progress, check_daily, stats.
+
+/goals, /goals add, /goals progress, /goals check, /goals stats.
+
+check_goals в scheduler (86400 сек = раз в сутки).
+
+check_daily при старте (chat.py __main__).
+
+1.6 Creative Discovery
+generate_creative_hypotheses(topic, n=5) — граф + 8 финансовых шаблонов.
+
+/discover <тема> — regular (3) + creative (5) гипотезы.
+
+Пример: если Ключевая ставка растёт -> Рубль укрепляется (0.7).
+
+1.7 Temporal Knowledge 2.0
+events_timeline(date_from, date_to) — из EventsDB.
+
+temporal_graph() — NetworkX DiGraph (9 узлов, 6 рёбер).
+
+causal_timeline(topic) — creative + события.
+
+impact_chain(event_id, depth=2) — BFS.
+
+/temporal timeline|compare|events|causal|graph.
+
+1.8 Финансы
+MarketData: MOEX ISS + ЦБ РФ → SQLite data/finance.db (514 записей).
+
+Technical Analysis: SMA, EMA, RSI, MACD, Bollinger, ATR.
+
+News + Sentiment: RSS ЦБ, Коммерсантъ, Интерфакс.
+
+Forecast: XGBoost (accuracy 0.80 на синтетике).
+
+Financial Advisor: BUY/SELL/HOLD.
+
+EventsDB: 4 события (rate_hike, sanctions, oil_shock).
+
+MacroModel: VAR (lag=3, R²: gdp 0.89, inflation 0.89, rate 0.84).
+
+RealMacroLoader: ЦБ РФ ставка, инфляция, MOEX USD/RUB.
+
+1.9 Кодинг
+CodeReader (AST).
+
+CodeGenerator (шаблоны + LLM).
+
+Debugger + Refactorer (black + isort).
+
+ProjectBuilder (4 типа).
+
+AdapterTrainer (LoRA, порог 100 chunks).
+
+AutoLearningPipeline (AutoLearning, ConsolidationTrigger, UnknownEscalator).
+
+SelfLearningLoop (TaskGeneratorV2, 8 уровней).
+
+QuantumGenerator (qiskit 1.x, pennylane 0.45.1).
+
+1.10 NLP / LLM
+BPE-токенизация, LSTM, rugpt3small.
+
+LoRA: 2 адаптера (finance loss 6.95, python loss 7.18).
+
+/generate, /generate-bpe, /generate-llm.
+
+1.11 Интерфейс
+CLI-чат (scripts/chat.py), 36+ команд.
+
+Gradio GUI (/gui).
+
+Scheduler (фоновые задачи: inbox_scan 300s, check_goals 86400s).
+
+InboxWatcher (auto_learn на файлах).
+
+--daemon, --lora-auto.
+
+1.12 Мониторинг
+HealthMonitor 2.0:
+
+compute() — avg_block_importance, avg_memory_importance, weak_links, core_stats, health_score.
+
+check_rag_speed() — cosine (0.15s), hybrid first (4.94s), hybrid cached (0.07s).
+
+check_cache_hit_rate() — BM25 кэш.
+
+check_vstore_size() — 54 516 чанков в 12 коллекциях.
+
+check_all() — всё вместе.
+
+health_score 78.5 / 100.
+
+1.13 Тесты и документация
+tests/regression_v3.28.py — 36 проверок, все passed.
+
+docs/architecture.md — 3 671 байт.
+
+docs/containers.md — 1 626 байт.
+
+README.md — 2 801 байт.
+
+📚 БЛОК 2: ЧТО ROMUL ЗНАЕТ ПРО МАКРОЭКОНОМИЧЕСКУЮ МОДЕЛЬ
+2.1 MacroModel (VAR, lag=3)
+scripts/macro_model.py — MacroModel класс.
+
+VAR (Vector Autoregression), lag=3.
+
+R²: gdp 0.89, inflation 0.89, rate 0.84.
+
+explain_change(field, date_from, date_to) — каузальный отчёт (V3.23.2).
+
+Показывает события, не интерпретирует причинно-следственную связь.
+
+TODO: Creative Discovery (V3.27.1) — добавлены каузальные гипотезы.
+
+2.2 RealMacroLoader (V3.10.2)
+ЦБ РФ ставка, инфляция, MOEX USD/RUB → 51 запись в macro_data.
+
+scripts/real_macro_loader.py.
+
+2.3 EventsDB (V3.21)
+scripts/events_db.py — EventsDB.
+
+4 события: rate_hike (2026-03-15, impact +0.6), sanctions (2026-04-02, -0.4), oil_shock (2026-05-10, +0.5), sanctions (2026-06-01, -0.5).
+
+EVENT_TYPES: rate_hike, rate_cut, sanctions, oil_shock, inflation_spike, inflation_drop, crisis, policy, other.
+
+/events list|explain|stats|summary|add.
+
+/macro explain <field> <from> <to> — каузальный отчёт.
+
+2.4 Financial Advisor (V2.4)
+BUY/SELL/HOLD на основе TA + News + Forecast.
+
+deposit_advice, investment_advice.
+
+2.5 Forecast (XGBoost, V2.3)
+accuracy 0.80 (синтетика).
+
+direction_prediction, feature_engineering, backtesting.
+
+2.6 Technical Analysis (V2.1)
+SMA, EMA, RSI, MACD, Bollinger, ATR.
+
+trend_detection, signal_generation.
+
+2.7 Creative Discovery для макро
+generate_creative_hypotheses("ставка") → 5 гипотез:
+
+если Ключевая ставка растёт -> Рубль укрепляется (0.7).
+
+если Ключевая ставка растёт -> Акции падают (0.65).
+
+если Ключевая ставка падает -> Рубль слабеет (0.7).
+
+если Инфляция растёт -> Ключевая ставка растёт (0.8).
+
+если Нефть растёт -> Рубль укрепляется (0.75).
+
+2.8 Temporal Knowledge для макро
+events_timeline() → 4 события.
+
+temporal_graph() → 9 узлов, 6 рёбер.
+
+causal_timeline("ставка") → creative + события.
+
+2.9 Что ROMUL НЕ знает про макро (TODO)
+Интерпретация причинно-следственных связей (только гипотезы, не доказательства).
+
+Реальные макро-данные (только 51 запись).
+
+Прогноз на реальных данных (XGBoost на синтетике).
+
+Лемматизация — «ставка» ≠ «ставки» в BM25.
+
+MACD — нет чанка в book_ta_v1 (баг данных).
+
+🐍 БЛОК 3: ЧТО ROMUL ЗНАЕТ ПРО PYTHON
+3.1 CodeReader (V2.5)
+AST-парсинг (scripts/code_reader.py).
+
+read_code(file), extract_structure.
+
+python_analysis, code_structure_extraction.
+
+3.2 CodeGenerator (V2.6)
+Шаблоны + LLM (rugpt3small).
+
+generate_function, generate_class.
+
+template_based_generation, llm_code_generation, code_validation.
+
+3.3 Debugger + Refactorer (V2.7)
+debug_code — sandbox execution.
+
+refactor_code — black + isort.
+
+black_formatting, isort_imports.
+
+3.4 ProjectBuilder (V2.8)
+4 типа проектов (script, package, web, CLI).
+
+project_structure_generation, template_based_projects, multi_file_generation.
+
+3.5 LoRA для Python (V2.9)
+Адаптер python — loss 7.18.
+
+adapter_trainer.train("coding", force=True).
+
+3.6 Self-Learning Code (V3.4)
+TaskGenerator (8 уровней: basic → quantum).
+
+SelfLearningLoop (quantum_gen для level==8).
+
+TestGenerator.
+
+task_generation, auto_code_generation, auto_testing.
+
+3.7 CodeFixer + SyntaxFixer (V3.10.12)
+CodeFixer (4/4) — исправление ошибок.
+
+SyntaxFixer (5/5) — скобки, кавычки.
+
+3.8 QuantumGenerator (V3.10.15)
+qiskit 1.x, pennylane 0.45.1.
+
+VQC, QCNN.
+
+4/4 схемы.
+
+3.9 Что ROMUL НЕ знает про Python (TODO)
+Pandas, NumPy — базовые знания (в knowledge_coding).
+
+Django, FastAPI — не уверен.
+
+ML/DL (PyTorch, TensorFlow) — базовые (из v0.3–v0.6).
+
+Асинхронность (asyncio) — не уверен.
+
+Тестирование (pytest) — не уверен.
+
+🎓 БЛОК 4: КАК ОБУЧАТЬ ROMUL (книги, папки, запуск)
+4.1 Куда сохранять книги
+Книги по программированию и финансам — в папку:
+
+text
+D:\Romul\data\inbox\books\
+Структура:
+
+text
+data/inbox/
+├── books/          ← книги (PDF, TXT) — сюда!
+│   ├── python/
+│   │   ├── book_python.pdf
+│   │   └── book_algorithms.pdf
+│   ├── finance/
+│   │   ├── book_ta.pdf
+│   │   ├── book_macro.pdf
+│   │   └── book_investing.pdf
+│   └── ...
+├── articles/       ← статьи
+├── processed/      ← обработанные (после ingest)
+└── ...
+Поддерживаемые форматы:
+
+PDF (через KnowledgeReader — pdf_reading).
+
+TXT (через KnowledgeReader — txt_reading).
+
+Рекомендация: PDF — основной формат (книги), TXT — для статей/заметок.
+
+4.2 Как запустить процесс обучения (ingestion)
+Шаг 1 — положить книги в data/inbox/books/.
+
+Шаг 2 — запустить ingest:
+
+powershell
+python scripts\chat.py
+В чате:
+
+text
+/inbox scan
+Что происходит:
+
+InboxWatcher находит новые файлы в data/inbox/.
+
+KnowledgeReader читает PDF/TXT.
+
+Чанкинг (text_chunking).
+
+Классификация по темам (topic_classification).
+
+Ingestion в VectorStore (knowledge_finance, knowledge_coding, knowledge_general, ...).
+
+Файл перемещается в data/inbox/processed/.
+
+Логи: logs/inbox/scan_<YYYYMMDD>.log.
+
+4.3 Как запустить переобучение с учётом старых знаний (incremental)
+Вариант A — через /inbox scan --retrain:
+
+text
+/inbox scan --retrain
+Что происходит:
+
+Scan (ingest новых книг).
+
+AdapterTrainer.check_all(force=True) — переобучение LoRA для всех категорий, где порог превышен (100 chunks).
+
+Новые книги добавляются к старым знаниям (VectorStore не очищается).
+
+Вариант B — через /adapters train <category>:
+
+text
+/adapters train finance
+/adapters train coding
+Что происходит:
+
+LoRA дообучается на текущей коллекции (knowledge_finance = 41816 chunks).
+
+Старые знания — в VectorStore, новые — добавлены.
+
+Loss уменьшается (сейчас 6.95 / 7.18).
+
+Вариант C — через /adapters check --dry-run (проверка без обучения):
+
+text
+/adapters check --dry-run
+Что показывает:
+
+Текущий count в VectorStore.
+
+Last trained count.
+
+Delta (сколько новых chunks с момента последнего обучения).
+
+Статус: 🔄 переобучить (если delta >= 100) или ✓ пропустить.
+
+4.4 Как запустить дообучение, когда Romul накопил неизвестную информацию
+Сценарий: Romul не знает ответ → записывает в unknown_memory → потом нужно дообучить.
+
+Шаг 1 — проверить unknown:
+
+text
+/unknown
+Что показывает: список записей в unknown_memory (вопросы, на которые Romul не ответил).
+
+Шаг 2 — запустить retrospection:
+
+text
+/retrospect
+Что происходит:
+
+Retrospection пересматривает unknown.
+
+Ищет ответы в текущих знаниях (VectorStore).
+
+Если нашёл → обновляет запись (resolved).
+
+Если не нашёл → оставляет в pending.
+
+Шаг 3 — дообучение (если накопилось много unknown):
+
+text
+/adapters train <category>
+Или через /inbox scan --retrain (если новые книги добавлены).
+
+4.5 Как запустить фоновое обучение (daemon)
+powershell
+python scripts\chat.py --daemon --lora-auto
+Что происходит:
+
+Scheduler запускает inbox_scan каждые 300 сек (5 минут).
+
+--lora-auto — после scan → AdapterTrainer.check_all(force=False).
+
+Логи: logs/inbox/scan_<YYYYMMDD>.log.
+
+/daemon status — статус.
+
+/quit — остановка.
+
+4.6 Порядок обучения книг (рекомендация)
+Финансы (book_ta, book_macro, book_investing) → /inbox scan → /adapters train finance.
+
+Программирование (book_python, book_algorithms) → /inbox scan → /adapters train coding.
+
+Проверка: /ask <вопрос> → confidence выше после обучения.
+
+Регрессия: python tests\regression_v3.28.py → 36/36 (не сломалось).
+
+4.7 Важно: LoRA на CPU — медленно
+Baseline: state["trained"] = finance:0, coding:37. VectorStore: finance 41816, coding 12697.
+
+Первое реальное переобучение — часы на CPU (30+ мин на категорию).
+
+--lora-auto на CPU = 30+ мин на категорию.
+
+TODO: v4.1 (GPU) — LoRA fine-tune на 1000+ текстах (loss < 1.0).
+
+4.8 Регрессия после обучения
+powershell
+python tests\regression_v3.28.py
+Ожидание: PASSED: 36, FAILED: 0.
+
+Если FAILED — проверить:
+
+knowledge_finance count (должен расти).
+
+rag.answer("RSI") → confidence не упал.
+
+_bm25_rebuild() — сброс кэша BM25.
+
+🚀 БЛОК 5: ПЛАН НА СЛЕДУЮЩИЙ ШАГ (v3.29+ / v4.0)
+Вариант A — TODO v3.x (без GPU)
+Лемматизация BM25 — _tokenize с pymorphy3:
+
+python
+import pymorphy3
+morph = pymorphy3.MorphAnalyzer()
+def _tokenize(self, text):
+    import re
+    words = re.findall(r'\w+', text.lower())
+    return [morph.parse(w)[0].normal_form for w in words]
+Эффект: «ставка» = «ставки» = «ставку» → BM25 лучше.
+
+causal_timeline — фильтр по корню:
+
+python
+if topic.lower()[:4] in (e.get("description", "") + e.get("event_type", "")).lower():
+impact_chain — добавить связи событий с KG (если нет mentions — создать).
+
+relevance_threshold — вынести в __init__:
+
+python
+self.relevance_threshold = 0.4
+И использовать в relevant = [r for r in results if r["distance"] < self.relevance_threshold].
+
+Переиндексация book_ta_v1 — добавить чанк с MACD (сейчас нет).
+
+Вариант B — v4.0 (GPU)
+Ждём GPU. Потом:
+
+AMP, gradient checkpointing.
+
+LoRA на 1000+ текстах (loss < 1.0).
+
+instruct-LLM (Saiga/Mistral-7B).
+
+Multi-modal (Whisper + CLIP + TTS).
+
+Distributed (DP/DDP).
+
+int8/ONNX/TensorRT.
+
+Вариант C — новые книги (сейчас)
+Пользователь хочет сохранить книги по программированию и финансам.
+
+Действия:
+
+Создать папки: data/inbox/books/python/, data/inbox/books/finance/.
+
+Положить книги (PDF/TXT).
+
+Запустить: python scripts\chat.py → /inbox scan.
+
+Проверить: /knowledge stats.
+
+Дообучить: /adapters train coding (для Python), /adapters train finance (для финансов).
+
+Регрессия: python tests\regression_v3.28.py.
+
+📝 КОМАНДЫ ДЛЯ БЫСТРОГО СТАРТА
+Запуск чата
+powershell
+python scripts\chat.py
+Обучение (ingest книг)
+text
+/inbox scan
+Переобучение LoRA
+text
+/adapters train finance
+/adapters train coding
+Проверка перед обучением
+text
+/adapters check --dry-run
+Unknown → Retrospection → Дообучение
+text
+/unknown
+/retrospect
+/adapters train <category>
+Фоновое обучение
+powershell
+python scripts\chat.py --daemon --lora-auto
+Регрессия
+powershell
+python tests\regression_v3.28.py
+Health
+powershell
+python scripts\health.py
+RAG hybrid
+text
+/rag
+/rag hybrid on|off
+/rag alpha 0.5
+/bm25-rebuild
+SelfReflection
+text
+/reflect <вопрос>
+KG
+text
+/graph
+/graph path <from> <to>
+/graph neighbors <node>
+Goals
+text
+/goals
+/goals add <text> --deadline YYYY-MM-DD
+/goals progress <id> <0..1>
+/goals check
+/goals stats
+Creative Discovery
+text
+/discover <тема>
+Temporal
+text
+/temporal timeline <topic>
+/temporal compare <topic> <d1> <d2>
+/temporal events <start> <end>
+/temporal causal <topic>
+/temporal graph
+Финансы
+text
+/events list|explain|stats|summary|add
+/macro explain <field> <from> <to>
+Кодинг
+text
+/learn start|stop [diff] [n]
+/adapters train|check|stats
+🎯 ИТОГ
+v3.x закрыт (v3.28 — финальный). Регрессия 36/36, docs готовы, мониторинг работает.
+
+Следующий шаг — на выбор:
+
+TODO v3.x (лемматизация, фильтры).
+
+v4.0 (GPU — ждём).
+
+Новые книги (программирование + финансы) — сейчас.
+
+Для обучения книг:
+
+Папка: data/inbox/books/ (подпапки python/, finance/).
+
+Команда: /inbox scan (в чате).
+
+Дообучение: /adapters train coding + /adapters train finance.
+
+Регрессия: python tests\regression_v3.28.py.
+
+Всё готово. Жду решения — что делаем дальше? 🚀
+
+python scripts\chat.py
+
+Задачи кодинга — ждут CodeGenerator.

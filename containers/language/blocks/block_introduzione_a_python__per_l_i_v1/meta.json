@@ -1,0 +1,13 @@
+{
+  "id": "block_introduzione_a_python__per_l_i_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-28",
+  "version": "v1.1",
+  "description": "Знания из источника: Introduzione a Python_ Per l'informatica e la data science_ -- Paul J_ Deitel, Harvey M_ Deitel, Pietro Codara (a cura di), -- 1ª edizione, Milano, -- isbn13 9788891915924 -- 625ab1a2cf90f8fad5acafca0a5b7850 -- Ann",
+  "source": "Introduzione a Python_ Per l'informatica e la data science_ -- Paul J_ Deitel, Harvey M_ Deitel, Pietro Codara (a cura di), -- 1ª edizione, Milano, -- isbn13 9788891915924 -- 625ab1a2cf90f8fad5acafca0a5b7850 -- Ann.pdf",
+  "topic": "coding",
+  "chunks": 3077,
+  "importance": 0.7,
+  "links": []
+}

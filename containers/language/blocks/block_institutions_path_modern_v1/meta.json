@@ -1,0 +1,13 @@
+{
+  "id": "block_institutions_path_modern_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: institutions_path_modern",
+  "source": "institutions_path_modern.pdf",
+  "topic": "finance",
+  "chunks": 1986,
+  "importance": 0.7,
+  "links": []
+}

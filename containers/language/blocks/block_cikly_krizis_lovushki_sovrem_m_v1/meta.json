@@ -1,0 +1,13 @@
+{
+  "id": "block_cikly_krizis_lovushki_sovrem_m_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: cikly_krizis_lovushki_sovrem_mir_sistemy",
+  "source": "cikly_krizis_lovushki_sovrem_mir_sistemy.pdf",
+  "topic": "finance",
+  "chunks": 2222,
+  "importance": 0.7,
+  "links": []
+}

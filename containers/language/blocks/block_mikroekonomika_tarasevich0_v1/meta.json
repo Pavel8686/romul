@@ -1,0 +1,13 @@
+{
+  "id": "block_mikroekonomika_tarasevich0_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: mikroekonomika_tarasevich0",
+  "source": "mikroekonomika_tarasevich0.pdf",
+  "topic": "finance",
+  "chunks": 926,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_petty_bourgeoisie_shape_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: petty_bourgeoisie_shape",
+  "source": "petty_bourgeoisie_shape.pdf",
+  "topic": "finance",
+  "chunks": 570,
+  "importance": 0.7,
+  "links": []
+}

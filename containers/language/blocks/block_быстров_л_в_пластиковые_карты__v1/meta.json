@@ -1,0 +1,13 @@
+{
+  "id": "block_быстров_л_в_пластиковые_карты__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: Быстров Л.В. - Пластиковые карты - 2005",
+  "source": "Быстров Л.В. - Пластиковые карты - 2005.pdf",
+  "topic": "finance",
+  "chunks": 2024,
+  "importance": 0.7,
+  "links": []
+}

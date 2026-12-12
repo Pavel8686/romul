@@ -1,0 +1,13 @@
+{
+  "id": "block_hands_on_reinforcement_learnin_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: HANDS-ON REINFORCEMENT LEARNING WITH PYTHON - _ master -- SUDHARSAN_ RAVICHANDIRAN -- 2nd edition, Erscheinungsort nicht ermittelbar, 2020 -- Packt -- isbn13 9781839210686 -- 58db6090f0f8ec2351aadbc6a70b47e5 -- Ann",
+  "source": "HANDS-ON REINFORCEMENT LEARNING WITH PYTHON - _ master -- SUDHARSAN_ RAVICHANDIRAN -- 2nd edition, Erscheinungsort nicht ermittelbar, 2020 -- Packt -- isbn13 9781839210686 -- 58db6090f0f8ec2351aadbc6a70b47e5 -- Ann.pdf",
+  "topic": "coding",
+  "chunks": 1501,
+  "importance": 0.7,
+  "links": []
+}

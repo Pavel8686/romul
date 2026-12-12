@@ -1,0 +1,13 @@
+{
+  "id": "block_data_mining_for_business_analy_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Data mining for business analytics _ concepts, techniques, -- Galit Shmueli, Peter C_ Bruce, Peter Gedeck and Nitin R_ -- 1, 2019 -- Wiley & Sons, -- isbn13 9781119549840 -- 04288511bd2a28b4dd4149805a4345c7 -- Anna",
+  "source": "Data mining for business analytics _ concepts, techniques, -- Galit Shmueli, Peter C_ Bruce, Peter Gedeck and Nitin R_ -- 1, 2019 -- Wiley & Sons, -- isbn13 9781119549840 -- 04288511bd2a28b4dd4149805a4345c7 -- Anna.pdf",
+  "topic": "coding",
+  "chunks": 1694,
+  "importance": 0.7,
+  "links": []
+}

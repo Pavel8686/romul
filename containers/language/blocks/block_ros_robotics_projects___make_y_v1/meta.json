@@ -1,0 +1,13 @@
+{
+  "id": "block_ros_robotics_projects___make_y_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-29",
+  "version": "v1.1",
+  "description": "Знания из источника: ROS Robotics Projects _ Make Your Robots See, Sense, and -- Lentin Joseph -- 1st edition, 2017 -- Packt Publishing Limited -- isbn13 9781783554713 -- 56cbf89f047ab78cfeb4ea18494a57aa -- Anna’s Archive",
+  "source": "ROS Robotics Projects _ Make Your Robots See, Sense, and -- Lentin Joseph -- 1st edition, 2017 -- Packt Publishing Limited -- isbn13 9781783554713 -- 56cbf89f047ab78cfeb4ea18494a57aa -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 702,
+  "importance": 0.7,
+  "links": []
+}

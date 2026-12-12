@@ -1,0 +1,13 @@
+{
+  "id": "block_python_для_анализа_данных__гар_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-27",
+  "version": "v1.1",
+  "description": "Знания из источника: Python для анализа данных_ -- Гарафутдинов Р_В_ -- 2024 -- ПГНИУ -- isbn13 9785794440966 -- e8ae0e8e3e64d8f1ae0873ddbda02a5a -- Anna’s Archive",
+  "source": "Python для анализа данных_ -- Гарафутдинов Р_В_ -- 2024 -- ПГНИУ -- isbn13 9785794440966 -- e8ae0e8e3e64d8f1ae0873ddbda02a5a -- Anna’s Archive.pdf",
+  "topic": "coding",
+  "chunks": 660,
+  "importance": 0.7,
+  "links": []
+}

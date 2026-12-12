@@ -1,0 +1,13 @@
+{
+  "id": "block_chisty_kod_sozdanie_analiz_i_r_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: Chisty_kod_sozdanie_analiz_i_refaktoring_2019__Robert_Martin",
+  "source": "Chisty_kod_sozdanie_analiz_i_refaktoring_2019__Robert_Martin.pdf",
+  "topic": "coding",
+  "chunks": 1261,
+  "importance": 0.7,
+  "links": []
+}

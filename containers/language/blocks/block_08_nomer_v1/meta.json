@@ -1,0 +1,13 @@
+{
+  "id": "block_08_nomer_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-07",
+  "version": "v1.1",
+  "description": "Знания из источника: 08_nomer",
+  "source": "08_nomer.pdf",
+  "topic": "finance",
+  "chunks": 591,
+  "importance": 0.7,
+  "links": []
+}

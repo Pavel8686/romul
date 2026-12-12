@@ -1,0 +1,35 @@
+📜 ПРОМТ ДЛЯ V3.10 (сохрани)
+text
+КОНТЕКСТ: Romul v3.9 (student). 12 контейнеров, 57 блоков, 114 связей, 187 capabilities.
+Железо: CPU (i5-14400), 32 ГБ RAM, без GPU. Windows 11, D:\Romul.
+
+ЧТО СДЕЛАНО В v3.9:
+- Chat Integration: 7 команд (/improve, /learn, /discover, /graph, /reflect, /temporal)
+- Self-Improvement Loop (5 компонентов)
+- Knowledge Graph (9 узлов, 8 связей)
+- Self-Reflection (quality 0.442)
+- Scientific Discovery (6 гипотез)
+- Temporal Knowledge (3 записи)
+
+ЧТО ДЕЛАЕМ В v3.10 (все на CPU):
+1. Реальные данные (убрать синтетику) — ЦБ РФ API, MOEX, Росстат
+2. Метрика знаний (/knowledge stats) — книги, статьи, новости
+3. Автодобавление адаптеров — AutoSorter + автообучение LoRA
+4. Естественное общение — RAG вместо шаблонов в свободном тексте
+5. Шкала уверенности (1–10 с цветом)
+6. CodeFixer — исправление ошибок в коде
+7. Усложнение задач (8 уровней: basic → quantum)
+8. Защита links.json (атомарная запись, бэкап)
+9. Knowledge Health Dashboard
+10. Notifier (email/telegram)
+
+ПРАВИЛА:
+- Один блок за раз.
+- Сначала теория, потом код, потом проверка.
+- После каждого блока — check_json.py + core.py.
+- Регрессионный тест.
+- Без GPU — только CPU.
+
+ТЕКУЩАЯ ПОЗИЦИЯ: [укажу сам]
+СЛЕДУЮЩИЙ ШАГ: [что делаем сейчас]
+ВЕРСИЯ: v3.10

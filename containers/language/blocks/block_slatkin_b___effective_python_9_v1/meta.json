@@ -1,0 +1,13 @@
+{
+  "id": "block_slatkin_b___effective_python_9_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-26",
+  "version": "v1.1",
+  "description": "Знания из источника: Slatkin_B_-_Effective_Python_90_Specific_Ways_to_Write_Better_Python_2nd_edition_Effective_Software_Development_Series",
+  "source": "Slatkin_B_-_Effective_Python_90_Specific_Ways_to_Write_Better_Python_2nd_edition_Effective_Software_Development_Series.pdf",
+  "topic": "coding",
+  "chunks": 1146,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_carol_alexander___market_risk__v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-11-30",
+  "version": "v1.1",
+  "description": "Знания из источника: Carol_Alexander_-_Market_Risk_Analysis_Vol_II",
+  "source": "Carol_Alexander_-_Market_Risk_Analysis_Vol_II.pdf",
+  "topic": "finance",
+  "chunks": 1722,
+  "importance": 0.7,
+  "links": []
+}

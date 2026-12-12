@@ -1,0 +1,2238 @@
+{
+  "discoveries": [
+    {
+      "topic": "ключевая ставка",
+      "timestamp": "2026-10-19T10:54:27.015695",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ключевая ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ключевая ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ключевая ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        }
+      ]
+    },
+    {
+      "topic": "RSI",
+      "timestamp": "2026-10-19T10:54:32.557925",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "RSI",
+          "text": "RSI > 70 предсказывает коррекцию вниз",
+          "confidence": 0.7,
+          "basis": "Технический анализ"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "RSI",
+          "text": "Пересечение MACD и сигнальной линии — сигнал разворота",
+          "confidence": 0.75,
+          "basis": "Технический анализ"
+        }
+      ]
+    },
+    {
+      "topic": "нефть",
+      "timestamp": "2026-10-19T10:54:32.652862",
+      "contradictions": [],
+      "gaps": [
+        {
+          "type": "gap",
+          "topic": "нефть",
+          "description": "Знания по теме 'нефть' слабо релевантны (avg dist=0.89)",
+          "severity": "medium"
+        }
+      ],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "нефть",
+          "text": "Рост цен на нефть укрепляет рубль",
+          "confidence": 0.8,
+          "basis": "Экспортная зависимость"
+        }
+      ]
+    },
+    {
+      "topic": "ключевая ставка",
+      "timestamp": "2026-10-19T12:05:18.862041",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ключевая ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ключевая ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ключевая ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        }
+      ]
+    },
+    {
+      "topic": "RSI",
+      "timestamp": "2026-10-19T12:05:18.866804",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "RSI",
+          "text": "RSI > 70 предсказывает коррекцию вниз",
+          "confidence": 0.7,
+          "basis": "Технический анализ"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "RSI",
+          "text": "Пересечение MACD и сигнальной линии — сигнал разворота",
+          "confidence": 0.75,
+          "basis": "Технический анализ"
+        }
+      ]
+    },
+    {
+      "topic": "ключевая ставка",
+      "timestamp": "2026-10-19T12:05:19.467262",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ключевая ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ключевая ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ключевая ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        }
+      ]
+    },
+    {
+      "topic": "RSI",
+      "timestamp": "2026-10-19T12:05:19.471952",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "RSI",
+          "text": "RSI > 70 предсказывает коррекцию вниз",
+          "confidence": 0.7,
+          "basis": "Технический анализ"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "RSI",
+          "text": "Пересечение MACD и сигнальной линии — сигнал разворота",
+          "confidence": 0.75,
+          "basis": "Технический анализ"
+        }
+      ]
+    },
+    {
+      "topic": "ключевая ставка",
+      "timestamp": "2026-10-19T12:21:51.091864",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ключевая ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ключевая ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ключевая ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        }
+      ]
+    },
+    {
+      "topic": "RSI",
+      "timestamp": "2026-10-19T12:21:51.098239",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "RSI",
+          "text": "RSI > 70 предсказывает коррекцию вниз",
+          "confidence": 0.7,
+          "basis": "Технический анализ"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "RSI",
+          "text": "Пересечение MACD и сигнальной линии — сигнал разворота",
+          "confidence": 0.75,
+          "basis": "Технический анализ"
+        }
+      ]
+    },
+    {
+      "topic": "Ключевая ставка",
+      "timestamp": "2026-10-22T22:08:52.970303",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "Ключевая ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "Ключевая ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "Ключевая ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "Ключевая ставка",
+      "timestamp": "2026-10-22T23:09:44.283776",
+      "contradictions": [],
+      "gaps": [
+        {
+          "type": "gap",
+          "topic": "Ключевая ставка",
+          "description": "Нет знаний по теме 'Ключевая ставка'",
+          "severity": "high"
+        }
+      ],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "Ключевая ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "Ключевая ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "Ключевая ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-22T23:13:11.964888",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-22T23:19:25.525435",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-22T23:22:54.617414",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-22T23:25:23.477275",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-22T23:27:17.389859",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-24T19:01:42.096877",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-24T19:13:46.406967",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-24T20:12:43.525458",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-24T20:15:08.428683",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-24T20:25:48.784415",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-24T20:50:36.625454",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-25T08:48:03.141864",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-25T08:51:46.108884",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-25T14:24:03.055027",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-25T14:34:04.078001",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-25T16:04:04.832507",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-25T16:21:26.395103",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-25T16:23:52.554478",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-25T20:35:55.809459",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-25T20:57:19.666720",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-25T21:41:30.238839",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-25T21:48:38.894414",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-25T21:57:44.048909",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-25T22:14:18.015066",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-25T22:31:45.973893",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-10-26T21:29:47.409983",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "topic": "ставка",
+      "timestamp": "2026-11-14T11:40:28.683330",
+      "contradictions": [],
+      "gaps": [],
+      "hypotheses": [
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Если инфляция растёт, ЦБ повышает ключевую ставку",
+          "confidence": 0.8,
+          "basis": "Стандартная монетарная политика"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Повышение ставки укрепляет рубль в краткосрочной перспективе",
+          "confidence": 0.7,
+          "basis": "Кэрри-трейд"
+        },
+        {
+          "type": "hypothesis",
+          "topic": "ставка",
+          "text": "Снижение ставки стимулирует кредитование и рост ВВП",
+          "confidence": 0.65,
+          "basis": "Кейнсианская теория"
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> Рубль",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка influences -> ЦБ РФ",
+          "source": "Ключевая ставка",
+          "target": "ЦБ РФ",
+          "relation": "influences",
+          "confidence": 0.5
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Рубль укрепляется",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка растёт -> Акции падают",
+          "source": "Ключевая ставка",
+          "target": "Акции",
+          "relation": "causes",
+          "confidence": 0.65
+        },
+        {
+          "type": "creative",
+          "pattern": "если Ключевая ставка падает -> Рубль слабеет",
+          "source": "Ключевая ставка",
+          "target": "Рубль",
+          "relation": "causes",
+          "confidence": 0.7
+        }
+      ]
+    }
+  ]
+}

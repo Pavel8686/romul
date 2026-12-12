@@ -1,0 +1,25 @@
+{
+  "id": "block_health_v1",
+  "type": "skill_block",
+  "container": "meta",
+  "created": "2026-10-15",
+  "version": "v1.0",
+  "description": "Мониторинг здоровья Romul: метрики + health score",
+  "source": "scripts/health.py",
+  "artifacts": [
+    "containers/meta/reports/health_20261015_180428.json"
+  ],
+  "api": ["compute", "report"],
+  "metrics": {
+    "avg_block_importance": 0.842,
+    "avg_memory_importance": 0.404,
+    "weak_links": 0,
+    "health_score": 75.8
+  },
+  "importance": 0.95,
+  "links": [
+    {"to": "block_core_v1", "reason": "читает ядро"},
+    {"to": "block_memory_v1", "reason": "читает память"},
+    {"to": "block_links_manager_v1", "reason": "читает связи"}
+  ]
+}

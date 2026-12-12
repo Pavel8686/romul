@@ -1,0 +1,13 @@
+{
+  "id": "block_watson_strategy_an_introductio_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-01",
+  "version": "v1.1",
+  "description": "Знания из источника: Watson - Strategy An Introduction to Game Theory (4th ed) - 2013",
+  "source": "Watson - Strategy An Introduction to Game Theory (4th ed) - 2013.pdf",
+  "topic": "finance",
+  "chunks": 1601,
+  "importance": 0.7,
+  "links": []
+}

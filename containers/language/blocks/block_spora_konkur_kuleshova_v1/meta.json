@@ -1,0 +1,13 @@
+{
+  "id": "block_spora_konkur_kuleshova_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: spora_konkur_kuleshova",
+  "source": "spora_konkur_kuleshova.pdf",
+  "topic": "finance",
+  "chunks": 241,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_yaponskij_fenomen_glazami_ross_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-09",
+  "version": "v1.1",
+  "description": "Знания из источника: yaponskij_fenomen_glazami_rossijskih_yap",
+  "source": "yaponskij_fenomen_glazami_rossijskih_yap.pdf",
+  "topic": "finance",
+  "chunks": 1406,
+  "importance": 0.7,
+  "links": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "block_ob_etike_i_ekonomike_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-12-08",
+  "version": "v1.1",
+  "description": "Знания из источника: ob_etike_i_ekonomike",
+  "source": "ob_etike_i_ekonomike.pdf",
+  "topic": "finance",
+  "chunks": 398,
+  "importance": 0.7,
+  "links": []
+}

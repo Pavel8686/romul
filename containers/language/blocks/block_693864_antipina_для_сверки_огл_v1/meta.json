@@ -1,0 +1,13 @@
+{
+  "id": "block_693864_antipina_для_сверки_огл_v1",
+  "type": "knowledge_block",
+  "container": "language",
+  "created": "2026-10-30",
+  "version": "v1.1",
+  "description": "Знания из источника: 693864_Antipina_для сверки оглавления_compressed",
+  "source": "693864_Antipina_для сверки оглавления_compressed.pdf",
+  "topic": "finance",
+  "chunks": 412,
+  "importance": 0.7,
+  "links": []
+}
